@@ -21,7 +21,7 @@ The genome defined in section _Genome_ forms a blueprint for a robot, which can 
 * A number of outputs (i.e. actuators) *o* on the part. Again, if an actuator has multiple control values it defines multiple outputs.
 * A number of (bounded) numeric parameters, which could in principle
 
-h3. Body part types
+### Body part types
 
 This section details the set *T* of body part types used in the experiments in this work. In large, these are the same body parts as used by RoboGen at the time of this writing[2], though improvements and changes to this package are continuously made and they may no longer match. The parts are therefore detailed briefly for completeness.
 
