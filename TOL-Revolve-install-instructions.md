@@ -58,7 +58,7 @@ make -j4
 sudo make install
 </pre>
 
-h3. Install on Mac OS X
+### Install on Mac OS X
 
 First, if not alredy available, install Homebrew:
 <pre>
@@ -84,7 +84,7 @@ brew update
 brew upgrade
 </pre>
 
-h2. Building and installing Gazebo
+## Building and installing Gazebo
 
 Before cloning repositories, make new empty directory, eg. @~/projects/revolve-simulator@ and clone repos there:
 
@@ -124,7 +124,7 @@ brew link --force gettext
 *NOTE:* If you get an error compiling the video section of gazebo, apply this patch
 > https://bitbucket.org/osrf/gazebo/commits/df5f96a6695f8dbe8d05bb885aed2913a09170b9
 
-h2. Building and installing Revolve
+## Building and installing Revolve
 
 Next up is compiling Revolve. Go into the @revolve@ directory and do:
 
@@ -158,7 +158,7 @@ pip install -r requirements.txt
 
 Oh, if virtualenv installs a different version than Python 2.x by default you'll have to change that. It's 2.7.6 for me atm.
 
-h2. Running tests and demo
+## Running tests and demo
 
 Alright, with all that installed you should be able to run the basic demos. The `tol-revolve/tools` directory is a mess but contains some useful scripts. Running `./nemodemo` from there should launch the interactive evolution demo for instance. Note that this will in fact launch three separate things:
 
