@@ -1,25 +1,23 @@
-# Building Robogen
+# Running experiments
+
+After you've made sure that everything is up to date (I made changes to all repos recently) you can try running online evolve yourself. This should now be as simple as 
 
 <pre>
-brew install cmake libpng boost protobuf gnuplot jansson ode --with-double-precision --with-libccd
-</pre>
-For OpenSceeneGraph:
-<pre>
-ln -s /System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/X11 /usr/local/include/X11
-
-svn co http://svn.openscenegraph.org/osg/OpenSceneGraph/tags/OpenSceneGraph-3.4.0 OpenSceneGraph
-cd OpenSceneGraph
-mkdir -p build && cd build
-cmake -DOSG_WINDOWING_SYSTEM=X11 ..
-make -j4
-sudo make install
+. venv/bin/activate
+cd tol/scripts/online-evolve
 </pre>
 
-Then compile Robogen:
+and from there running (with venv enabled) 
+
 <pre>
-git clone https://github.com/lis-epfl/robogen
-cd robogen
-mkdir -p build && cd build
-cmake -DCMAKE_BUILD_TYPE=Release -G"Unix Makefiles" ../src/
-make -j3
+(venv) python start.py --help
 </pre>
+
+Running with --help gives you all the possible configuration options. You can specify those via the command line, or instead run
+
+<pre>
+(venv) python start.py @input_file.conf
+</pre>
+
+specifying all the options in that input file. Example input files are in @scripts/online-evolve/input@.
+You could also check out the parameter search script I've been using, which is in @scripts/online-evolve/param_search.py@.
