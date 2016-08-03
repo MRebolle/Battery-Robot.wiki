@@ -1,6 +1,6 @@
 Welcome to the revolve wiki!
 
-h1. Robot-Baby documentation
+# Robot-Baby documentation
 
 * [[Control of Raspberry Pi]]
 * [[Implementing ADC with photocell]]
@@ -9,12 +9,12 @@ h1. Robot-Baby documentation
 * [[Setup of Workspace]]
 * [[Serial connection]]
 
-h1. TOL-Revolve documentation
+# TOL-Revolve documentation
 
 * [[System description]]
 * [[Technical description]]
 
-h2. Technical documentation
+## Technical documentation
 
 * [[TOL-Revolve install instructions]]
 * [[Usage of server machine]]
