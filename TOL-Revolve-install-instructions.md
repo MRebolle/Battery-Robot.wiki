@@ -136,7 +136,7 @@ make -j4
 
 *NOTE:* The `LOCAL_BUILD_DIR=1` enables a dirty hack that makes the build directory look like an include path until I get the installation sorted out. Assuming Gazebo and all dependencies are correctly installed this should compile Revolve without issue. If it can't find gazebo try installing Gazebo again with the install prefix as mentioned above.
 
-h2. Building and installing TOL-Revolve
+## Building and installing TOL-Revolve
 
 The next step is compiling TOL-Revolve. Go into that directory, and:
 
