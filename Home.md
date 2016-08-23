@@ -20,3 +20,4 @@ Welcome to the revolve wiki!
 * [[Usage of server machine]]
 * [[Running experiments]]
 * [[Building Robogen]]
+* [[Configuring PI hat]]
