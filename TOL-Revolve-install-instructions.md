@@ -50,10 +50,13 @@ sudo make install
 
 Gazebo depends on the SDFormat package.
 <pre>
-hg clone https://bitbucket.org/osrf/sdformat /tmp/sdformat
-cd /tmp/sdformat
+wget http://osrf-distributions.s3.amazonaws.com/sdformat/releases/sdformat-3.1.1.tar.bz2 /tmp/
+cd /tmp
+tar -xaf /tmp/sdformat-3.1.1.tar.bz2
+cd /tmp/sdformat-3.1.1
 mkdir build && cd build
-cmake .. -DCMAKE_INSTALL_PREFIX=/usr
+cmake .. -DCMAKE_BUILD_TYPE="Release" \
+         -DCMAKE_INSTALL_PREFIX=/usr
 make -j4
 sudo make install
 </pre>
@@ -104,8 +107,12 @@ cd gazebo
 hg up gazebo6-revolve
 
 mkdir build && cd build
-cmake -DCMAKE_BUILD_TYPE="Release" -DENABLE_TESTS_COMPILATION:BOOL=False ../
-make -j4 install
+cmake .. -DCMAKE_BUILD_TYPE="Release" \
+         -DCMAKE_INSTALL_PREFIX=/usr \
+         -DENABLE_SSE4=True \
+         -DENABLE_TESTS_COMPILATION:BOOL=False
+make -j4 
+make install
 </pre>
 
 *NOTE:* After installation, if @gazebo@ could not be found, @-DCMAKE_INSTALL_PREFIX=/usr@ should be added to @cmake@ command and then @make -j4 install@ again. When this is done @gazebo@ command should be able to run in a terminal and get the default world.
