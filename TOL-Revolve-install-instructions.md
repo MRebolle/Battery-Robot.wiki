@@ -50,8 +50,8 @@ sudo make install
 
 Gazebo depends on the SDFormat package.
 <pre>
-wget http://osrf-distributions.s3.amazonaws.com/sdformat/releases/sdformat-3.1.1.tar.bz2 /tmp/
 cd /tmp
+wget http://osrf-distributions.s3.amazonaws.com/sdformat/releases/sdformat-3.1.1.tar.bz2
 tar -xaf /tmp/sdformat-3.1.1.tar.bz2
 cd /tmp/sdformat-3.1.1
 mkdir build && cd build
