@@ -108,7 +108,7 @@ hg up gazebo6-revolve
 
 mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE="Release" \
-         -DCMAKE_INSTALL_PREFIX=/usr \
+         -DCMAKE_INSTALL_PREFIX=/usr/local \
          -DENABLE_SSE4=True \
          -DENABLE_TESTS_COMPILATION:BOOL=False
 make -j4 
