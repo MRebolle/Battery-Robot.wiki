@@ -79,9 +79,13 @@ pip install virtualenv
 brew tap osrf/simulation
 brew install ignition-math2 ogre player sdformat3 simbody
 
-#note by Matteo: I really doubt that this is the "dart" you need. This is the dart programming language from google.
--brew tap dart-lang/dart-
--brew install dart --with-content-shell --with-dartium-
+## These steps needs to be verified
+# Add dartsim/dart tap so formulae of dart and the dependencies will be found
+-brew tap dartsim/dart
+# Also add homebrew/science tap for libccd formula and flann formula
+-brew tap homebrew/science
+# Install brew (core only)
+-brew install dartsim5 --core-only
 
 brew update
 brew upgrade
