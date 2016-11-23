@@ -71,6 +71,18 @@ xcode-select --install
 
 Install XQuartz, which provides X11 support and is required by Gazebo and OGRE. XQuartz is available on http://www.xquartz.org/
 
+If you want the Dart engine enbled, follow these commands:
+*(These steps needs to be verified)*
+<pre>
+# Add dartsim/dart tap so formulae of dart and the dependencies will be found
+brew tap dartsim/dart
+# Also add homebrew/science tap for libccd formula and flann formula
+brew tap homebrew/science
+
+# Install brew (core only)
+brew install dartsim5 --core-only
+</pre>
+
 After that, run the following commands:
 <pre>
 brew install boost bullet doxygen ffmpeg freeimage gdal gts libtar protobuf protobuf-c python qt tbb tinyxml
@@ -78,14 +90,6 @@ pip install virtualenv
 
 brew tap osrf/simulation
 brew install ignition-math2 ogre player sdformat3 simbody
-
-## These steps needs to be verified
-# Add dartsim/dart tap so formulae of dart and the dependencies will be found
--brew tap dartsim/dart
-# Also add homebrew/science tap for libccd formula and flann formula
--brew tap homebrew/science
-# Install brew (core only)
--brew install dartsim5 --core-only
 
 brew update
 brew upgrade
