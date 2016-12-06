@@ -1,8 +1,17 @@
 Welcome to the revolve wiki!
 
-# Robot-Baby documentation
+# Running on real robots
 
 * [[Control of Raspberry Pi]]
+* [[Implementing ADC with photocell]]
+* [[Robot config file]]
+* [[Startup configuration]]
+* [[Setup of Workspace]]
+* [[Serial connection]]
+
+# Running on real robots - old
+
+* [[Control of Raspberry Pi _old_]]
 * [[Implementing ADC with photocell]]
 * [[Robot config file]]
 * [[Startup configuration]]
