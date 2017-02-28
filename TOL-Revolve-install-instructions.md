@@ -95,6 +95,17 @@ brew update
 brew upgrade
 </pre>
 
+*NOTE:* If this type of error occurred during build-time:
+
+> ld: library not found for -lintl
+> clang: error: linker command failed with exit code 1 (use -v to see invocation)
+
+gettext is not linked in /usr/include, so the following command will solve the problem:
+
+<pre>
+brew link --force gettext
+</pre>
+
 ## Building and installing Gazebo
 
 Before cloning repositories, make new empty directory, eg. @~/projects/revolve-simulator@ and clone repos there:
@@ -126,17 +137,6 @@ make install
 </pre>
 
 *NOTE:* After installation, if @gazebo@ could not be found, @-DCMAKE_INSTALL_PREFIX=/usr@ should be added to @cmake@ command and then @make -j4 install@ again. When this is done @gazebo@ command should be able to run in a terminal and get the default world.
-
-*NOTE:* If this type of error occurred during build-time:
-
-> ld: library not found for -lintl
-> clang: error: linker command failed with exit code 1 (use -v to see invocation)
-
-gettext is not linked in /usr/include, so the following command will solve the problem:
-
-<pre>
-brew link --force gettext
-</pre>
 
 *NOTE:* If you get an error compiling the video section of gazebo, apply this patch
 > https://bitbucket.org/osrf/gazebo/commits/df5f96a6695f8dbe8d05bb885aed2913a09170b9
