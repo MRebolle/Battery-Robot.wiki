@@ -100,7 +100,7 @@ brew install boost \
              python \
              tbb \
              tinyxml \
-             yaml-cpp \
+             yaml-cpp
 
 pip install virtualenv
 
