@@ -100,6 +100,7 @@ brew install protobuf protobuf-c
 brew install python
 brew install tbb
 brew install tinyxml
+brew install yaml-cpp
 
 pip install virtualenv
 
