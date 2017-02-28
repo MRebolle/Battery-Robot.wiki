@@ -85,22 +85,22 @@ brew install dartsim5 --core-only
 
 After that, run the following commands:
 <pre>
-brew install boost
-brew install bullet
-brew install cmake
-brew install doxygen
-brew install ffmpeg
-brew install freeimage
-brew install gdal
-brew install git
-brew install gts
-brew install hg
-brew install libtar
-brew install protobuf protobuf-c
-brew install python
-brew install tbb
-brew install tinyxml
-brew install yaml-cpp
+brew install boost \
+             bullet \
+             cmake \
+             doxygen \
+             ffmpeg \
+             freeimage \
+             gdal \
+             git \
+             gts \
+             hg \
+             libtar \
+             protobuf protobuf-c \
+             python \
+             tbb \
+             tinyxml \
+             yaml-cpp \
 
 pip install virtualenv
 
@@ -109,10 +109,10 @@ brew tap-pin cartr/qt4
 brew install cartr/qt4/qt --without-webkit
 
 brew tap osrf/simulation
-brew install ignition-math2
-brew install ogre
-brew install sdformat3
-brew install simbody
+brew install ignition-math2 \
+             ogre \
+             sdformat3 \
+             simbody \
 # brew install player
 
 brew update
