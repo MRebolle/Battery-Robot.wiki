@@ -169,7 +169,7 @@ Set the path to your value of course. This should compile the tol resources. To 
 
 The final steps is to get the Python dependencies for tol-revolve ready so we can run that. For this you need virtualenv; I've no idea how to install that on Mac but it shouldn't be difficult (brew install virtualenv or something might work). Then:
 <pre>
-cd tol-revolve
+cd $SIM_HOME/tol-revolve
 virtualenv .venv
 . .venv/bin/activate
 pip install -r requirements.txt
