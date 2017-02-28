@@ -4,7 +4,7 @@
 
 ### Install on Ubuntu
 
-This part of manual is for Ubuntu 14.04.2 (Trusty) or newer, but probably will work without problems on other debian based distributions. First, make sure that the Ubuntu pre-compiled binaries are removed.
+This part of manual is for Ubuntu 14.04.2 (Trusty) or newer, but probably will work without problems on other Debian based distributions. First, make sure that the Ubuntu pre-compiled binaries are removed.
 <pre>
 sudo apt-get purge '.*gazebo.*' '.*sdformat.*' '.*ignition-math.*'
 </pre>
@@ -63,7 +63,7 @@ sudo make install
 
 ### Install on Mac OS X
 
-First, if not alredy available, install Homebrew:
+First, if not already available, install Homebrew:
 <pre>
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 xcode-select --install
@@ -71,7 +71,7 @@ xcode-select --install
 
 Install XQuartz, which provides X11 support and is required by Gazebo and OGRE. XQuartz is available on http://www.xquartz.org/
 
-If you want the Dart engine enbled, follow these commands:
+*NOTE:*  If you want the Dart engine enabled, follow these commands:
 *(These steps needs to be verified)*
 <pre>
 # Add dartsim/dart tap so formulae of dart and the dependencies will be found
@@ -85,11 +85,34 @@ brew install dartsim5 --core-only
 
 After that, run the following commands:
 <pre>
-brew install boost bullet doxygen ffmpeg freeimage gdal gts libtar protobuf protobuf-c python qt tbb tinyxml
+brew install boost
+brew install bullet
+brew install cmake
+brew install doxygen
+brew install ffmpeg
+brew install freeimage
+brew install gdal
+brew install git
+brew install gts
+brew install hg
+brew install libtar
+brew install protobuf protobuf-c
+brew install python
+brew install tbb
+brew install tinyxml
+
 pip install virtualenv
 
+brew tap cartr/qt4
+brew tap-pin cartr/qt4
+brew install cartr/qt4/qt --without-webkit
+
 brew tap osrf/simulation
-brew install ignition-math2 ogre player sdformat3 simbody
+brew install ignition-math2
+brew install ogre
+brew install sdformat3
+brew install simbody
+# brew install player
 
 brew update
 brew upgrade
@@ -165,7 +188,7 @@ cmake -DCMAKE_BUILD_TYPE="Release"  -DREVOLVE_BUILD_PATH="`pwd`/../../revolve/bu
 make -j4
 </pre>
 
-Set the path to your value of course. This should compile the tol resources. To test whether all is working as expected, go into the `tol/tools` directory and run `./runbenchmark`. Although this loads an empty world, it should display "World plugin loaded" if the tol plugin is successfully compiled and loaded.
+Set the path to your value of course. This should compile the ToL resources. To test whether all is working as expected, go into the `tol/tools` directory and run `./runbenchmark`. Although this loads an empty world, it should display "World plugin loaded" if the ToL plug-in is successfully compiled and loaded.
 
 The final steps is to get the Python dependencies for tol-revolve ready so we can run that. For this you need virtualenv; I've no idea how to install that on Mac but it shouldn't be difficult (brew install virtualenv or something might work). Then:
 <pre>
@@ -179,7 +202,7 @@ Oh, if virtualenv installs a different version than Python 2.x by default you'll
 
 ## Running tests and demo
 
-Alright, with all that installed you should be able to run the basic demos. The `tol-revolve/tools` directory is a mess but contains some useful scripts. Running `./nemodemo` from there should launch the interactive evolution demo for instance. Note that this will in fact launch three separate things:
+All right, with all that installed you should be able to run the basic demos. The `tol-revolve/tools` directory is a mess but contains some useful scripts. Running `./nemodemo` from there should launch the interactive evolution demo for instance. Note that this will in fact launch three separate things:
 
 * Gazebo (server + client)
 * The body analyzer (a separate instance of gzserver to analyze body intersections)
@@ -201,4 +224,4 @@ cd tol-revolve
 python scripts/slowdown.py
 </pre>
 
-This script will do nothing more than insert a robot consisting of one simple block into the world, wait for approximately 5 seconds simulation time, remove the block and repeat. For each sequence it records the wallclock time required for these 5 simulation seconds. It prints four values: the time taken, the average time over the last max 10, the "real time factor" (rtf) (i.e. sim time / time) and the average real time factor. A typical run starts at an rtf of about 50 for me but rapidly decreases as more robots are deleted / added. But there must be something that isn't cleaned up properly. I wish I could be of more help here but I haven't had the time to investigate this properly myself.
+This script will do nothing more than insert a robot consisting of one simple block into the world, wait for approximately 5 seconds simulation time, remove the block and repeat. For each sequence it records the wall-clock time required for these 5 simulation seconds. It prints four values: the time taken, the average time over the last max 10, the "real time factor" (rtf) (i.e. sim time / time) and the average real time factor. A typical run starts at an RTF of about 50 for me but rapidly decreases as more robots are deleted / added. But there must be something that isn't cleaned up properly. I wish I could be of more help here but I haven't had the time to investigate this properly myself.
