@@ -103,6 +103,8 @@ Before cloning repositories, make new empty directory, eg. @~/projects/revolve-s
 mkdir -p ~/projects/revolve-simulator
 cd ~/projects/revolve-simulator
 
+export SIM_HOME=`pwd`
+
 git clone https://github.com/ci-group/gazebo.git -b gazebo6-revolve
 git clone https://github.com/ci-group/revolve.git -b working
 git clone https://github.com/ci-group/tol-revolve.git
@@ -112,7 +114,7 @@ git clone https://github.com/ci-group/revolve-brain.git
 Cloning Gazebo repository may take a while. Next step is to checkout to @gazebo6-revolve@ branch.
 
 <pre>
-cd gazebo
+cd $SIM_HOME/gazebo
 
 mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE="Release" \
@@ -144,6 +146,7 @@ brew link --force gettext
 Next up is compiling Revolve. Go into the @revolve@ directory and do:
 
 <pre>
+cd $SIM_HOME/revolve
 mkdir build && cd build
 cmake -DCMAKE_BUILD_TYPE="Release" -DLOCAL_BUILD_DIR=1 ../cpp
 make -j4
@@ -156,6 +159,7 @@ make -j4
 The next step is compiling TOL-Revolve. Go into that directory, and:
 
 <pre>
+cd $SIM_HOME/tol-revolve
 mkdir build && cd build
 cmake -DCMAKE_BUILD_TYPE="Release"  -DREVOLVE_BUILD_PATH="`pwd`/../../revolve/build" ../cpp
 make -j4
