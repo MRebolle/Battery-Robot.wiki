@@ -93,6 +93,7 @@ brew install boost \
              freeimage \
              gdal \
              git \
+             gsl \
              gts \
              hg \
              libtar \
