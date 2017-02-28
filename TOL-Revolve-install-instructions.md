@@ -112,7 +112,7 @@ brew tap osrf/simulation
 brew install ignition-math2 \
              ogre \
              sdformat3 \
-             simbody \
+             simbody
 # brew install player
 
 brew update
