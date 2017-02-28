@@ -103,16 +103,16 @@ Before cloning repositories, make new empty directory, eg. @~/projects/revolve-s
 mkdir -p ~/projects/revolve-simulator
 cd ~/projects/revolve-simulator
 
-hg clone https://bitbucket.org/ElteHupkes/gazebo
-git clone https://github.com/ElteHupkes/revolve.git
-git clone https://github.com/ElteHupkes/tol-revolve.git
+git clone https://github.com/ci-group/gazebo.git -b gazebo6-revolve
+git clone https://github.com/ci-group/revolve.git -b working
+git clone https://github.com/ci-group/tol-revolve.git
+git clone https://github.com/ci-group/revolve-brain.git
 </pre>
 
 Cloning Gazebo repository may take a while. Next step is to checkout to @gazebo6-revolve@ branch.
 
 <pre>
 cd gazebo
-hg up gazebo6-revolve
 
 mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE="Release" \
