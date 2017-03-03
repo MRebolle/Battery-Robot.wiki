@@ -173,7 +173,9 @@ Next up is compiling Revolve. Go into the @revolve@ directory and do:
 <pre>
 cd $SIM_HOME/revolve
 mkdir build && cd build
-cmake -DCMAKE_BUILD_TYPE="Release" -DLOCAL_BUILD_DIR=1 ../cpp
+cmake ../cpp \
+      -DCMAKE_BUILD_TYPE="Release" \
+      -DLOCAL_BUILD_DIR=1 
 make -j4
 </pre>
 
@@ -186,7 +188,9 @@ The next step is compiling TOL-Revolve. Go into that directory, and:
 <pre>
 cd $SIM_HOME/tol-revolve
 mkdir build && cd build
-cmake -DCMAKE_BUILD_TYPE="Release"  -DREVOLVE_BUILD_PATH="`pwd`/../../revolve/build" ../cpp
+cmake ../cpp \
+      -DCMAKE_BUILD_TYPE="Release" \
+      -DREVOLVE_BUILD_PATH="`pwd`/../../revolve/build" 
 make -j4
 </pre>
 
