@@ -9,6 +9,7 @@ ln -s /System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/X11 /usr/loca
 
 svn co http://svn.openscenegraph.org/osg/OpenSceneGraph/tags/OpenSceneGraph-3.4.0 OpenSceneGraph
 cd OpenSceneGraph
+# NOTE: Apply this patch https://trac.macports.org/attachment/ticket/51223/patch-ffmpeg3.txt
 mkdir -p build && cd build
 cmake -DOSG_WINDOWING_SYSTEM=X11 ..
 make -j4
