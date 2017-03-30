@@ -18,7 +18,7 @@ sudo make install
 
 Then compile Robogen:
 <pre>
-git clone https://github.com/lis-epfl/robogen
+git clone https://github.com/milanjelisavcic/robogen
 cd robogen
 mkdir -p build && cd build
 cmake -DCMAKE_BUILD_TYPE=Release -G"Unix Makefiles" ../src/
