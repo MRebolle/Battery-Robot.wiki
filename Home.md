@@ -2,7 +2,7 @@ The **Revolve** software is designed as a tool for performing artificial evoluti
 
 **NOTE:** _Project is still under development, so it may still experience some inconsistencies between different modules._
 
-# Getting Started with Software Suite
+# Getting Started with the Software Suite
 * [[Introduction]]
 
 # Working with Software
