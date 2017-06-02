@@ -5,9 +5,9 @@ The **Revolve** software is designed as a tool for performing artificial evoluti
 # Getting Started with the Software Suite
 * [[Introduction]]
 
-# Working with Software
+# Working with the Simulation
 
-# Working with Hardware
+# Working with the Hardware
 
 # Experiments
 * [[Improving RL power for on-line evolution of gaits in modular robots]]
