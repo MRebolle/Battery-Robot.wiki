@@ -1,4 +1,6 @@
-Welcome to the revolve wiki!
+The **Revolve** software is designed as a tool for performing artificial evolution experiments for the **Triangle of Life** project. The software suite consists of several components designed to work in a simulation and on a real hardware. The main Revolve project is designed as a wrapper to Gazebo, a 3D robotic simulator. Apart from it, several projects are separated with the idea to be able to use them in a simulation and on a real hardware.
+
+**NOTE:** _Project is still under development, so it may still experience some inconsistencies between different modules._
 
 # Running on real robots
 
