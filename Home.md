@@ -6,8 +6,17 @@ The **Revolve** software is designed as a tool for performing artificial evoluti
 * [[Introduction]]
 
 # Working with the Simulation
+* [[Installing the simulation suite]]
+* [[Working with the simulation]]
+* [[Viewing the robots]]
+* [[Debugging plug-ins]]
 
 # Working with the Hardware
+* [[Setting on a Raspberry PI]]
+* [[Installing up a Raspberry PI]]
+* [[Working with the hardware]]
+* [[Using a 3D printer]]
+* [[Modelling 3D components]]
 
 # Experiments
 * [[Improving RL power for on-line evolution of gaits in modular robots]]
