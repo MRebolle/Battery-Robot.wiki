@@ -1,5 +1,5 @@
 This page contains the detailed description of the research described in the paper:
-> **Real-World Evolution of Robot Morphologies: A Proof of Concept.** / Jelisavcic, M.J.; De Carlo, Matteo; Hupkes, Elte; Eustratiadis, Panagiotis; Orlowski, Jakub; Haasdijk, Evert; E. Auerbach, Joshua; Eiben, A.E.
+> **Real-World Evolution of Robot Morphologies: A Proof of Concept.** / Jelisavcic, Milan; De Carlo, Matteo; Hupkes, Elte; Eustratiadis, Panagiotis; Orlowski, Jakub; Haasdijk, Evert; E. Auerbach, Joshua; Eiben, A.E.
 >
 > In: Artificial life, Vol. 23, No. 2, 06.2017, p. 206-235.
 >
