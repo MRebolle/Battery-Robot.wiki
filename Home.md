@@ -19,7 +19,7 @@ The **Revolve** software is designed as a tool for performing artificial evoluti
 * [[Modelling 3D components]]
 
 # Experiments
-* [[Improving RL power for on-line evolution of gaits in modular robots]]
+* [[Improving RL Power for On-Line Evolution of Gaits in Modular Robots]]
 * [[Real-World Evolution of Robot Morphologies: A Proof of Concept]]
 * [[Benefits of Lamarckian Evolution for Morphologically Evolving Robots]]
 * [[Analysis of Lamarckian Evolution in Morphologically Evolving Robots]]
