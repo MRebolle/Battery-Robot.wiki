@@ -1,7 +1,5 @@
 This page contains the detailed description of the research described in the paper:
-> **Benefits of Lamarckian Evolution for Morphologically Evolving Robots.** / Jelisavcic, Milan; Kiesel, Rafael; Haasdijk, Evert; Eiben, A.E.
->
-> 2017. Poster session presented at The Genetic and Evolutionary Computation Conference, Berlin, Germany.
+> **Benefits of Lamarckian Evolution for Morphologically Evolving Robots.** / Jelisavcic, Milan; Kiesel, Rafael; Haasdijk, Evert; Eiben, A.E. 2017. Poster session presented at The Genetic and Evolutionary Computation Conference, Berlin, Germany.
 >
 > [ **[VUPortal][VUPortal]** . [DOI][DOI] . [ResearchGate][ResearchGate] . [BibTeX](#citation) ]
 
