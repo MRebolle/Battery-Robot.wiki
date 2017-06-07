@@ -1,1 +1,1 @@
-For more information about the concept visit http://evosphere.eu/ 
+For more information about the Triangle of Life concept visit http://evosphere.eu/.
