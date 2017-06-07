@@ -24,16 +24,12 @@ This page contains the detailed description of the research described in the pap
 If you use any of this code in your work, please consider citing:
 
 ```
-
-@inbook{jelisavcic2016improving,
-title = "Improving RL Power for On-Line Evolution of Gaits in Modular Robots",
-author = "Milan Jelisavcic and {De Carlo}, Matteo and Evert Haasdijk and A.E. Eiben",
-year = "2016",
-month = "12",
-doi = "10.1109/SSCI.2016.7850166",
-pages = "1--8",
-booktitle = "2016 IEEE Symposium Series on Computational Intelligence, SSCI 2016",
-publisher = "Institute of Electrical and Electronics Engineers, Inc.",
+@conference{jelisavcic2017benefits,
+title = "Benefits of Lamarckian Evolution for Morphologically Evolving Robots",
+author = "Milan Jelisavcic and Rafael Kiesel and Evert Haasdijk and A.E. Eiben",
+year = "2017",
+month = "4",
+doi = "10.1145/3067695.3076046",
 }
 ```
 
