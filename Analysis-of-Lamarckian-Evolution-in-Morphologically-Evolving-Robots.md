@@ -1,6 +1,5 @@
 This page contains the detailed description of the research described in the paper:
-> **Analysis of Lamarckian Evolution in Morphologically Evolving Robots.** / Jelisavcic, Milan; Kiesel, Rafael; Haasdijk, Evert; Eiben, A.E.
-2017. Paper presented at ECAL, Lyon, France.
+> **Analysis of Lamarckian Evolution in Morphologically Evolving Robots.** / Jelisavcic, Milan; Kiesel, Rafael; Haasdijk, Evert; Eiben, A.E. 2017. Paper presented at ECAL, Lyon, France.
 >
 > [ **[VUPortal][VUPortal]** . [DOI][DOI] . [ResearchGate][ResearchGate] . [BibTeX](#citation) ]
 
