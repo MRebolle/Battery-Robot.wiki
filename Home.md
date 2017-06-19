@@ -4,12 +4,16 @@ The **Revolve** software is designed as a tool for performing artificial evoluti
 
 # Getting Started with the Software Suite
 * [[Introduction]]
+* [[System description]]
+* [[Technical description]]
 
 # Working with the Simulation
 * [[Installing the simulation suite]]
 * [[Working with the simulation]]
 * [[Viewing the robots]]
 * [[Debugging plug-ins]]
+* [[Running experiments]]
+* [[Building Robogen]]
 
 # Working with the Hardware
 * [[Setting on a Raspberry PI]]
@@ -17,6 +21,16 @@ The **Revolve** software is designed as a tool for performing artificial evoluti
 * [[Working with the hardware]]
 * [[Using a 3D printer]]
 * [[Modelling 3D components]]
+* [[Configuring PI hat]]
+***
+* [[Control of Raspberry Pi]]
+* [[Implementing ADC with photocell]]
+* [[Robot config file]]
+* [[Startup configuration]]
+* [[Setup of Workspace]]
+* [[Serial connection]]
+
+* [[Control of Raspberry Pi _old_]]
 
 # Experiments
 * [[Improving RL Power for On-Line Evolution of Gaits in Modular Robots]]
@@ -26,33 +40,5 @@ The **Revolve** software is designed as a tool for performing artificial evoluti
 
 ***
 
-# Running on real robots
-
-* [[Control of Raspberry Pi]]
-* [[Implementing ADC with photocell]]
-* [[Robot config file]]
-* [[Startup configuration]]
-* [[Setup of Workspace]]
-* [[Serial connection]]
-
-# Running on real robots - old
-
-* [[Control of Raspberry Pi _old_]]
-* [[Implementing ADC with photocell]]
-* [[Robot config file]]
-* [[Startup configuration]]
-* [[Setup of Workspace]]
-* [[Serial connection]]
-
-# TOL-Revolve documentation
-
-* [[System description]]
-* [[Technical description]]
-
-## Technical documentation
-
 * [[TOL-Revolve install instructions]]
 * [[Usage of server machine]]
-* [[Running experiments]]
-* [[Building Robogen]]
-* [[Configuring PI hat]]
