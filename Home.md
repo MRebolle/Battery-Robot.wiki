@@ -40,5 +40,4 @@ The **Revolve** software is designed as a tool for performing artificial evoluti
 
 ***
 
-* [[TOL-Revolve install instructions]]
 * [[Usage of server machine]]
