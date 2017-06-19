@@ -1,11 +1,12 @@
 
-    _________________________
-    / Premature optimization \
-    | is the root of         |
-    | all evil.              |
-    |                        |
-    \ -- D.E. Knuth          /
-    -------------------------
+    _________________
+    / Premature      \
+    | optimization   |
+    | is the root of |
+    | all evil.      |
+    |                |
+    \ -- D.E. Knuth  /
+    -----------------
         \   ^__^
          \  (oo)\_______
             (__)\       )\/\
