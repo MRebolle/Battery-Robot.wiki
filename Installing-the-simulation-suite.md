@@ -2,6 +2,8 @@ Here we provide instructions for Ubuntu Linux, and Mac OS operating systems.  If
 
 ## Ubuntu Linux
 
+[[Build instructions for Ubuntu 16.04]]
+
 This part of manual is for Ubuntu 14.04.2 (Trusty) or newer, but probably will work without problems on other Debian based distributions. First, make sure that the Ubuntu pre-compiled binaries are removed.
 <pre>
 sudo apt-get purge '.*gazebo.*' '.*sdformat.*' '.*ignition-math.*'
