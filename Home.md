@@ -14,6 +14,7 @@ The **Revolve** software is designed as a tool for performing artificial evoluti
 * [[Debugging plug-ins]]
 * [[Running experiments]]
 * [[Building Robogen]]
+* [[Parallelization]]
 
 # Working with the Hardware
 * [[Setting on a Raspberry PI]]
