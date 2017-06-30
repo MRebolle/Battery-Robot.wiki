@@ -9,6 +9,7 @@ The **Revolve** software is designed as a tool for performing artificial evoluti
 
 # Working with the Simulation
 * [[Installing the simulation suite]]
+** [[Build instructions for Ubuntu 16.04]]
 * [[Working with the simulation]]
 * [[Viewing the robots]]
 * [[Debugging plug-ins]]
