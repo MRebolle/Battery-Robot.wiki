@@ -6,6 +6,8 @@ The **Revolve** software is designed as a tool for performing artificial evoluti
 * [[Introduction]]
 * [[System description]]
 * [[Technical description]]
+* [[Git commit message guidelines]]
+* [[Code style guidelines]]
 
 # Working with the Simulation
 * [[Installing the simulation suite]]
