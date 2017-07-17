@@ -1,0 +1,89 @@
+A tool is provided in Gazebo (and other repositories) to check for correct style. Your code must have no errors after running the following command from the root of the source tree:
+
+    sh tools/code_check.sh
+
+The tool does not catch all style errors. See the Style section below for more information.
+
+
+# Coding Rules
+
+1. Write tests
+
+> A pull request will only be accepted if it has tests. See the Test coverage section below for more information.
+
+2. Compiler warnings
+
+> Code must have zero compile warnings. This currently only applies to Linux.
+
+3. Documentation
+
+> Document all your code. Every class, function, member variable must have doxygen comments. All code in source files must have documentation that describes the functionality. This will help reviewers, and future developers.
+
+4. Small commits
+
+> A large pull request is hard to review, and will take a long time. It is worth your time to split a large pull request into multiple smaller pull requests.
+
+
+# Style
+
+1. `this` pointer
+
+> All class attributes and member functions must be accessed using the this-> pointer. Here is an example.
+
+2. Underscore function parameters
+
+> All function parameters must start with an underscore. Here is an example.
+
+3. Do not cuddle braces
+
+> All braces must be on their own line. Here is an example.
+
+4. Multi-line code blocks
+
+> If a block of code spans multiple lines and is part of a flow control statement, such as an `if`, then it must be wrapped in braces. Here is an example
+
+5. `++` operator
+
+> This occurs mostly in for loops. Prefix the `++` operator, which is slightly more efficient than postfix in some cases.
+
+6. PIMPL/Opaque pointer
+
+> If you are writing a new class, it must use a private data pointer. Here is an example, and you can read more here.
+
+7. `const` functions
+
+> Any class function that does not change a member variable should be marked as `const`. Here is an example.
+
+8. `const` parameters
+
+> All parameters that are not modified by a function should be marked as `const`. This applies to parameters that are passed by reference, pointer, and value. Here is an example.
+
+9. Pointer and reference variables
+
+> Place the `*` and `&` next to the variable name, not next to the type. For example: `int &variable` is good, but `int&` variable is not. Here is an example.
+
+10. Camel case
+
+> In general, everything should use camel case. Exceptions include `SDF` element names, and `protobuf` variable names. Here is an example.
+
+11. Class function names
+
+> Class functions must start with a capital letter, and capitalize every word.
+> `void MyFunction();` : Good
+> `void myFunction();` : Bad
+> `void my_function();` : Bad
+
+12. Variable names
+
+> Variables must start with a lower case letter, and capitalize every word thereafter.
+> `int myVariable;` : Good
+> `int myvariable;` : Bad
+> `int my_variable;` : Bad
+
+13. No inline comments
+
+> `//` style comments may not be placed on the same line as code.
+> `speed *= 0.44704; // miles per hour to meters per second` : Bad
+
+
+[gazebo-source](http://gazebosim.org/tutorials?tut=contrib_code&cat=development)
