@@ -69,20 +69,27 @@ The tool does not catch all style errors. See the Style section below for more i
 11. Class function names
 
 > Class functions must start with a capital letter, and capitalize every word.
+> 
 > `void MyFunction();` : Good
+> 
 > `void myFunction();` : Bad
+> 
 > `void my_function();` : Bad
 
 12. Variable names
 
 > Variables must start with a lower case letter, and capitalize every word thereafter.
+> 
 > `int myVariable;` : Good
+> 
 > `int myvariable;` : Bad
+> 
 > `int my_variable;` : Bad
 
 13. No inline comments
 
 > `//` style comments may not be placed on the same line as code.
+> 
 > `speed *= 0.44704; // miles per hour to meters per second` : Bad
 
 
