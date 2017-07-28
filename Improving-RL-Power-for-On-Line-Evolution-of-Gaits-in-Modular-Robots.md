@@ -1,5 +1,5 @@
 This page contains the detailed description of the research described in the paper:
-> **Improving RL power for on-line evolution of gaits in modular robots.** / Jelisavcic, Milan; De Carlo, Matteo; Haasdijk, Evert; Eiben, A.E.
+> **Improving RL Power for On-Line Evolution of Gaits in Modular Robots.** / Jelisavcic, Milan; De Carlo, Matteo; Haasdijk, Evert; Eiben, A.E.
 >
 > 2016 IEEE Symposium Series on Computational Intelligence, SSCI 2016. Institute of Electrical and Electronics Engineers, Inc., 2016. p. 1-8 7850166.
 >
@@ -28,7 +28,7 @@ If you use any of this code in your work, please consider citing:
 ```
 
 @inbook{jelisavcic2016improving,
-title = "Improving RL power for on-line evolution of gaits in modular robots",
+title = "Improving RL Power for On-Line Evolution of Gaits in Modular Robots",
 author = "Milan Jelisavcic and {De Carlo}, Matteo and Evert Haasdijk and A.E. Eiben",
 year = "2016",
 month = "12",
