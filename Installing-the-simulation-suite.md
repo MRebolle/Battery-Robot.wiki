@@ -142,7 +142,7 @@ cd ~/projects/revolve-simulator
 export SIM_HOME=`pwd`
 
 git clone https://github.com/ci-group/gazebo.git -b gazebo6-revolve
-git clone https://github.com/ci-group/revolve.git -b working
+git clone https://github.com/ci-group/revolve.git
 git clone https://github.com/ci-group/tol-revolve.git
 git clone https://github.com/ci-group/revolve-brain.git
 </pre>
