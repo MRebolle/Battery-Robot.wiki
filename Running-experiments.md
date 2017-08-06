@@ -3,7 +3,7 @@
 After you've made sure that everything is up to date (I made changes to all repos recently) you can try running online evolve yourself. This should now be as simple as 
 
 <pre>
-. venv/bin/activate
+. .venv/bin/activate
 cd tol/scripts/online-evolve
 </pre>
 
