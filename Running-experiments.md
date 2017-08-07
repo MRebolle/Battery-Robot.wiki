@@ -4,7 +4,7 @@ After you've made sure that everything is up to date (I made changes to all repo
 
 <pre>
 . .venv/bin/activate
-cd tol/scripts/online-evolve
+cd scripts/online-evolve
 </pre>
 
 and from there running (with venv enabled) 
