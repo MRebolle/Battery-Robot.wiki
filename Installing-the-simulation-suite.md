@@ -208,6 +208,9 @@ pip install -r requirements.txt
 
 Oh, if virtualenv installs a different version than Python 2.x by default you'll have to change that. It's 2.7.6 for me atm.
 
+
+***
+*NOTE: * This part is outdated, not worth of reading for now.
 ## Running tests and demo
 
 All right, with all that installed you should be able to run the basic demos. The `tol-revolve/tools` directory is a mess but contains some useful scripts. Running `./nemodemo` from there should launch the interactive evolution demo for instance. Note that this will in fact launch three separate things:
