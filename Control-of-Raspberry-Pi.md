@@ -1,5 +1,3 @@
-# Control of Raspberry Pi
-
 ## Logging in
 
 To log in to a robot, find his ip address (you can use nmap/zenmap and do a pingscan) and log in:
