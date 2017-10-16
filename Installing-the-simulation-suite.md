@@ -54,7 +54,7 @@ cd /tmp
 wget http://osrf-distributions.s3.amazonaws.com/sdformat/releases/sdformat-3.1.1.tar.bz2
 tar -xaf /tmp/sdformat-3.1.1.tar.bz2
 cd /tmp/sdformat-3.1.1
-mkdir build && cd build
+mkdir -p build && cd build
 cmake .. -DCMAKE_BUILD_TYPE="Release" \
          -DCMAKE_INSTALL_PREFIX=/usr
 make -j4
@@ -154,7 +154,7 @@ Cloning Gazebo repository may take a while. Next step is to checkout to @gazebo6
 <pre>
 cd $SIM_HOME/gazebo
 
-mkdir build && cd build
+mkdir -p build && cd build
 cmake .. -DCMAKE_BUILD_TYPE="Release" \
          -DCMAKE_INSTALL_PREFIX=/usr/local \
          -DENABLE_SSE4=True \
@@ -174,7 +174,7 @@ Next up is compiling Revolve. Go into the @revolve@ directory and do:
 
 <pre>
 cd $SIM_HOME/revolve
-mkdir build && cd build
+mkdir -p build && cd build
 cmake ../cpp \
       -DCMAKE_BUILD_TYPE="Release" \
       -DLOCAL_BUILD_DIR=1 
@@ -189,7 +189,7 @@ The next step is compiling TOL-Revolve. Go into that directory, and:
 
 <pre>
 cd $SIM_HOME/tol-revolve
-mkdir build && cd build
+mkdir -p build && cd build
 cmake ../cpp \
       -DCMAKE_BUILD_TYPE="Release" \
       -DREVOLVE_BUILD_PATH="`pwd`/../../revolve/build" 
