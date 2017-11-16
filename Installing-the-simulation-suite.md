@@ -163,7 +163,7 @@ make -j4
 make install
 </pre>
 
-*NOTE:* After installation, if @gazebo@ could not be found, @-DCMAKE_INSTALL_PREFIX=/usr@ should be added to @cmake@ command and then @make -j4 install@ again. When this is done @gazebo@ command should be able to run in a terminal and get the default world.
+*NOTE:* After installation, if `gazebo` could not be found, `-DCMAKE_INSTALL_PREFIX=/usr` should be added to `cmake` command and then `make -j4 install` again. When this is done `gazebo` command should be able to run in a terminal and get the default world.
 
 *NOTE:* If you get an error compiling the video section of gazebo, apply this patch
 > https://bitbucket.org/osrf/gazebo/commits/df5f96a6695f8dbe8d05bb885aed2913a09170b9
