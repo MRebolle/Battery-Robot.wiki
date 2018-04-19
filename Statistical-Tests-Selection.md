@@ -5,17 +5,25 @@ Here is presented a division in the interest of making the selection process eas
 |                                                           |                                                                  | Type of Data                                                |                                              |                                               |
 |:---------------------------------------------------------:|------------------------------------------------------------------|-------------------------------------------------------------|----------------------------------------------|-----------------------------------------------|
 |                         _**Goal**_                        | **Measurement (from Gaussian Population)**                       | **Rank, Score, or Measurement (from Non- Gaussian Population)** | **Binomial,(Two Possible Outcomes)**             | **Survival Time**                                 |
-|                   **Describe one group**                  | [Mean](#mean), SD                                                         | Median, interquartile range                                 | Proportion                                   | Kaplan Meier survival curve                   |
-|       **Compare one group to a hypothetical value**       | One-sample ttest                                                 | Wilcoxon test                                               | Chi-square,or,Binomial test **               |                                               |
-|              **Compare two unpaired groups**              | Unpaired t test                                                  | Mann-Whitney test                                           | Fisher's test,(chi-square for large samples) | Log-rank test or Mantel-Haenszel*             |
-|               **Compare two paired groups**               | Paired t test                                                    | Wilcoxon test                                               | McNemar's test                               | Conditional proportional hazards regression*  |
-|         **Compare three or more unmatched groups**        | One-way ANOVA                                                    | Kruskal-Wallis test                                         | Chi-square test                              | Cox proportional hazard regression**          |
+|                   **Describe one group**                  | [mean](#mean), [sd](#standard_deviation)                                                         | [Median](#median), [interquartile range](#interquartile_range)                                 | [Proportion](#proportion)                                   | [Kaplan-Meier survival curve](#Kaplan-Meier_survival_curve)                   |
+|       **Compare one group to a hypothetical value**       | [One-sample t-test](#One-sample_t-test)                                                 | [Wilcoxon test](#Wilcoxon_test)                                               | [Chi-square,or,Binomial test **               |                                               |
+|              **Compare two unpaired groups**              | [Unpaired t-test](#Unpaired_t-test)                                                  | Mann-Whitney test                                           | Fisher's test,(chi-square for large samples) | Log-rank test or Mantel-Haenszel*             |
+|               **Compare two paired groups**               | [Paired t-test](#Paired_t-test)                                                    | [Wilcoxon test](#Wilcoxon_test)                                               | McNemar's test                               | Conditional proportional hazards regression*  |
+|         **Compare three or more unmatched groups**        | [One-way ANOVA](#One-way_ANOVA)                                                    | [Kruskal-Wallis test](#Kruskal-Wallis_test)                                         | Chi-square test                              | Cox proportional hazard regression**          |
 |          **Compare three or more matched groups**         | Repeated-measures ANOVA                                          | Friedman test                                               | Cochrane Q**                                 | Conditional proportional hazards regression** |
 |       **Quantify association between two variables**      | Pearson correlation                                              | Spearman correlation                                        | Contingency coefficients**                   |                                               |
 |      **Predict value from another measured variable**     | Simple linear regression, or, Nonlinear regression               | Nonparametric regression**                                  | Simple logistic regression*                  | Cox proportional hazard regression*           |
 | **Predict value from several measured or binomial variables** | Multiple linear regression*, or, Multiple nonlinear regression** |                                                             | Multiple logistic regression*                | Cox proportional hazard regression*           |
 
 # Statistical Tests
-## Mean
+## One-way ANOVA
+## Average value
+### Mean
+### Median
+### Standard Deviation
+## Kruskal-Wallis test
+## One-sample t-test
+## Pearson correlation
+## Wilcox test
 
 [1] Table summary is extracted from: https://www.graphpad.com/support/faqid/1790/
