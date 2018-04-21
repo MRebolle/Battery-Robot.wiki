@@ -57,6 +57,18 @@ The dependent variable must be continuous (interval/ratio).
 * Implementation in [R](https://www.r-bloggers.com/paired-students-t-test/): `t.test(a,b, paired=TRUE)`
 * Implementation in [Python](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_rel.html): `scipy.stats.ttest_rel(a, b, axis=0, nan_policy='propagate')`
 
+## Unaired t-test
+The **paired t-test** is a statistical test used for testing whether the slope of a regression line differs significantly from 0.
+### Assumption
+1. The observations are independent of one another.
+1. The dependent variable should be approximately normally distributed.
+1. The dependent variable should not contain any outliers.
+1. The data is continuous.
+1. The groups should have equal variance.
+### Implementations
+* Implementation in [R](https://www.r-bloggers.com/paired-students-t-test/): `t.test(x, y, alternative="two.sided", var.equal=FALSE)`
+* Implementation in [Python](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html): `scipy.stats.ttest_ind(a, b, axis=0, equal_var=True, nan_policy='propagate')`
+
 ## Wilcoxon test
 The **Wilcoxon test** is a non-parametric statistical test used to compare two related samples, matched samples, or repeated measurements on a single sample to assess whether their population mean ranks differ.
 ### Assumption
