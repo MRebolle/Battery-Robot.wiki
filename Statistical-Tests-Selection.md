@@ -26,22 +26,33 @@ Here is presented a division in the interest of making the selection process eas
 ## Pearson correlation
 
 ## One-sample t-test
-The **one-sample t-test** is a statistical test used for testing the null hypothesis that the population mean is equal to a specified value **_mu_0_**.
+The **one-sample t-test** is a statistical test used for testing the null hypothesis that the population mean is equal to a specified value `mu_0`.
 ### Assumption
 1. The dependent variable must be continuous (interval/ratio).
 1. The observations are independent of one another.
 1. The dependent variable should be approximately normally distributed.
 1. The dependent variable should not contain any outliers.
 ### Implementations
-* Implementation in [R](https://www.r-bloggers.com/one-sample-students-t-test/): `t.test(a, mu=example_mu)`
+* Implementation in [R](https://www.r-bloggers.com/one-sample-students-t-test/): `t.test(a, mu=mu_0)`
 * Implementation in [Python](https://docs.scipy.org/doc/scipy-0.14.0/reference/generated/scipy.stats.ttest_1samp.html): `scipy.stats.ttest_1samp(a, popmean, axis=0)`
 
 ## Two-sample t-test
+The **one-sample t-test** is a statistical test used for testing the null hypothesis such that the means of two populations are equal.
+### Assumption
+1. The populations from which the samples have been drawn should be normal - appropriate statistical methods exist for testing this assumption (e.g. the Kolmogorov Smirnov non-parametric test).
+1. The standard deviation of the populations is unknown. This assumption can be tested by the F-test.
+1. Samples have to be randomly drawn independent of each other.
 ### Implementations
 * Implementation in [R](https://www.r-bloggers.com/two-sample-students-t-test-1/): `t.test(a,b, var.equal=TRUE, paired=FALSE)`
 * Implementation in [Python](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html): `scipy.stats.ttest_ind(a, b, axis=0, equal_var=True, nan_policy='propagate')`
 
 ## Paired t-test
+The **paired t-test** is a statistical test used for testing the null hypothesis that the difference between two responses measured on the same statistical unit has a mean value of zero.
+The dependent variable must be continuous (interval/ratio).
+### Assumption
+1. The observations are independent of one another.
+1. The dependent variable should be approximately normally distributed.
+1. The dependent variable should not contain any outliers.
 ### Implementations
 * Implementation in [R](https://www.r-bloggers.com/paired-students-t-test/): `t.test(a,b, paired=TRUE)`
 * Implementation in [Python](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_rel.html): `scipy.stats.ttest_rel(a, b, axis=0, nan_policy='propagate')`
