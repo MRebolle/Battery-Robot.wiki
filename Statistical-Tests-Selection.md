@@ -21,7 +21,7 @@ Here is presented a division in the interest of making the selection process eas
 ### Mean
 ### Median
 ### Standard Deviation
-## Kaplan–Meier estimator
+## Kaplan-Meier estimator
 The **Kaplan–Meier estimator** is a non-parametric statistical method used to estimate the survival function from lifetime data.
 ### Assumptions
 1. The event status should consist of two mutually exclusive and collectively exhaustive states: "censored" or "event".
