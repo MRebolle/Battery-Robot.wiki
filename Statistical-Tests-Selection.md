@@ -21,13 +21,24 @@ Here is presented a division in the interest of making the selection process eas
 ### Mean
 ### Median
 ### Standard Deviation
+## Kolmogorov-Smirnov test
+The **Kolmogorov–Smirnov test** is a nonparametric test of the equality of continuous, one-dimensional probability distributions that can be used to compare a sample with a reference probability distribution, or to compare two samples. 
+### Assumptions
+1. The sample is a random sample
+1. The theoretical distribution must be fully specified.
+1. The theoretical distribution is assumed to be continuous.
+1. The sample distribution is assumed to have no ties.
+### Implementations
+* Implementation in [R](https://www.r-bloggers.com/goodness-of-fit-test-in-r/): `ks.test(x, y)`
+* Implementation in [Python](https://docs.scipy.org/doc/scipy-0.14.0/reference/generated/scipy.stats.kstest.html): `scipy.stats.kstest(rvs, cdf, args=(), N=20, alternative='two-sided', mode='approx')`
+
 ## Kruskal-Wallis test
 
 ## Pearson correlation
 
 ## One-sample t-test
 The **one-sample t-test** is a statistical test used for testing the null hypothesis that the population mean is equal to a specified value `mu_0`.
-### Assumption
+### Assumptions
 1. The dependent variable must be continuous (interval/ratio).
 1. The observations are independent of one another.
 1. The dependent variable should be approximately normally distributed.
@@ -38,7 +49,7 @@ The **one-sample t-test** is a statistical test used for testing the null hypoth
 
 ## Two-sample t-test
 The **one-sample t-test** is a statistical test used for testing the null hypothesis such that the means of two populations are equal.
-### Assumption
+### Assumptions
 1. The populations from which the samples have been drawn should be normal - appropriate statistical methods exist for testing this assumption (e.g. the Kolmogorov Smirnov non-parametric test).
 1. The standard deviation of the populations is unknown. This assumption can be tested by the F-test.
 1. Samples have to be randomly drawn independent of each other.
@@ -49,7 +60,7 @@ The **one-sample t-test** is a statistical test used for testing the null hypoth
 ## Paired t-test
 The **paired t-test** is a statistical test used for testing the null hypothesis that the difference between two responses measured on the same statistical unit has a mean value of zero.
 The dependent variable must be continuous (interval/ratio).
-### Assumption
+### Assumptions
 1. The observations are independent of one another.
 1. The dependent variable should be approximately normally distributed.
 1. The dependent variable should not contain any outliers.
@@ -59,7 +70,7 @@ The dependent variable must be continuous (interval/ratio).
 
 ## Unpaired t-test
 The **paired t-test** is a statistical test used for testing whether the slope of a regression line differs significantly from 0.
-### Assumption
+### Assumptions
 1. The observations are independent of one another.
 1. The dependent variable should be approximately normally distributed.
 1. The dependent variable should not contain any outliers.
@@ -71,7 +82,7 @@ The **paired t-test** is a statistical test used for testing whether the slope o
 
 ## Wilcoxon test
 The **Wilcoxon test** is a non-parametric statistical test used to compare two related samples, matched samples, or repeated measurements on a single sample to assess whether their population mean ranks differ.
-### Assumption
+### Assumptions
 1. Data are paired and come from the same population.
 1. Each pair is chosen randomly and independently.
 1. The data are measured on at least an interval scale when, as is usual, within-pair differences are calculated to perform the test (though it does suffice that within-pair comparisons are on an ordinal scale).
