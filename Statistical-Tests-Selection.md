@@ -22,7 +22,7 @@ Here is presented a division in the interest of making the selection process eas
 ### Median
 ### Standard Deviation
 ## Kolmogorov-Smirnov test
-The **Kolmogorov–Smirnov test** is a nonparametric test of the equality of continuous, one-dimensional probability distributions that can be used to compare a sample with a reference probability distribution, or to compare two samples. 
+The **Kolmogorov–Smirnov test** is a nonparametric statistical method of the equality of continuous, one-dimensional probability distributions that can be used to compare a sample with a reference probability distribution, or to compare two samples. 
 ### Assumptions
 1. The sample is a random sample
 1. The theoretical distribution must be fully specified.
@@ -33,11 +33,19 @@ The **Kolmogorov–Smirnov test** is a nonparametric test of the equality of con
 * Implementation in [Python](https://docs.scipy.org/doc/scipy-0.14.0/reference/generated/scipy.stats.kstest.html): `scipy.stats.kstest(rvs, cdf, args=(), N=20, alternative='two-sided', mode='approx')`
 
 ## Kruskal-Wallis test
+The *Kruskal-Wallis test** is a non-parametric statistical method for testing whether samples originate from the same distribution.
+### Assumptions
+1. The samples drawn from the population are random.
+1. The observations are independent of each other.
+1. The measurement scale for the dependent variable should be at least ordinal.
+### Implementations
+* Implementation in [R](https://www.r-bloggers.com/kruskal-wallis-one-way-analysis-of-variance/): `kruskal.test(list(g1=a, g2=b, g3=c, g4=d))`
+* Implementation in [Python](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.kruskal.html): `scipy.stats.kruskal(*args, **kwargs)`
 
 ## Pearson correlation
 
 ## One-sample t-test
-The **one-sample t-test** is a statistical test used for testing the null hypothesis that the population mean is equal to a specified value `mu_0`.
+The **one-sample t-test** is a statistical method used for testing the null hypothesis that the population mean is equal to a specified value `mu_0`.
 ### Assumptions
 1. The dependent variable must be continuous (interval/ratio).
 1. The observations are independent of one another.
@@ -48,7 +56,7 @@ The **one-sample t-test** is a statistical test used for testing the null hypoth
 * Implementation in [Python](https://docs.scipy.org/doc/scipy-0.14.0/reference/generated/scipy.stats.ttest_1samp.html): `scipy.stats.ttest_1samp(a, popmean, axis=0)`
 
 ## Two-sample t-test
-The **one-sample t-test** is a statistical test used for testing the null hypothesis such that the means of two populations are equal.
+The **one-sample t-test** is a statistical method used for testing the null hypothesis such that the means of two populations are equal.
 ### Assumptions
 1. The populations from which the samples have been drawn should be normal - appropriate statistical methods exist for testing this assumption (e.g. the [Kolmogorov Smirnov non-parametric test](#kolmogorov-smirnov-test)).
 1. The standard deviation of the populations is unknown. This assumption can be tested by the F-test.
@@ -58,7 +66,7 @@ The **one-sample t-test** is a statistical test used for testing the null hypoth
 * Implementation in [Python](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html): `scipy.stats.ttest_ind(a, b, axis=0, equal_var=True, nan_policy='propagate')`
 
 ## Paired t-test
-The **paired t-test** is a statistical test used for testing the null hypothesis that the difference between two responses measured on the same statistical unit has a mean value of zero.
+The **paired t-test** is a statistical method used for testing the null hypothesis that the difference between two responses measured on the same statistical unit has a mean value of zero.
 The dependent variable must be continuous (interval/ratio).
 ### Assumptions
 1. The observations are independent of one another.
@@ -69,7 +77,7 @@ The dependent variable must be continuous (interval/ratio).
 * Implementation in [Python](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_rel.html): `scipy.stats.ttest_rel(a, b, axis=0, nan_policy='propagate')`
 
 ## Unpaired t-test
-The **paired t-test** is a statistical test used for testing whether the slope of a regression line differs significantly from 0.
+The **paired t-test** is a statistical method used for testing whether the slope of a regression line differs significantly from 0.
 ### Assumptions
 1. The observations are independent of one another.
 1. The dependent variable should be approximately normally distributed.
@@ -81,7 +89,7 @@ The **paired t-test** is a statistical test used for testing whether the slope o
 * Implementation in [Python](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html): `scipy.stats.ttest_ind(a, b, axis=0, equal_var=True, nan_policy='propagate')`
 
 ## Wilcoxon test
-The **Wilcoxon test** is a non-parametric statistical test used to compare two related samples, matched samples, or repeated measurements on a single sample to assess whether their population mean ranks differ.
+The **Wilcoxon test** is a non-parametric statistical method used to compare two related samples, matched samples, or repeated measurements on a single sample to assess whether their population mean ranks differ.
 ### Assumptions
 1. Data are paired and come from the same population.
 1. Each pair is chosen randomly and independently.
