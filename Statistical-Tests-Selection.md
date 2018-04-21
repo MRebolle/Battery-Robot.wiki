@@ -21,6 +21,19 @@ Here is presented a division in the interest of making the selection process eas
 ### Mean
 ### Median
 ### Standard Deviation
+## Kaplan–Meier estimator
+The **Kaplan–Meier estimator** is a non-parametric statistical method used to estimate the survival function from lifetime data.
+### Assumptions
+1. The event status should consist of two mutually exclusive and collectively exhaustive states: "censored" or "event".
+1. The time to an event or censorship (known as the "survival time") should be clearly defined and precisely measured.
+1. Where possible, left-censoring should be minimized or avoided.
+1. There should be independence of censoring and the event.
+1. There should be no secular trends (also known as secular changes).
+1. There should be a similar amount and pattern of censorship per group.
+### Implementations
+* Implementation in [R](https://www.r-bloggers.com/survival-analysis-with-r/): `survfit(y_bmt ~ 1)`
+* Implementation in [Python](http://lifelines.readthedocs.io/en/latest/Quickstart.html#kaplan-meier-and-nelson-aalen): `kmf.fit(T, event_observed=E)`
+
 ## Kolmogorov-Smirnov test
 The **Kolmogorov–Smirnov test** is a nonparametric statistical method of the equality of continuous, one-dimensional probability distributions that can be used to compare a sample with a reference probability distribution, or to compare two samples. 
 ### Assumptions
