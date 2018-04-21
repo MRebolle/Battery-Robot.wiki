@@ -57,7 +57,7 @@ The dependent variable must be continuous (interval/ratio).
 * Implementation in [R](https://www.r-bloggers.com/paired-students-t-test/): `t.test(a,b, paired=TRUE)`
 * Implementation in [Python](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_rel.html): `scipy.stats.ttest_rel(a, b, axis=0, nan_policy='propagate')`
 
-## Unaired t-test
+## Unpaired t-test
 The **paired t-test** is a statistical test used for testing whether the slope of a regression line differs significantly from 0.
 ### Assumption
 1. The observations are independent of one another.
