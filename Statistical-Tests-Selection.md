@@ -50,7 +50,7 @@ The **one-sample t-test** is a statistical test used for testing the null hypoth
 ## Two-sample t-test
 The **one-sample t-test** is a statistical test used for testing the null hypothesis such that the means of two populations are equal.
 ### Assumptions
-1. The populations from which the samples have been drawn should be normal - appropriate statistical methods exist for testing this assumption (e.g. the Kolmogorov Smirnov non-parametric test).
+1. The populations from which the samples have been drawn should be normal - appropriate statistical methods exist for testing this assumption (e.g. the [Kolmogorov Smirnov non-parametric test](#kolmogorov-smirnov-test)).
 1. The standard deviation of the populations is unknown. This assumption can be tested by the F-test.
 1. Samples have to be randomly drawn independent of each other.
 ### Implementations
