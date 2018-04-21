@@ -22,18 +22,38 @@ Here is presented a division in the interest of making the selection process eas
 ### Median
 ### Standard Deviation
 ## Kruskal-Wallis test
-## One-sample t-test
+
 ## Pearson correlation
+
+## One-sample t-test
+The **one-sample t-test** is a statistical test used for testing the null hypothesis that the population mean is equal to a specified value **_mu_0_**.
+### Assumption
+1. The dependent variable must be continuous (interval/ratio).
+1. The observations are independent of one another.
+1. The dependent variable should be approximately normally distributed.
+1. The dependent variable should not contain any outliers.
+### Implementations
+* Implementation in [R](https://www.r-bloggers.com/one-sample-students-t-test/): `t.test(a, mu=example_mu)`
+* Implementation in [Python](https://docs.scipy.org/doc/scipy-0.14.0/reference/generated/scipy.stats.ttest_1samp.html): `scipy.stats.ttest_1samp(a, popmean, axis=0)`
+
+## Two-sample t-test
+### Implementations
+* Implementation in [R](https://www.r-bloggers.com/two-sample-students-t-test-1/): `t.test(a,b, var.equal=TRUE, paired=FALSE)`
+* Implementation in [Python](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html): `scipy.stats.ttest_ind(a, b, axis=0, equal_var=True, nan_policy='propagate')`
+
+## Paired t-test
+### Implementations
+* Implementation in [R](https://www.r-bloggers.com/paired-students-t-test/): `t.test(a,b, paired=TRUE)`
+* Implementation in [Python](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_rel.html): `scipy.stats.ttest_rel(a, b, axis=0, nan_policy='propagate')`
+
 ## Wilcoxon test
 The **Wilcoxon test** is a non-parametric statistical test used to compare two related samples, matched samples, or repeated measurements on a single sample to assess whether their population mean ranks differ.
-
 ### Assumption
 1. Data are paired and come from the same population.
 1. Each pair is chosen randomly and independently.
 1. The data are measured on at least an interval scale when, as is usual, within-pair differences are calculated to perform the test (though it does suffice that within-pair comparisons are on an ordinal scale).
-
 ### Implementations
-* Implementation in [R](https://www.rdocumentation.org/packages/stats/versions/3.4.3/topics/wilcox.test): `wilcox.test(x,y, paired=TRUE)`
+* Implementation in [R](https://www.r-bloggers.com/wilcoxon-signed-rank-test/): `wilcox.test(a,b, paired=TRUE)`
 * Implementation in [Python](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.wilcoxon.html): `scipy.stats.wilcoxon(x, y=None, zero_method='wilcox', correction=False)`
 
 [1] Table summary is extracted from https://www.graphpad.com/support/faqid/1790/
