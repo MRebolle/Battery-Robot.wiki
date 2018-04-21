@@ -24,6 +24,16 @@ Here is presented a division in the interest of making the selection process eas
 ## Kruskal-Wallis test
 ## One-sample t-test
 ## Pearson correlation
-## Wilcox test
+## Wilcoxon test
+The **Wilcoxon test** is a non-parametric statistical test used to compare two related samples, matched samples, or repeated measurements on a single sample to assess whether their population mean ranks differ.
 
-[1] Table summary is extracted from: https://www.graphpad.com/support/faqid/1790/
+### Assumption
+1. Data are paired and come from the same population.
+1. Each pair is chosen randomly and independently.
+1. The data are measured on at least an interval scale when, as is usual, within-pair differences are calculated to perform the test (though it does suffice that within-pair comparisons are on an ordinal scale).
+
+### Implementations
+* Implementation in [R](https://www.rdocumentation.org/packages/stats/versions/3.4.3/topics/wilcox.test): `wilcox.test(x,y, paired=TRUE)`
+* Implementation in [Python](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.wilcoxon.html): `scipy.stats.wilcoxon(x, y=None, zero_method='wilcox', correction=False)`
+
+[1] Table summary is extracted from https://www.graphpad.com/support/faqid/1790/
