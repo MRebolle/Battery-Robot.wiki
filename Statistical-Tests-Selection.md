@@ -56,6 +56,17 @@ The *Kruskal-Wallis test** is a non-parametric statistical method for testing wh
 * Implementation in [Python](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.kruskal.html): `scipy.stats.kruskal(*args, **kwargs)`
 
 ## Pearson correlation
+The **Pearson correlation** is a statistical method used for testing the linear correlation between two variables X and Y. 
+### Assumptions
+1. The data sets to be correlated should approximate the normal distribution.
+1. If the points lie equally on both sides of the line of best fit, then the data is homoscedastic.
+1. The data follows a linear relationship.
+1. The data is continuous.
+1. Data are paired and come from the same population.
+6. No outliers must be present in the data.
+### Implementations
+* Implementation in [R](https://www.r-bloggers.com/correlation-and-linear-regression/): `cor(df,method="pearson")`
+* Implementation in [Python](https://docs.scipy.org/doc/scipy-0.14.0/reference/generated/scipy.stats.pearsonr.html): `scipy.stats.pearsonr(x, y)`
 
 ## One-sample t-test
 The **one-sample t-test** is a statistical method used for testing the null hypothesis that the population mean is equal to a specified value `mu_0`.
