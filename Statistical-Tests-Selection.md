@@ -17,10 +17,23 @@ Here is presented a division in the interest of making the selection process eas
 
 # Statistical Tests
 ## One-way ANOVA
+
 ## Average value
 ### Mean
+The **mean** and _expected value_ are used synonymously to refer to one measure of the central tendency either of a probability distribution or of the random variable characterized by that distribution.
+* Implementation in [R](https://www.r-bloggers.com/r-tutorial-series-summary-and-descriptive-statistics/): `mean(x)`
+* Implementation in [Python](https://docs.scipy.org/doc/numpy/reference/generated/numpy.mean.html): `numpy.mean(a, axis=None, dtype=None, out=None, keepdims=<class 'numpy._globals._NoValue'>)`
+
 ### Median
+The **median** is the value separating the higher half of a data sample, a population, or a probability distribution, from the lower half.
+* Implementation in [R](https://www.r-bloggers.com/mean-and-median/): `median(x)`
+* Implementation in [Python](https://docs.scipy.org/doc/numpy/reference/generated/numpy.median.html): `numpy.median(a, axis=None, out=None, overwrite_input=False, keepdims=False)`
+
 ### Standard Deviation
+The **standard deviation** is a statistical method that is used to quantify the amount of variation or dispersion of a set of data values.
+* Implementation in [R](https://www.r-bloggers.com/standard-deviation-vs-standard-error/): `sd(x)`
+* Implementation in [Python](https://docs.scipy.org/doc/numpy/reference/generated/numpy.std.html): `numpy.std(a, axis=None, dtype=None, out=None, ddof=0, keepdims=<class 'numpy._globals._NoValue'>)`
+
 ## Kaplan-Meier estimator
 The **Kaplan–Meier estimator** is a non-parametric statistical method used to estimate the survival function from lifetime data.
 ### Assumptions
