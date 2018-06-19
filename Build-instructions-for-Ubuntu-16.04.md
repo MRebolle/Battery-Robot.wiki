@@ -20,7 +20,8 @@ sudo apt install git \
                  libtbb-dev \
                  libogre-1.9-dev \
                  qt4-default \
-                 libignition-math2-dev 
+                 libignition-math2-dev \
+                 mercurial
 ```
 
 ## revolve
