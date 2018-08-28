@@ -13,6 +13,16 @@ sudo apt-get remove '.*gazebo.*' \
                     '.*ignition-transport.*'
 ```
 
+Make sure you have basic dependencies installed:
+```
+apt-get update
+apt-get install build-essential \
+                cmake           \
+                cppcheck        \
+                xsltproc        \
+                python          \
+                mercurial
+```
 **TBD** by @portaloffreedom
 
 
