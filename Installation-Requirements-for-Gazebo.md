@@ -90,3 +90,5 @@ gettext is not linked in /usr/include, so the following command will solve the p
 ```
 brew link --force gettext
 ```
+
+See also [[Installation-Requirements-for-Revolve#install-prerequisites-on-mac-os-x]]
