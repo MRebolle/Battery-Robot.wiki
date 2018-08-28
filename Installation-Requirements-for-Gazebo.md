@@ -15,5 +15,78 @@ sudo apt-get remove '.*gazebo.*' \
 
 **TBD** by @portaloffreedom
 
+
 # Install prerequisites on Mac OS X
 
+In a clean Mac OS X installation you can install pre-compiled versions of all dependencies:
+
+1. If not already available, install [Homebrew](https://brew.sh/):
+```
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+2. Install [XQuartz](https://www.xquartz.org/), which provides X11 support and is required by Gazebo and OGRE.
+
+3. For 10.8 and earlier, install [Xcode command-line tools](https://stackoverflow.com/questions/9329243/xcode-install-command-line-tools) by downloading them from Apple. For 10.9 and later, they should prompt you to install them when you install Homebrew in step 1.
+<pre>
+xcode-select --install
+</pre>
+
+4. Install most of the dependencies using `brew`:
+```
+brew install boost \
+             bullet \
+             cmake \
+             doxygen \
+             ffmpeg \
+             freeimage \
+             gdal \
+             git \
+             gsl \
+             gts \
+             hg \
+             libtar \
+             protobuf protobuf-c \
+             python \
+             tbb \
+             tinyxml \
+             yaml-cpp
+```
+
+5. Install Qt:
+```
+brew tap cartr/qt4
+brew tap-pin cartr/qt4
+brew install cartr/qt4/qt --without-webkit
+```
+
+6. Install OSRF simulation dependancies:
+```
+brew tap osrf/simulation
+brew install ignition-math2 \
+             ogre \
+             sdformat3 \
+             simbody
+```
+
+7. Install Python virtual environment:
+```
+pip install virtualenv
+```
+
+8. Make sure all packages are up-to-date:
+```
+brew update
+brew upgrade
+```
+
+***NOTE:*** If this type of error occurred during build-time:
+
+> ld: library not found for -lintl
+> clang: error: linker command failed with exit code 1 (use -v to see invocation)
+
+gettext is not linked in /usr/include, so the following command will solve the problem:
+
+```
+brew link --force gettext
+```
