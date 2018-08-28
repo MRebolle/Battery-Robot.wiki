@@ -2,6 +2,7 @@
 Revolve is using a custom-altered Gazebo 6.5 version and it requires installing several dependencies and building from the source.
 
 # Install prerequisites on Ubuntu
+This prerequisite are base on Ubuntu Xenial 16.04.5 LTS. If you have a different version, fix accordingly.
 
 Make sure you have removed the Ubuntu pre-compiled binaries before installing from source:
 
