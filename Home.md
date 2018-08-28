@@ -2,12 +2,20 @@ The **Revolve** software is designed as a tool for performing artificial evoluti
 
 **NOTE:** _Project is still under development, so you may experience some inconsistencies between different modules._
 
-# Getting Started with the Software Suite
+# Get Started
 * [[Introduction]]
-* [[System description]]
-* [[Technical description]]
-* [[Git commit message guidelines]]
-* [[Code style guidelines]]
+* _[[System Description]]_
+* _[[Technical Description]]_
+* [[Installation Requirements]]
+* [[Setting-Up the Simulator]]
+
+# Working with the Simulation
+* [[Git Commit Message Guidelines]]
+* [[Code Style Guidelines]]
+* [[Viewing Robots]]
+
+***
+**WARNING**: Old instructions! New ones are coming.
 
 # Working with the Simulation
 * [[Installing the simulation suite]]
