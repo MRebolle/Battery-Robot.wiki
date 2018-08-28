@@ -6,7 +6,7 @@ The Revolve software is designed as a tool for performing artificial evolution e
 * [[Introduction]]
 * _[[System Description]]_
 * _[[Technical Description]]_
-* [[Installation Requirements]] ([[Installation Requirements for Gazebo|Gazebo]] • [[Installation Requirements for Gazebo|V-REP]] • [[Installation Requirements for Gazebo|Revolve]])
+* [[Installation Requirements]] ([[Installation Requirements for Gazebo|Gazebo]] • [[Installation Requirements for V-REP|V-REP]] • [[Installation Requirements for Revolve|Revolve]])
 * [[Setting-Up the Simulator]]
 
 == Working with the Simulation ==
