@@ -1,4 +1,4 @@
-**Revolve** is 
+**Revolve** is a wrapper for general-purpose simulators designed to support Triangle of Life related experiments. 
 
 # Install prerequisites on Ubuntu
 
