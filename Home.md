@@ -2,34 +2,33 @@ The Revolve software is designed as a tool for performing artificial evolution e
 
 **NOTE:** _Project is still under development, so you may experience some inconsistencies between different modules._
 
-== Get Started ==
+# Get Started
 * [[Introduction]]
 * _[[System Description]]_
 * _[[Technical Description]]_
-* [[Installation Requirements]] ([[Installation Requirements for Gazebo|Gazebo]] • [[Installation Requirements for V-REP|V-REP]] • [[Installation Requirements for Revolve|Revolve]])
+* [[Installation Requirements]] ([Gazebo][gazebo-requirements] • [V-REP][vrep-requirements] • [Revolve][revolve-requirements])
 * [[Setting-Up the Simulator]]
 
-=== Tutorials ===
+
+## Tutorials
 * [[Tutorial 1: Making Your First Script]]
 
-== Working with the Simulation ==
+# Working with the Simulation
 * [[Git Commit Message Guidelines]]
 * [[Code Style Guidelines]]
 * [[Viewing Robots]]
 
 ----
 
-'''WARNING''': Old instructions! New ones are coming.
+**WARNING**: Old instructions! New ones are coming.
 
 # Working with the Simulation
 * [[Installing the simulation suite]]
-* * [[Build instructions for Ubuntu 16.04]]
 * [[Working with the simulation]]
 * [[Viewing the robots]]
 * [[Debugging plug-ins]]
 * [[Running experiments]]
 * [[Building Robogen]]
-* [[Parallelization]]
 
 # Working with the Hardware
 * [[Setting on a Raspberry PI]]
@@ -46,7 +45,7 @@ The Revolve software is designed as a tool for performing artificial evolution e
 * [[Setup of Workspace]]
 * [[Serial connection]]
 
-* [[Control of Raspberry Pi _old_]]
+* [[Control of Raspberry Pi old]]
 
 # Experiments
 * [[Improving RL Power for On-Line Evolution of Gaits in Modular Robots]]
@@ -57,3 +56,7 @@ The Revolve software is designed as a tool for performing artificial evolution e
 ***
 
 * [[Usage of server machine]]
+
+[gazebo-requirements]: ../Installation-Requirements-for-Gazebo
+[vrep-requirements]: ../Installation-Requirements-for-V-REP
+[revolve-requirements]: ../Installation-Requirements-for-Revolve
