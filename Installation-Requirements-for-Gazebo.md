@@ -130,7 +130,7 @@ brew upgrade
 
 gettext is not linked in /usr/include, so the following command will solve the problem:
 
-```
+```bash
 brew link --force gettext
 ```
 
