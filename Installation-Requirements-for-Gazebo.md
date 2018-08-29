@@ -1,10 +1,12 @@
 **Gazebo** is a general-purpose robotic simulator, capable of simulating populations of robots in outdoor and indoor environments.
 Revolve is using a custom-altered Gazebo 6.5 version and it requires installing several dependencies and building from the source.
 
-# Install prerequisites on Ubuntu
-This prerequisite are base on Ubuntu Xenial 16.04.5 LTS. If you have a different version, fix accordingly.
 
-Make sure you have removed the Ubuntu pre-compiled binaries before installing from source:
+# Install prerequisites on Ubuntu
+
+**Note**: These prerequisites are base on Ubuntu Xenial 16.04.5 LTS. If you have a different version, fix accordingly.
+
+1. Make sure you have removed the Ubuntu pre-compiled binaries before installing from source:
 
 ```
 sudo apt-get remove '.*gazebo.*' \ 
@@ -14,7 +16,7 @@ sudo apt-get remove '.*gazebo.*' \
                     '.*ignition-transport.*'
 ```
 
-Make sure you have basic dependencies installed:
+2. Install the basic dependencies:
 ```
 apt-get update
 apt-get install build-essential \
@@ -25,7 +27,7 @@ apt-get install build-essential \
                 mercurial
 ```
 
-These are the required dependencies for Gazebo:
+3. Install the required dependencies for Gazebo:
 ```
 apt-get install libogre-1.9-dev                  \
                 libbullet-dev                    \
@@ -56,8 +58,6 @@ apt-get install libogre-1.9-dev                  \
                 libopenal-dev                    \
                 pkg-config
 ```
-**TBD** by @portaloffreedom
-
 
 # Install prerequisites on Mac OS X
 
