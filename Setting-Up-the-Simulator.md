@@ -3,7 +3,6 @@
 
 ```
 git clone https://github.com/ci-group/gazebo.git -b gazebo6-revolve
-git clone https://github.com/ci-group/revolve.git
 ```
 ```
 cd $SIM_HOME/gazebo
@@ -18,7 +17,13 @@ make install
 ```
 
 # Build Revolve
-1. Build the C++ part of the project:
+
+1. Clone the project locally:
+```
+git clone https://github.com/ci-group/revolve.git -b refactoring
+```
+
+2. Build the C++ part of the project:
 ```
 cd $SIM_HOME/revolve
 mkdir -p build && cd build
@@ -27,7 +32,7 @@ cmake ../cpp \
 make -j4
 ```
 
-2. Create a Python virtual environment:
+3. Create a Python virtual environment:
 ```
 cd $SIM_HOME/tol-revolve
 virtualenv .venv
@@ -35,12 +40,36 @@ virtualenv .venv
 pip install -r requirements.txt
 ```
 
-3. Verify the build
+4. Verify the build
 ```
 python start.py
 ```
 The result of this command should be:
 
-| Terminal      | GUI                   | 
-| ------------- | ----------------------- | 
-| <pre>Created Supervisor with:<br>        - manager command: None None<br>        - gazebo command: gazebo ['--verbose']<br>        - world file: worlds/gait-learning.world<br>Launching Gazebo...<br>Gazebo multi-robot simulator, version 6.5.1<br>Copyright (C) 2012-2015 Open Source Robotics Foundation.<br>Released under the Apache 2 License.<br>http://gazebosim.org<br><br>Gazebo multi-robot simulator, version 6.5.1<br>Copyright (C) 2012-2015 Open Source Robotics Foundation.<br>Released under the Apache 2 License.<br>http://gazebosim.org<br><br>[Msg] transport::init() host:0<br>[Msg] transport::init() hostlocalhost:11345<br>[Msg] Waiting for master.<br>[Msg] Connected to gazebo master @ http://127.0.0.1:11345<br>[Msg] Publicized address: 192.168.1.47<br>World plugin loaded.<br>libpng warning: iCCP: known incorrect sRGB profile | ![](images/gazebo-start.png?raw=true) | 
+![](images/gazebo-start.png?raw=true) 
+```
+Created Supervisor with:
+        - manager command: None None
+        - gazebo command: gazebo ['--verbose']
+        - world file: worlds/gait-learning.world
+        - gazebo plugin dir: /Users/milanjelisavcic/projects/revolve-simulator-upgraded/revolve/build/lib
+        - gazebo models dir: /Users/milanjelisavcic/projects/revolve-simulator-upgraded/revolve/models
+Launching Gazebo...
+Gazebo multi-robot simulator, version 6.5.1
+Copyright (C) 2012-2015 Open Source Robotics Foundation.
+Released under the Apache 2 License.
+http://gazebosim.org
+
+Gazebo multi-robot simulator, version 6.5.1
+Copyright (C) 2012-2015 Open Source Robotics Foundation.
+Released under the Apache 2 License.
+http://gazebosim.org
+
+[Msg] transport::init() host:0
+[Msg] transport::init() hostlocalhost:11345
+[Msg] Waiting for master.
+[Msg] Connected to gazebo master @ http://127.0.0.1:11345
+[Msg] Publicized address: 192.168.1.47
+World plugin loaded.
+libpng warning: iCCP: known incorrect sRGB profile
+```
