@@ -8,7 +8,7 @@ Revolve is using a custom-altered Gazebo 6.5 version and it requires installing 
 
 1. Make sure you have removed the Ubuntu pre-compiled binaries before installing from source:
 
-```
+```bash
 sudo apt-get remove '.*gazebo.*' \ 
                     '.*sdformat.*' \
                     '.*ignition-math.*' \
@@ -17,7 +17,7 @@ sudo apt-get remove '.*gazebo.*' \
 ```
 
 2. Install the basic dependencies:
-```
+```bash
 apt-get update
 apt-get install build-essential \
                 cmake           \
@@ -28,7 +28,7 @@ apt-get install build-essential \
 ```
 
 3. Install the required dependencies for Gazebo:
-```
+```bash
 apt-get install libogre-1.9-dev                  \
                 libbullet-dev                    \
                 python-protobuf                  \
@@ -64,19 +64,19 @@ apt-get install libogre-1.9-dev                  \
 In a clean Mac OS X installation you can install pre-compiled versions of all dependencies:
 
 1. If not already available, install [Homebrew](https://brew.sh/):
-```
+```bash
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
 2. Install [XQuartz](https://www.xquartz.org/), which provides X11 support and is required by Gazebo and OGRE.
 
 3. For 10.8 and earlier, install [Xcode command-line tools](https://stackoverflow.com/questions/9329243/xcode-install-command-line-tools) by downloading them from Apple. For 10.9 and later, they should prompt you to install them when you install Homebrew in step 1.
-<pre>
+```bash
 xcode-select --install
-</pre>
+```
 
 4. Install most of the dependencies using `brew`:
-```
+```bash
 brew install boost \
              bullet \
              cmake \
@@ -97,14 +97,14 @@ brew install boost \
 ```
 
 5. Install Qt:
-```
+```bash
 brew tap cartr/qt4
 brew tap-pin cartr/qt4
 brew install cartr/qt4/qt --without-webkit
 ```
 
 6. Install OSRF simulation dependancies:
-```
+```bash
 brew tap osrf/simulation
 brew install ignition-math2 \
              ogre \
@@ -113,12 +113,12 @@ brew install ignition-math2 \
 ```
 
 7. Install Python virtual environment:
-```
+```bash
 pip install virtualenv
 ```
 
 8. Make sure all packages are up-to-date:
-```
+```bash
 brew update
 brew upgrade
 ```
