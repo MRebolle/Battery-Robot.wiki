@@ -1,9 +1,22 @@
+This page describes how to set up your first Revolve project.
+
+For the reasons of simplicity of navigating between the projects, we will make a joint directory for the Gazebo and Revolve and refer to it under the variable `$SIM_HOME`.
+Otherwise, it is not necessary to keep the Gazebo source after the successful installation.
+```
+mkdir -p ~/projects/revolve-simulator
+cd ~/projects/revolve-simulator
+
+export SIM_HOME=`pwd`
+```
 
 # Build Gazebo
 
+1. Clone the Gazebo 6.5 project locally:
 ```
 git clone https://github.com/ci-group/gazebo.git -b gazebo6-revolve
 ```
+
+2. Build the project:
 ```
 cd $SIM_HOME/gazebo
 
@@ -13,12 +26,16 @@ cmake .. -DCMAKE_BUILD_TYPE="Release" \
          -DENABLE_SSE4=True \
          -DENABLE_TESTS_COMPILATION:BOOL=False
 make -j4 
+```
+
+3. Install Gazebo on your machine:
+```
 make install
 ```
 
 # Build Revolve
 
-1. Clone the project locally:
+1. Clone the Revolve project locally:
 ```
 git clone https://github.com/ci-group/revolve.git -b refactoring
 ```
