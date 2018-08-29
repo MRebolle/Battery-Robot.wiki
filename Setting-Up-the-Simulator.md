@@ -2,7 +2,7 @@ This page describes how to set up your first Revolve project.
 
 For the reasons of simplicity of navigating between the projects, we will make a joint directory for the Gazebo and Revolve and refer to it under the variable `$SIM_HOME`.
 Otherwise, it is not necessary to keep the Gazebo source after the successful installation.
-```
+```bash
 mkdir -p ~/projects/revolve-simulator
 cd ~/projects/revolve-simulator
 
@@ -12,12 +12,12 @@ export SIM_HOME=`pwd`
 # Build Gazebo
 
 1. Clone the Gazebo 6.5 project locally:
-```
+```bash
 git clone https://github.com/ci-group/gazebo.git -b gazebo6-revolve
 ```
 
 2. Build the project:
-```
+```bash
 cd $SIM_HOME/gazebo
 
 mkdir -p build && cd build
@@ -29,19 +29,19 @@ make -j4
 ```
 
 3. Install Gazebo on your machine:
-```
+```bash
 make install
 ```
 
 # Build Revolve
 
 1. Clone the Revolve project locally:
-```
+```bash
 git clone https://github.com/ci-group/revolve.git -b refactoring
 ```
 
 2. Build the C++ part of the project:
-```
+```bash
 cd $SIM_HOME/revolve
 mkdir -p build && cd build
 cmake ../cpp \
@@ -50,17 +50,18 @@ make -j4
 ```
 
 3. Create a Python virtual environment:
-```
+```bash
 cd $SIM_HOME/tol-revolve
 virtualenv .venv
-. .venv/bin/activate
-pip install -r requirements.txt
+source .venv/bin/activate
+(venv) pip install -r requirements.txt
 ```
 
 4. Verify the build
+```bash
+(venv) python start.py
 ```
-python start.py
-```
+
 The result of this command should be:
 
 ![](images/gazebo-start.png?raw=true) 
