@@ -5,7 +5,7 @@
 # Install prerequisites on Mac OS X
 
 1. Install most of the dependencies using `brew`:
-```
+```bash
 brew install boost \
              cmake \
              protobuf protobuf-c \
