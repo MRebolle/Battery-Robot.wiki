@@ -30,7 +30,7 @@ For now, we will show examples from virtual environment.
 
 5. Run the script:
 ```bash
-(venv) python start.py
+(venv) python tutorial1.py
 ```
 
 You should get an output like this
