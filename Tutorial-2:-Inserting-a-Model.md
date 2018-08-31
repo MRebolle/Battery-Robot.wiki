@@ -1,4 +1,4 @@
-```
+```c++
 sdf::SDF sphereSDF;
 sphereSDF.SetFromString(
         "<sdf version ='1.5'>\
@@ -22,4 +22,5 @@ sphereSDF.SetFromString(
 // Demonstrate using a custom model name.
 sdf::ElementPtr model = sphereSDF.Root()->GetElement("model");
 model->GetAttribute("name")->SetFromString("unique_sphere");
-robot_model->GetWorld()->InsertModelSDF(sphereSDF);```
+robot_model->GetWorld()->InsertModelSDF(sphereSDF);
+```
