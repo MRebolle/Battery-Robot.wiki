@@ -1,4 +1,4 @@
-```c++
+```xml
 sdf::SDF sphereSDF;
 sphereSDF.SetFromString(
         "<sdf version ='1.5'>\
@@ -19,6 +19,9 @@ sphereSDF.SetFromString(
               </link>\
             </model>\
           </sdf>");
+```
+
+```c++
 // Demonstrate using a custom model name.
 sdf::ElementPtr model = sphereSDF.Root()->GetElement("model");
 model->GetAttribute("name")->SetFromString("unique_sphere");
