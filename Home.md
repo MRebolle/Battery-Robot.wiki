@@ -58,5 +58,5 @@ The Revolve software is designed as a tool for performing artificial evolution e
 * [[Usage of server machine]]
 
 [gazebo-requirements]: ./Installation-Requirements-for-Gazebo
-[vrep-requirements]: ../Installation-Requirements-for-V-REP
-[revolve-requirements]: ../Installation-Requirements-for-Revolve
+[vrep-requirements]: ./Installation-Requirements-for-V-REP
+[revolve-requirements]: ./Installation-Requirements-for-Revolve
