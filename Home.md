@@ -12,6 +12,7 @@ The Revolve software is designed as a tool for performing artificial evolution e
 
 ## Tutorials
 * [[Tutorial 1: Making Your First Script]]
+* [[Tutorial 2: Inserting a Robot]]
 
 # Working with the Simulation
 * [[Git Commit Message Guidelines]]
