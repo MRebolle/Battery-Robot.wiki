@@ -9,7 +9,7 @@ Revolve is using a custom-altered Gazebo 6.5 version and it requires installing 
 1. Make sure you have removed the Ubuntu pre-compiled binaries before installing from source:
 
 ```bash
-sudo apt-get remove '.*gazebo.*' \ 
+sudo apt-get remove '.*gazebo.*' \
                     '.*sdformat.*' \
                     '.*ignition-math.*' \
                     '.*ignition-msgs.*' \
@@ -18,45 +18,45 @@ sudo apt-get remove '.*gazebo.*' \
 
 2. Install the basic dependencies:
 ```bash
-apt-get update
-apt-get install build-essential \
-                cmake           \
-                cppcheck        \
-                xsltproc        \
-                python          \
-                mercurial
+sudo apt-get update
+sudo apt-get install build-essential \
+                     cmake           \
+                     cppcheck        \
+                     xsltproc        \
+                     python          \
+                     mercurial
 ```
 
 3. Install the required dependencies for Gazebo:
 ```bash
-apt-get install libogre-1.9-dev                  \
-                libbullet-dev                    \
-                python-protobuf                  \
-                libprotoc-dev                    \
-                libprotobuf-dev                  \
-                libfreeimage-dev                 \
-                protobuf-compiler                \
-                libboost-thread-dev              \
-                libboost-signals-dev             \
-                libboost-system-dev              \
-                libboost-filesystem-dev           \
-                libboost-program-options-dev     \
-                libboost-regex-dev               \
-                libboost-iostreams-dev           \
-                freeglut3-dev                    \
-                libqt4-dev                       \
-                libcurl4-openssl-dev             \
-                libtar-dev                       \
-                libtbb-dev                       \
-                libgts-dev                       \
-                uuid-dev                         \
-                libswscale-dev                   \
-                libavformat-dev                  \
-                libavcodec-dev                   \
-                libgraphviz-dev                  \
-                libhdf5-dev                      \
-                libopenal-dev                    \
-                pkg-config
+sudo apt-get install libogre-1.9-dev                  \
+                     libbullet-dev                    \
+                     python-protobuf                  \
+                     libprotoc-dev                    \
+                     libprotobuf-dev                  \
+                     libfreeimage-dev                 \
+                     protobuf-compiler                \
+                     libboost-thread-dev              \
+                     libboost-signals-dev             \
+                     libboost-system-dev              \
+                     libboost-filesystem-dev           \
+                     libboost-program-options-dev     \
+                     libboost-regex-dev               \
+                     libboost-iostreams-dev           \
+                     freeglut3-dev                    \
+                     libqt4-dev                       \
+                     libcurl4-openssl-dev             \
+                     libtar-dev                       \
+                     libtbb-dev                       \
+                     libgts-dev                       \
+                     uuid-dev                         \
+                     libswscale-dev                   \
+                     libavformat-dev                  \
+                     libavcodec-dev                   \
+                     libgraphviz-dev                  \
+                     libhdf5-dev                      \
+                     libopenal-dev                    \
+                     pkg-config
 ```
 
 # Install prerequisites on Mac OS X
