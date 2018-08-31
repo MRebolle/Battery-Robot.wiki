@@ -96,14 +96,14 @@ brew install boost \
              yaml-cpp
 ```
 
-5. Install Qt:
+5. Install [Qt](https://www.qt.io/):
 ```bash
 brew tap cartr/qt4
 brew tap-pin cartr/qt4
 brew install cartr/qt4/qt --without-webkit
 ```
 
-6. Install OSRF simulation dependancies:
+6. Install [OSRF](https://www.openrobotics.org/) simulation dependancies:
 ```bash
 brew tap osrf/simulation
 brew install ignition-math2 \
