@@ -58,8 +58,10 @@ sudo apt-get install libogre-1.9-dev                  \
                      libopenal-dev                    \
                      pkg-config
 ```
+---
+*See also: [Installation requrements for Revole (Linux)][revolve-linux-requirements]*
 
-See also: [Installatio requrements for Revole (Mac OS X)][revolve-linux-requirements] 
+---
 
 # Install prerequisites on Mac OS X
 
@@ -135,8 +137,10 @@ brew upgrade
 ```bash
 brew link --force gettext
 ```
+---
+*See also: [Installation requrements for Revole (Mac OS X)][revolve-mac-requirements]*
 
-See also: [Installatio requrements for Revole (Mac OS X)][revolve-mac-requirements] 
+---
 
 [revolve-linux-requirements]: ./Installation-Requirements-for-Revolve#install-prerequisites-on-ubuntu
 [revolve-mac-requirements]: ./Installation-Requirements-for-Revolve#install-prerequisites-on-mac-os-x
