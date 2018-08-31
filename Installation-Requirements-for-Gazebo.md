@@ -59,6 +59,8 @@ sudo apt-get install libogre-1.9-dev                  \
                      pkg-config
 ```
 
+See also: [Installatio requrements for Revole (Mac OS X)][revolve-linux-requirements] 
+
 # Install prerequisites on Mac OS X
 
 In a clean Mac OS X installation you can install pre-compiled versions of all dependencies:
@@ -123,15 +125,18 @@ brew update
 brew upgrade
 ```
 
-***NOTE:*** If this type of error occurred during build-time:
+**NOTE:** If this type of error occurred during build-time:
 
 > ld: library not found for -lintl
 > clang: error: linker command failed with exit code 1 (use -v to see invocation)
 
-gettext is not linked in /usr/include, so the following command will solve the problem:
+`gettext` is not linked in `/usr/include`, so the following command will solve the problem:
 
 ```bash
 brew link --force gettext
 ```
 
-See also [[Installation-Requirements-for-Revolve#install-prerequisites-on-mac-os-x]]
+See also: [Installatio requrements for Revole (Mac OS X)][revolve-mac-requirements] 
+
+[revolve-linux-requirements]: ./Installation-Requirements-for-Revolve#install-prerequisites-on-ubuntu
+[revolve-mac-requirements]: ./Installation-Requirements-for-Revolve#install-prerequisites-on-mac-os-x
