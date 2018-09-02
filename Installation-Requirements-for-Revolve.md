@@ -11,3 +11,10 @@ brew install boost \
              protobuf protobuf-c \
              python@2
 ```
+
+---
+*See next: [Setting-Up the Simulator][set-the-env]*
+
+---
+
+[set-the-env]: ./Setting-Up-the-Simulator
