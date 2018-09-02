@@ -82,7 +82,7 @@ make -j4
 sudo make install
 ```
 ---
-*See also: [Installation requrements for Revole (Linux)][revolve-linux-requirements]*
+*See next: [Installation requrements for Revole (Linux)][revolve-linux-requirements]*
 
 ---
 
@@ -161,7 +161,7 @@ brew upgrade
 brew link --force gettext
 ```
 ---
-*See also: [Installation requirements for Revolve (Mac OS X)][revolve-mac-requirements]*
+*See next: [Installation requirements for Revolve (Mac OS X)][revolve-mac-requirements]*
 
 ---
 
