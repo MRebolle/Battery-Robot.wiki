@@ -31,9 +31,9 @@ The **Revolve** software kit is designed as a tool for performing artificial evo
 [gazebo-requirements]: ./Installation-Requirements-for-Gazebo
 [vrep-requirements]: TBA
 [revolve-requirements]: ./Installation-Requirements-for-Revolve
-[gazebo-installation]: ./Installation-of-Gazebo
+[gazebo-installation]: ./Installation-Instructions-for-Gazebo
 [vrep-installation]: TBA
-[revolve-installation]: ./Installation-of-Revolve
+[revolve-installation]: ./Installation-Instructions-for-Revolve
 
 ---
 
