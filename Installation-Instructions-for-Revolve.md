@@ -1,3 +1,6 @@
+This page describes how to set up your first Revolve project.
+If you installed all the necessary prerequisites described in [[Installation Requirements for Gazebo]] and [[Installation Requirements for Revolve]], then you can proceed with the setup instructions on this page.
+
 For the reasons of simplicity of navigating between the projects, we will make a joint directory for the Gazebo and Revolve and refer to it under the variable `$SIM_HOME`.
 Otherwise, it is not necessary to keep the Gazebo source after the successful installation.
 ```bash
