@@ -112,6 +112,10 @@ sudo make install
 ```
 ***Note***: After installing Gazebo, you can remove its source code directory to free up disk space.
 
+---
+*See next: [Installation requirements for Revolve][revolve-linux-requirements]*
+
+---
 
 # Install Gazebo on Mac OS X
 
@@ -137,3 +141,10 @@ make -j4
 make install
 ```
 ***Note***: After installing Gazebo, you can remove its source code directory to free up disk space.
+
+---
+*See next: [Installation requirements for Revolve][revolve-linux-requirements]*
+
+---
+
+[revolve-linux-requirements]: ./Installation-Requirements-for-Revolve
