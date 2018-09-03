@@ -167,4 +167,4 @@ brew link --force gettext
 ---
 
 [revolve-linux-requirements]: ./Installation-Instructions-for-Gazebo#install-gazebo-on-ubuntu
-[revolve-mac-requirements]: ./Installation-Instructions-for-Gazeb#install-gazebo-on-mac-os-x
+[revolve-mac-requirements]: ./Installation-Instructions-for-Gazebo#install-gazebo-on-mac-os-x
