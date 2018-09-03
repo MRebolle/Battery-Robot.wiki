@@ -70,3 +70,10 @@ http://gazebosim.org
 World plugin loaded.
 libpng warning: iCCP: known incorrect sRGB profile
 ```
+
+---
+*See next: [Tutorials][tutorials]*
+
+---
+
+[tutorials]: ./Home#tutorials
