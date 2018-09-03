@@ -1,3 +1,12 @@
+For the reasons of simplicity of navigating between the projects, we will make a joint directory for the Gazebo and Revolve and refer to it under the variable `$SIM_HOME`.
+Otherwise, it is not necessary to keep the Gazebo source after the successful installation.
+```bash
+mkdir -p ~/projects/revolve-simulator
+cd ~/projects/revolve-simulator
+
+export SIM_HOME=`pwd`
+```
+
 # Install Gazebo on Ubuntu
 
 1. Clone the Gazebo 6.5 project locally:
