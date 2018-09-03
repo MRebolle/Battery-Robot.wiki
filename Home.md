@@ -21,45 +21,38 @@ The Revolve software is designed as a tool for performing artificial evolution e
 * [[Code Style Guidelines]]
 * [[Viewing Robots]]
 
-----
-
-**WARNING**: Old instructions! New ones are coming.
-
-# Working with the Simulation
-* [[Installing the simulation suite]]
-* [[Working with the simulation]]
-* [[Viewing the robots]]
-* [[Debugging plug-ins]]
-* [[Running experiments]]
-* [[Building Robogen]]
-
-# Working with the Hardware
-* [[Setting on a Raspberry PI]]
-* [[Installing up a Raspberry PI]]
-* [[Working with the hardware]]
-* [[Using a 3D printer]]
-* [[Modelling 3D components]]
-* [[Configuring PI hat]]
-***
-* [[Control of Raspberry Pi]]
-* [[Implementing ADC with photocell]]
-* [[Robot config file]]
-* [[Startup configuration]]
-* [[Setup of Workspace]]
-* [[Serial connection]]
-
-* [[Control of Raspberry Pi old]]
-
 # Experiments
 * [[Improving RL Power for On-Line Evolution of Gaits in Modular Robots]]
 * [[Real-World Evolution of Robot Morphologies: A Proof of Concept]]
 * [[Benefits of Lamarckian Evolution for Morphologically Evolving Robots]]
 * [[Analysis of Lamarckian Evolution in Morphologically Evolving Robots]]
 
-***
-
-* [[Usage of server machine]]
 
 [gazebo-requirements]: ./Installation-Requirements-for-Gazebo
 [vrep-requirements]: ./Installation-Requirements-for-V-REP
 [revolve-requirements]: ./Installation-Requirements-for-Revolve
+
+----
+
+**WARNING**: Old instructions! New ones are coming.
+
+_* [[Installing the simulation suite]]_
+_* [[Working with the simulation]]_
+_* [[Viewing the robots]]_
+_* [[Debugging plug-ins]]_
+_* [[Running experiments]]_
+_* [[Building Robogen]]_
+_* [[Setting on a Raspberry PI]]_
+_* [[Installing up a Raspberry PI]]_
+_* [[Working with the hardware]]_
+_* [[Using a 3D printer]]_
+_* [[Modelling 3D components]]_
+_* [[Configuring PI hat]]_
+_* [[Control of Raspberry Pi]]_
+_* [[Implementing ADC with photocell]]_
+_* [[Robot config file]]_
+_* [[Startup configuration]]_
+_* [[Setup of Workspace]]_
+_* [[Serial connection]]_
+_* [[Control of Raspberry Pi old]]_
+_* [[Usage of server machine]]_
