@@ -59,7 +59,17 @@ sudo apt-get install libogre-1.9-dev              \
                      pkg-config
 ```
 
-4. Install SDFormat v3.1.1 dependancy:
+4. Install Ignition Math v2 from the [OSRF](https://www.openrobotics.org/) repository:
+```bash
+hg clone https://bitbucket.org/ignitionrobotics/ign-math /tmp/ign-math
+cd /tmp/ign-math
+mkdir build && cd build
+cmake .. -DCMAKE_INSTALL_PREFIX=/usr
+make -j4
+sudo make install
+```
+
+5. Install SDFormat v3.1.1 dependancy:
 ```bash
 cd /tmp
 wget http://osrf-distributions.s3.amazonaws.com/sdformat/releases/sdformat-3.1.1.tar.bz2
@@ -68,16 +78,6 @@ cd /tmp/sdformat-3.1.1
 mkdir -p build && cd build
 cmake .. -DCMAKE_BUILD_TYPE="Release" \
          -DCMAKE_INSTALL_PREFIX=/usr
-make -j4
-sudo make install
-```
-
-5. Install Ignition Math v2 from the [OSRF](https://www.openrobotics.org/) repository:
-```bash
-hg clone https://bitbucket.org/ignitionrobotics/ign-math /tmp/ign-math
-cd /tmp/ign-math
-mkdir build && cd build
-cmake .. -DCMAKE_INSTALL_PREFIX=/usr
 make -j4
 sudo make install
 ```
