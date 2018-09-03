@@ -1,5 +1,5 @@
 **Gazebo** is a general-purpose robotic simulator, capable of simulating populations of robots in outdoor and indoor environments.
-Revolve is using a custom-altered Gazebo 6.5 version and it requires installing several dependencies and building from the source.
+Revolve is using a custom-altered Gazebo 6.5 version and it requires installing or building from the source several dependencies.
 
 
 # Install prerequisites on Ubuntu
