@@ -100,7 +100,7 @@ echo >tools/CMakeLists.txt 'include ( ${QT_USE_FILE} )
 ```bash
 mkdir -p build && cd build
 cmake .. -DCMAKE_BUILD_TYPE="Release" \
-         -DCMAKE_INSTALL_PREFIX=/usr/local \
+         -DCMAKE_INSTALL_PREFIX=/usr \
          -DENABLE_SSE4=True \
          -DENABLE_TESTS_COMPILATION:BOOL=False
 make -j4 
