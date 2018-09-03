@@ -95,6 +95,7 @@ echo >tools/CMakeLists.txt 'include ( ${QT_USE_FILE} )
  endif()
 '
 ```
+*Note*: This is only for the Linux build; Mac OS X does not run into the same issue.
 
 4. Build the project:
 ```bash
