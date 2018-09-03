@@ -64,6 +64,7 @@ sudo apt-get install libogre-1.9-dev              \
 ```bash
 hg clone https://bitbucket.org/ignitionrobotics/ign-math /tmp/ign-math
 cd /tmp/ign-math
+hg up ign-math2
 mkdir build && cd build
 cmake .. -DCMAKE_INSTALL_PREFIX=/usr
 make -j4
