@@ -1,3 +1,7 @@
+Here we explain the installation instructions for Ubuntu and Mac OS X.
+
+# Install Gazebo on Ubuntu
+
 For the reasons of simplicity of navigating between the projects, we will make a joint directory for the Gazebo and Revolve and refer to it under the variable `$SIM_HOME`.
 Otherwise, it is not necessary to keep the Gazebo source after the successful installation.
 ```bash
@@ -7,19 +11,17 @@ cd ~/projects/revolve-simulator
 export SIM_HOME=`pwd`
 ```
 
-# Install Gazebo on Ubuntu
-
 1. Clone the Gazebo 6.5 project locally:
 ```bash
 cd $SIM_HOME
 git clone https://github.com/ci-group/gazebo.git -b gazebo6-revolve
-cd $SIM_HOME/gazebo
 ```
 
 2. Disable `gz` target on **Linux**, it won't compile for some weird reason.
 
 ***Note***: This is only for the Linux build; Mac OS X does not run into the same issue.
 ```bash
+cd $SIM_HOME/gazebo
 echo >tools/CMakeLists.txt 'include ( ${QT_USE_FILE} )
  add_definitions(${QT_DEFINITIONS})
 
@@ -98,6 +100,7 @@ echo >tools/CMakeLists.txt 'include ( ${QT_USE_FILE} )
 
 3. Build the project:
 ```bash
+cd $SIM_HOME/gazebo
 mkdir -p build && cd build
 cmake .. -DCMAKE_BUILD_TYPE="Release" \
          -DCMAKE_INSTALL_PREFIX=/usr \
@@ -119,15 +122,24 @@ sudo make install
 
 # Install Gazebo on Mac OS X
 
+For the reasons of simplicity of navigating between the projects, we will make a joint directory for the Gazebo and Revolve and refer to it under the variable `$SIM_HOME`.
+Otherwise, it is not necessary to keep the Gazebo source after the successful installation.
+```bash
+mkdir -p ~/projects/revolve-simulator
+cd ~/projects/revolve-simulator
+
+export SIM_HOME=`pwd`
+```
+
 1. Clone the Gazebo 6.5 project locally:
 ```bash
 cd $SIM_HOME
 git clone https://github.com/ci-group/gazebo.git -b gazebo6-revolve
-cd $SIM_HOME/gazebo
 ```
 
 3. Build the project:
 ```bash
+cd $SIM_HOME/gazebo
 mkdir -p build && cd build
 cmake .. -DCMAKE_BUILD_TYPE="Release" \
          -DCMAKE_INSTALL_PREFIX=/usr/local \
