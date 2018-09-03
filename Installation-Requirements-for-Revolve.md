@@ -2,6 +2,9 @@
 
 # Install prerequisites on Ubuntu
 
+Currently, there are no differences in the install prerequisites for Ubuntu and Mac OS X.
+Ubuntu users, please see the Mac OS X section.
+
 # Install prerequisites on Mac OS X
 
 1. Install most of the dependencies using `brew`:
