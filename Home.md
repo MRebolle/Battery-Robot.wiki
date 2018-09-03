@@ -4,9 +4,8 @@ The **Revolve** software kit is designed as a tool for performing artificial evo
 * [[Introduction]]
 * _[[System Description]]_
 * _[[Technical Description]]_
-* [[Installation Requirements]] ([Gazebo][gazebo-requirements] • [V-REP][vrep-requirements] • [Revolve][revolve-requirements])
-* [[Setting-Up the Simulator]]
-
+* [[Installation Requirements]] ([Gazebo][gazebo-requirements] • V-REP • [Revolve][revolve-requirements])
+* [[Installation]] ([Gazebo][gazebo-installation] • V-REP • [Revolve][revolve-installation])
 
 ## Tutorials
 * [[Tutorial 1: Making Your First Script]]
@@ -25,15 +24,18 @@ The **Revolve** software kit is designed as a tool for performing artificial evo
 * [[Benefits of Lamarckian Evolution for Morphologically Evolving Robots]]
 * [[Analysis of Lamarckian Evolution in Morphologically Evolving Robots]]
 
-
-[gazebo-requirements]: ./Installation-Requirements-for-Gazebo
-[vrep-requirements]: ./Installation-Requirements-for-V-REP
-[revolve-requirements]: ./Installation-Requirements-for-Revolve
-
 ---
 **NOTE:** _Project is still under development, so you may experience some inconsistencies between different modules._
 
 ----
+[gazebo-requirements]: ./Installation-Requirements-for-Gazebo
+[vrep-requirements]: TBA
+[revolve-requirements]: ./Installation-Requirements-for-Revolve
+[gazebo-installation]: ./Installation-of-Gazebo
+[vrep-installation]: TBA
+[revolve-installation]: ./Installation-of-Revolve
+
+---
 
 **WARNING**: Old instructions! New ones are coming.
 
