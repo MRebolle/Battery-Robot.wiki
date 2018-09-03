@@ -113,6 +113,7 @@ make -j4
 ```bash
 make install
 ```
+***Note***: After installing Gazebo, you can remove its source code directory to free up disk space.
 
 # Build Revolve
 
