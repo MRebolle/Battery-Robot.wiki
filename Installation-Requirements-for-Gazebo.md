@@ -166,5 +166,5 @@ brew link --force gettext
 
 ---
 
-[revolve-instructions-linux]: ./Installation--for-Gazebo#install-gazebo-on-ubuntu
+[revolve-instructions-linux]: ./Installation-Instructions-for-Gazebo#install-gazebo-on-ubuntu
 [revolve-instructions-mac]: ./Installation-Instructions-for-Gazebo#install-gazebo-on-mac-os-x
