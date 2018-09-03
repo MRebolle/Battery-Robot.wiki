@@ -83,7 +83,7 @@ make -j4
 sudo make install
 ```
 ---
-*See next: [Installation requrements for Revole (Linux)][revolve-linux-requirements]*
+*See next: [Installation instructions for Gazebo (Linux)][revolve-linux-requirements]*
 
 ---
 
@@ -162,7 +162,7 @@ brew upgrade
 brew link --force gettext
 ```
 ---
-*See next: [Installation requirements for Revolve (Mac OS X)][revolve-mac-requirements]*
+*See next: [Installation instructions for Gazebo (Mac OS X)][revolve-mac-requirements]*
 
 ---
 
