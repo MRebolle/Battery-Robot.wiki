@@ -31,6 +31,7 @@ sudo apt-get install build-essential \
 ```bash
 sudo apt-get install libogre-1.9-dev              \
                      libbullet-dev                \
+                     python-dev                   \
                      python-protobuf              \
                      libprotoc-dev                \
                      libprotobuf-dev              \
