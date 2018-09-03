@@ -14,6 +14,8 @@ export SIM_HOME=`pwd`
 
 1. Clone the Gazebo 6.5 project locally:
 ```bash
+cd $SIM_HOME
+
 git clone https://github.com/ci-group/gazebo.git -b gazebo6-revolve
 
 cd $SIM_HOME/gazebo
@@ -119,7 +121,11 @@ make install
 
 1. Clone the Revolve project locally:
 ```bash
+cd $SIM_HOME
+
 git clone https://github.com/ci-group/revolve.git -b refactoring
+
+cd $SIM_HOME/revolve
 ```
 
 2. Build the C++ part of the project:
