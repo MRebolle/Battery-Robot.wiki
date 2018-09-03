@@ -18,7 +18,9 @@ git clone https://github.com/ci-group/gazebo.git -b gazebo6-revolve
 cd $SIM_HOME/gazebo
 ```
 
-2. Disable `gz` target on **Linux**, it won't compile for some weird reason
+2. Disable `gz` target on **Linux**, it won't compile for some weird reason.
+
+***Note***: This is only for the Linux build; Mac OS X does not run into the same issue.
 ```bash
 echo >tools/CMakeLists.txt 'include ( ${QT_USE_FILE} )
  add_definitions(${QT_DEFINITIONS})
@@ -95,9 +97,8 @@ echo >tools/CMakeLists.txt 'include ( ${QT_USE_FILE} )
  endif()
 '
 ```
-*Note*: This is only for the Linux build; Mac OS X does not run into the same issue.
 
-4. Build the project:
+3. Build the project:
 ```bash
 mkdir -p build && cd build
 cmake .. -DCMAKE_BUILD_TYPE="Release" \
