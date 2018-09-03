@@ -16,8 +16,8 @@ brew install boost \
 ```
 
 ---
-*See next: [Setting-Up the Simulator][set-the-env]*
+*See next: [Installation instructions for Revolve][installation-revolve]*
 
 ---
 
-[set-the-env]: ./Setting-Up-the-Simulator
+[installation-revolve]: ./Installation-Instructions-for-Revolve
