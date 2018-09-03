@@ -83,7 +83,7 @@ make -j4
 sudo make install
 ```
 ---
-*See next: [Installation instructions for Gazebo (Linux)][revolve-linux-requirements]*
+*See next: [Installation instructions for Gazebo (Linux)][revolve-instructions-linux]*
 
 ---
 
@@ -162,9 +162,9 @@ brew upgrade
 brew link --force gettext
 ```
 ---
-*See next: [Installation instructions for Gazebo (Mac OS X)][revolve-mac-requirements]*
+*See next: [Installation instructions for Gazebo (Mac OS X)][revolve-instructions-mac]*
 
 ---
 
-[revolve-linux-requirements]: ./Installation-Instructions-for-Gazebo#install-gazebo-on-ubuntu
-[revolve-mac-requirements]: ./Installation-Instructions-for-Gazebo#install-gazebo-on-mac-os-x
+[revolve-instructions-linux]: ./Installation--for-Gazebo#install-gazebo-on-ubuntu
+[revolve-instructions-mac]: ./Installation-Instructions-for-Gazebo#install-gazebo-on-mac-os-x
