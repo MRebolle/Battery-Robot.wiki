@@ -125,14 +125,23 @@ brew install boost \
              yaml-cpp
 ```
 
-5. Install [Qt](https://www.qt.io/):
+5. Link `gettext` library to `/usr/include` since some of the dependencies may not link properly:
+```bash
+brew link --force gettext
+```
+**NOTE:** If not linked, this type of error occurs during a build-time:
+
+> ld: library not found for -lintl
+> clang: error: linker command failed with exit code 1 (use -v to see invocation)
+
+6. Install [Qt](https://www.qt.io/):
 ```bash
 brew tap cartr/qt4
 brew tap-pin cartr/qt4
 brew install cartr/qt4/qt --without-webkit
 ```
 
-6. Install [OSRF](https://www.openrobotics.org/) simulation dependancies:
+7. Install [OSRF](https://www.openrobotics.org/) simulation dependancies:
 ```bash
 brew tap osrf/simulation
 brew install ignition-math2 \
@@ -141,27 +150,17 @@ brew install ignition-math2 \
              simbody
 ```
 
-7. Install Python virtual environment:
+8. Install Python virtual environment:
 ```bash
 pip install virtualenv
 ```
 
-8. Make sure all packages are up-to-date:
+9. Make sure all packages are up-to-date:
 ```bash
 brew update
 brew upgrade
 ```
 
-**NOTE:** If this type of error occurred during build-time:
-
-> ld: library not found for -lintl
-> clang: error: linker command failed with exit code 1 (use -v to see invocation)
-
-`gettext` is not linked in `/usr/include`, so the following command will solve the problem:
-
-```bash
-brew link --force gettext
-```
 ---
 *See next: [Installation instructions for Gazebo (Mac OS X)][revolve-instructions-mac]*
 
