@@ -15,7 +15,7 @@ The **Revolve** software kit is designed as a tool for performing artificial evo
 
 # Working with the Simulation
 * [[Git Commit Message Guidelines]]
-* [[Code Style Guidelines]]
+* [[Contributing Code]]
 * [[Viewing Robots]]
 * [[Statistical Tests Selection]]
 
