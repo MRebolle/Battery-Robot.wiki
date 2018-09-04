@@ -16,7 +16,6 @@ export SIM_HOME=`pwd`
 ```bash
 cd $SIM_HOME
 git clone https://github.com/ci-group/revolve.git -b refactoring
-cd $SIM_HOME/revolve
 ```
 
 2. Build the C++ part of the project:
@@ -30,9 +29,12 @@ make -j4
 
 3. Create a Python virtual environment:
 ```bash
-cd $SIM_HOME/tol-revolve
+cd $SIM_HOME/revolve
 virtualenv .venv
 source .venv/bin/activate
+```
+*Note*: After you `source` the Python virtual environment, on the very left side of the active line in your terminal, the `(venv)` marking will appear. This designates that the virtual environment is active. In all future terminal commands that should be run from the virtual environment, this marking will be added at the beginning of the command to acknowledge this, but **`(venv)` should not be copied** with the command! 
+```bash
 (venv) pip install -r requirements.txt
 ```
 
