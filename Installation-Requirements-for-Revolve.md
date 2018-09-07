@@ -1,5 +1,7 @@
 **Revolve** is a wrapper for general-purpose simulators designed to support Triangle of Life related experiments. 
 
+[ **[Ubuntu][instructions-ubuntu]** . **[Mac OS X][instructions-mac]** ]
+
 # Install prerequisites on Ubuntu
 
 Currently, there are no differences in the install prerequisites for Ubuntu and Mac OS X.
@@ -19,5 +21,8 @@ brew install boost \
 *See next: [Installation instructions for Revolve][installation-revolve]*
 
 ---
+
+[instructions-ubuntu]: #install-prerequisites-on-ubuntu
+[instructions-mac]: #install-prerequisites-on-mac-os-x
 
 [installation-revolve]: ./Installation-Instructions-for-Revolve
