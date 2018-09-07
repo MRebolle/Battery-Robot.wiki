@@ -167,7 +167,7 @@ brew upgrade
 
 ---
 [instructions-ubuntu]: #install-prerequisites-on-ubuntu
-[instructions-mac]: #install-prerequisites-on-mac
+[instructions-mac]: #install-prerequisites-on-mac-os-x
 
 [revolve-instructions-linux]: ./Installation-Instructions-for-Gazebo#install-gazebo-on-ubuntu
 [revolve-instructions-mac]: ./Installation-Instructions-for-Gazebo#install-gazebo-on-mac-os-x
