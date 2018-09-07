@@ -86,6 +86,32 @@ make -j4
 ```bash
 sudo make install
 ```
+
+5. Test if the installation was successful. You can do this in two ways.
+  * First, if you run `gzserver` in verbose mode:
+    ```bash
+    gzserver --verbose
+    ```
+    The result of this command should be:
+    ```bash
+    Gazebo multi-robot simulator, version 6.5.1
+    Copyright (C) 2012-2015 Open Source Robotics Foundation.
+    Released under the Apache 2 License.
+    http://gazebosim.org
+    
+    [Msg] transport::init() host:0
+    [Msg] transport::init() hostlocalhost:11345
+    [Msg] Waiting for master.
+    [Msg] Connected to gazebo master @ http://127.0.0.1:11345
+    [Msg] Publicized address: 192.168.1.72
+    ```
+  * Second, if `gzserver` works as expected you can run `gazebo`:
+    ```bash
+    gazebo
+    ```
+    The result of this command should be:
+    ![](images/gazebo-start.png?raw=true)
+
 ***Note***: After installing Gazebo, you can remove its source code directory to free up disk space.
 
 ---
@@ -125,6 +151,32 @@ make -j4
 ```bash
 make install
 ```
+
+5. Test if the installation was successful. You can do this in two ways.
+  * First, if you run `gzserver` in verbose mode:
+    ```bash
+    gzserver --verbose
+    ```
+    The result of this command should be:
+    ```bash
+    Gazebo multi-robot simulator, version 6.5.1
+    Copyright (C) 2012-2015 Open Source Robotics Foundation.
+    Released under the Apache 2 License.
+    http://gazebosim.org
+    
+    [Msg] transport::init() host:0
+    [Msg] transport::init() hostlocalhost:11345
+    [Msg] Waiting for master.
+    [Msg] Connected to gazebo master @ http://127.0.0.1:11345
+    [Msg] Publicized address: 192.168.1.72
+    ```
+  * Second, if `gzserver` works as expected you can run `gazebo`:
+    ```bash
+    gazebo
+    ```
+    The result of this command should be:
+    ![](images/gazebo-start.png?raw=true)
+
 ***Note***: After installing Gazebo, you can remove its source code directory to free up disk space.
 
 ---
