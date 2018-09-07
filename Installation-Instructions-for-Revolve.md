@@ -45,7 +45,7 @@ source .venv/bin/activate
 
 The result of this command should be:
 
-![](images/gazebo-start.png?raw=true) 
+![](images/revolve-start.png?raw=true) 
 ```
 Created Supervisor with:
         - manager command: None None
