@@ -1,5 +1,7 @@
 Here we explain the installation instructions for Ubuntu and Mac OS X.
 
+[ **[Ubuntu][instructions-ubuntu]** . **[Mac OS X][instructions-mac]** ]
+
 # Install Gazebo on Ubuntu
 
 For the reasons of simplicity of navigating between the projects, we will make a joint directory for the Gazebo and Revolve and refer to it under the variable `$SIM_HOME`.
@@ -129,5 +131,8 @@ make install
 *See next: [Installation requirements for Revolve][revolve-linux-requirements]*
 
 ---
+
+[instructions-ubuntu]: #install-gazebo-on-ubuntu
+[instructions-mac]: #install-gazebo-on-mac-os-x
 
 [revolve-linux-requirements]: ./Installation-Requirements-for-Revolve
