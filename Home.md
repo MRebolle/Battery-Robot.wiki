@@ -4,8 +4,11 @@ The **Revolve** software kit is designed as a tool for performing artificial evo
 * [[Introduction]]
 * _[[System Description]]_
 * _[[Technical Description]]_
-* Installation Requirements for ([Gazebo][gazebo-requirements] • V-REP • [Revolve][revolve-requirements])
-* Installation for ([Gazebo][gazebo-installation] • V-REP • [Revolve][revolve-installation])
+* Installation Instructions:
+  * Gazebo ([requirements][gazebo-requirements] • [installation][gazebo-installation])
+  * V-REP (requirements • installation)
+  * Revolve ([requirements][revolve-requirements] • [installation][revolve-installation])
+
 
 ## Tutorials
 * [[Tutorial 1: Making Your First Script]]
