@@ -4,8 +4,24 @@
 
 # Install prerequisites on Ubuntu
 
-Currently, there are no differences in the install prerequisites for Ubuntu and Mac OS X.
-Ubuntu users, please see the Mac OS X section.
+1. Install the required dependencies for Revolve:
+```bash
+sudo apt-get install cmake           \
+                     libprotoc-dev                \
+                     protobuf-compiler            \
+                     libboost-thread-dev          \
+                     libboost-signals-dev         \
+                     libboost-system-dev          \
+                     libboost-filesystem-dev      \
+                     libboost-program-options-dev \
+                     libboost-regex-dev           \
+                     libboost-iostreams-dev       \
+                     python          
+```
+---
+*See next: [Installation instructions for Revolve][installation-revolve]*
+
+---
 
 # Install prerequisites on Mac OS X
 
