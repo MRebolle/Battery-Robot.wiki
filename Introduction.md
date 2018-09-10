@@ -1,7 +1,7 @@
 These experiments address two parts of the ToL life cycle: **lifetime learning**, where the robots optimize their controller to suit their body plan, and **evolution of morphology**, where robots autonomously exchange genotypes –schematics of theirs body structure– to combine into a new individual.
 Entire system consists of three phases:
 
-![](images/tol-illustration-v4.png = 250x)
+![](images/tol-illustration-v4.png?v=4&s=200)
 
 **Phase 1: Conception.** The component parts of individual robot, based on predefined genotype (robot blueprint), can be printed and assembled using 3D printer;
 
