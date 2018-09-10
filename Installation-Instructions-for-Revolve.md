@@ -15,7 +15,7 @@ export SIM_HOME=`pwd`
 1. Clone the Revolve project locally:
 ```bash
 cd $SIM_HOME
-git clone https://github.com/ci-group/revolve.git -b refactoring
+git clone https://github.com/ci-group/revolve.git
 ```
 
 2. Build the C++ part of the project:
