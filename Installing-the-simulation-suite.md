@@ -207,32 +207,3 @@ pip install -r requirements.txt
 </pre>
 
 Oh, if virtualenv installs a different version than Python 2.x by default you'll have to change that. It's 2.7.6 for me atm.
-
-
-***
-*NOTE: * This part is outdated, not worth of reading for now.
-## Running tests and demo
-
-All right, with all that installed you should be able to run the basic demos. The `tol-revolve/tools` directory is a mess but contains some useful scripts. Running `./nemodemo` from there should launch the interactive evolution demo for instance. Note that this will in fact launch three separate things:
-
-* Gazebo (server + client)
-* The body analyzer (a separate instance of gzserver to analyze body intersections)
-* The Python managing code
-
-Anyhow, that's just to verify things work, you can play around with it of course. Let's get to the main issue, performance, the slowing down with repeated insertion / deleting in particular. I got rid of some memory leaks earlier but this does not seem to have solved it. I've written a script showing the current problem. To run it, use two terminals, in the first:
-
-<pre>
-cd tol-revolve/tools
-./runbenchmark
-</pre>
-
-In the second:
-<pre>
-cd tol-revolve
-
-# If not activated already
-. .venv/bin/activate
-python scripts/slowdown.py
-</pre>
-
-This script will do nothing more than insert a robot consisting of one simple block into the world, wait for approximately 5 seconds simulation time, remove the block and repeat. For each sequence it records the wall-clock time required for these 5 simulation seconds. It prints four values: the time taken, the average time over the last max 10, the "real time factor" (rtf) (i.e. sim time / time) and the average real time factor. A typical run starts at an RTF of about 50 for me but rapidly decreases as more robots are deleted / added. But there must be something that isn't cleaned up properly. I wish I could be of more help here but I haven't had the time to investigate this properly myself.
