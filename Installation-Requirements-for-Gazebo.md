@@ -130,7 +130,7 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
     ```bash
     brew link --force gettext
     ```
-**NOTE:** If not linked, this type of error occurs during a build-time:
+    **NOTE:** If not linked, this type of error occurs during a build-time:
 
 > ld: library not found for -lintl
 > clang: error: linker command failed with exit code 1 (use -v to see invocation)
