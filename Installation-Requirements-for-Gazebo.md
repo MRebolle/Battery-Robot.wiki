@@ -132,8 +132,8 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
     ```
     **NOTE:** If not linked, this type of error occurs during a build-time:
 
-> ld: library not found for -lintl
-> clang: error: linker command failed with exit code 1 (use -v to see invocation)
+    > ld: library not found for -lintl
+    > clang: error: linker command failed with exit code 1 (use -v to see invocation)
 
 6. Install [Qt](https://www.qt.io/):
     ```bash
