@@ -13,67 +13,68 @@ export SIM_HOME=`pwd`
 # Set up Revolve
 
 1. Clone the Revolve project locally:
-```bash
-cd $SIM_HOME
-git clone https://github.com/ci-group/revolve.git
-```
+    ```bash
+    cd $SIM_HOME
+    git clone https://github.com/ci-group/revolve.git
+    ```
 
 2. Build the C++ part of the project:
-```bash
-cd $SIM_HOME/revolve
-mkdir -p build && cd build
-cmake ../cpp \
-      -DCMAKE_BUILD_TYPE="Release"
-make -j4
-```
+    ```bash
+    cd $SIM_HOME/revolve
+    mkdir -p build && cd build
+    cmake ../cpp \
+          -DCMAKE_BUILD_TYPE="Release"
+    make -j4
+    ```
 
 3. Create a Python virtual environment:
-```bash
-cd $SIM_HOME/revolve
-virtualenv .venv
-source .venv/bin/activate
-```
-**Note**: Keep in mind that your virtual environment should be set for **Python 2**, not Python 3.
+    ```bash
+    cd $SIM_HOME/revolve
+    virtualenv .venv
+    source .venv/bin/activate
+    ```
+    **Note**: Keep in mind that your virtual environment should be set for **Python 2**, not Python 3.
 
-After you `source` the Python virtual environment, on the very left side of the active line in your terminal, the `(.venv)` marking will appear. This designates that the virtual environment is active. In all future terminal commands that should be run from the virtual environment, this marking will be added at the beginning of the command to acknowledge this, but **`(.venv)` should not be copied** with the command! 
-```bash
-(.venv) pip install -r requirements.txt
-```
+    After you `source` the Python virtual environment, on the very left side of the active line in your terminal, the `(.venv)` marking will appear. This designates that the virtual environment is active.
+    In all future terminal commands that should be run from the virtual environment, this marking will be added at the beginning of the command to acknowledge this, but **`(.venv)` should not be copied** with the command! 
+    ```bash
+    (.venv) pip install -r requirements.txt
+    ```
 
 4. Verify the build
-```bash
-(.venv) python start.py
-```
+    ```bash
+    (.venv) python start.py
+    ```
 
-The result of this command should be:
+    The result of this command should be:
 
-![](images/revolve-start.png?raw=true) 
-```
-Created Supervisor with:
-        - manager command: None None
-        - gazebo command: gazebo ['--verbose']
-        - world file: worlds/gait-learning.world
-        - gazebo plugin dir: /Users/milanjelisavcic/projects/revolve-simulator-upgraded/revolve/build/lib
-        - gazebo models dir: /Users/milanjelisavcic/projects/revolve-simulator-upgraded/revolve/models
-Launching Gazebo...
-Gazebo multi-robot simulator, version 6.5.1
-Copyright (C) 2012-2015 Open Source Robotics Foundation.
-Released under the Apache 2 License.
-http://gazebosim.org
-
-Gazebo multi-robot simulator, version 6.5.1
-Copyright (C) 2012-2015 Open Source Robotics Foundation.
-Released under the Apache 2 License.
-http://gazebosim.org
-
-[Msg] transport::init() host:0
-[Msg] transport::init() hostlocalhost:11345
-[Msg] Waiting for master.
-[Msg] Connected to gazebo master @ http://127.0.0.1:11345
-[Msg] Publicized address: 192.168.1.47
-World plugin loaded.
-libpng warning: iCCP: known incorrect sRGB profile
-```
+    ![](images/revolve-start.png?raw=true) 
+    ```
+    Created Supervisor with:
+            - manager command: None None
+            - gazebo command: gazebo ['--verbose']
+            - world file: worlds/gait-learning.world
+            - gazebo plugin dir: /Users/milanjelisavcic/projects/revolve-simulator-upgraded/revolve/build/lib
+            - gazebo models dir: /Users/milanjelisavcic/projects/revolve-simulator-upgraded/revolve/models
+    Launching Gazebo...
+    Gazebo multi-robot simulator, version 6.5.1
+    Copyright (C) 2012-2015 Open Source Robotics Foundation.
+    Released under the Apache 2 License.
+    http://gazebosim.org
+    
+    Gazebo multi-robot simulator, version 6.5.1
+    Copyright (C) 2012-2015 Open Source Robotics Foundation.
+    Released under the Apache 2 License.
+    http://gazebosim.org
+    
+    [Msg] transport::init() host:0
+    [Msg] transport::init() hostlocalhost:11345
+    [Msg] Waiting for master.
+    [Msg] Connected to gazebo master @ http://127.0.0.1:11345
+    [Msg] Publicized address: 192.168.1.47
+    World plugin loaded.
+    libpng warning: iCCP: known incorrect sRGB profile
+    ```
 
 ---
 *See next: [Tutorials][tutorials]*
