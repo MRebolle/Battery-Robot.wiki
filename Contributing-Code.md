@@ -4,24 +4,31 @@ A tool is provided in Gazebo (and other repositories) to check for correct style
 
 The tool does not catch all style errors. See the Style section below for more information.
 
+# Ten Tips for Clean Code
+1. You are responsible for the quality of your code
+1. When writting code, use meaningful names
+1. Write code that expresses intent
+1. Comments are often lies waiting to happen
+1. Leave your code better than you found it
+1. Single responsibility principle (every method/function shoud do only one thing)
+1. Write tests
+1. Work in short cycles: incremental and iterative
+1. Independent architecture
+1. Practice, practice, practice
 
 # Coding Rules
 
 1. Write tests
-
-> A pull request will only be accepted if it has tests. See the Test coverage section below for more information.
+    > A pull request will only be accepted if it has tests. See the Test coverage section below for more information.
 
 2. Compiler warnings
-
-> Code must have zero compile warnings. This currently only applies to Linux.
+    > Code must have zero compile warnings. This currently only applies to Linux.
 
 3. Documentation
-
-> Document all your code. Every class, function, member variable must have doxygen comments. All code in source files must have documentation that describes the functionality. This will help reviewers, and future developers.
+    > Document all your code. Every class, function, member variable must have doxygen comments. All code in source files must have documentation that describes the functionality. This will help reviewers, and future developers.
 
 4. Small commits
-
-> A large pull request is hard to review, and will take a long time. It is worth your time to split a large pull request into multiple smaller pull requests.
+    > A large pull request is hard to review, and will take a long time. It is worth your time to split a large pull request into multiple smaller pull requests.
 
 
 # Style
