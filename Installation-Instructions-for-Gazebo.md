@@ -19,7 +19,7 @@ export SIM_HOME=`pwd`
     git clone https://github.com/ci-group/gazebo.git -b gazebo6-revolve
     ```
 
-2. Disable `gz` target on **Linux**, it won't compile for some weird reason.
+2. Disable `gz` target on **Ubuntu** (on other distros it works just fine), it won't compile for some weird reason.
 
     ***Note***: This is only for the Linux build; Mac OS X does not run into the same issue.
     ```bash
