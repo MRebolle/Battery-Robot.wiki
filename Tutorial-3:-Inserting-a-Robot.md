@@ -146,7 +146,7 @@ For now, we will show examples from the virtual environment.
 
 You should get an output like this:
 
-![](images/gazebo-robot.png?raw=true)
+![](images/revolve-robot.png?raw=true)
 
     ```
     Created Supervisor with:
