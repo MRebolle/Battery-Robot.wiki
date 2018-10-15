@@ -1,3 +1,43 @@
+Here we will learn how the process of adding a robot into a Gazebo world works.
+
+## Step 1: Writing the script
+1. Withing the project root create an empty file `start.py`.
+2. Open the file with a text editor.
+3. Add this piece of a code to the script and save it:
+    ```python
+    import os
+    import sys
+
+    here = os.path.dirname(os.path.abspath(__file__))
+    rvpath = os.path.abspath(os.path.join(here, '..', 'revolve'))
+    sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+
+    from revolve.util import Supervisor
+
+    if __name__ == "__main__":
+        supervisor = Supervisor(
+                manager_cmd=os.path.join(here, "tutorial4.py"),
+                world_file="worlds/gait-learning.world",
+                gazebo_cmd="gazebo",
+                gazebo_args=["--verbose"],
+                plugins_dir_path=os.path.join(rvpath, 'build', 'lib'),
+                models_dir_path=os.path.join(rvpath, 'models')
+        )
+
+        ret = supervisor.launch()
+        sys.exit(ret)
+    ```
+    You noticed it is the same script as before except for one line!?
+    We changed the name of Manager script to make it clear.
+    All of the future experiments can be done with a separate Manager script where you define a behaviour of the experimental process.
+    OK, let's make the Manager script now!
+
+4. Withing the project root create an empty file `tutorial4.py`.
+5. Make sure it is executable:
+    ```bash
+    sudo chmod +x tutorial4.py
+    ```
+6. Open the file with a text editor, add this piece of a code to the script and save it
 ```python
 #!/usr/bin/env python2
 """
