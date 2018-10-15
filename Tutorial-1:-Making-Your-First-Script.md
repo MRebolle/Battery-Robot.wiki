@@ -4,7 +4,7 @@ Here, we will learn how to write a script that runs Gazebo.
 Now, let's make our first script!
 
 ## Step 1: Writing the script
-1. Withing the project root create an empty file `tutorial1.py`.
+1. Withing the project root create an empty file `start.py`.
 2. Open the file with a text editor.
 3. Add this piece of a code to the script and save it:
     ```python
