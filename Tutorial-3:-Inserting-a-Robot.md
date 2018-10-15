@@ -38,7 +38,7 @@ Here we will learn how the process of adding a robot into a Gazebo world works.
     sudo chmod +x single_robot_manager.py
     ```
 6. Open the file with a text editor, add this piece of a code to the script and save it
-    ```bash
+    ```python
     #!/usr/bin/env python2
     
     import os
