@@ -1,7 +1,7 @@
 Here we will learn how the process of adding a robot into a Gazebo world works.
 
 ## Step 1: Writing the script
-1. Withing the project root create an empty file `tutorial3.py`.
+1. Withing the project root create an empty file `start.py`.
 2. Open the file with a text editor.
 3. Add this piece of a code to the script and save it:
     ```python
@@ -16,7 +16,7 @@ Here we will learn how the process of adding a robot into a Gazebo world works.
 
     if __name__ == "__main__":
         supervisor = Supervisor(
-                manager_cmd=os.path.join(here, "single_robot_manager.py"),
+                manager_cmd=os.path.join(here, "tutorial3.py"),
                 world_file="worlds/gait-learning.world",
                 gazebo_cmd="gazebo",
                 gazebo_args=["--verbose"],
@@ -32,10 +32,10 @@ Here we will learn how the process of adding a robot into a Gazebo world works.
     All of the future experiments can be done with a separate Manager script where you define a behaviour of the experimental process.
     OK, let's make the Manager script now!
 
-4. Withing the project root create an empty file `single_robot_manager.py`.
+4. Withing the project root create an empty file `tutorial3.py`.
 5. Make sure it is executable:
     ```bash
-    sudo chmod +x single_robot_manager.py
+    sudo chmod +x tutorial3.py
     ```
 6. Open the file with a text editor, add this piece of a code to the script and save it
     ```python
