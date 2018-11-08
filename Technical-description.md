@@ -1,5 +1,3 @@
-# Technical description
-
 Revolve contains:
 * classes for creating specifications of body parts
 * classes to build robot bodies and neural networks
