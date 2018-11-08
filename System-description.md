@@ -1,6 +1,7 @@
-# System description
-
-The robots used in this work have a genome based on what has been previously used in RoboGen[1], which is a single-rooted tree graph encoding the layout of the robot body. A few extensions have been made to incorporate the robot brain, a fully connected recurrent neural network, in this genome as well. This chapter outlines the properties of the resulting genome as well as the phenotypical properties the resulting robots possess.
+The system is designed as a research tool for robot evolution.
+The robots used in this work have a genome based on what has been previously used in [RoboGen], which is a single-rooted tree graph encoding the layout of the robot body.
+A few extensions have been made to incorporate the robot brain, a fully connected recurrent neural network, in this genome as well.
+This page outlines the properties of the resulting genome as well as the phenotypical properties the resulting robots possess.
 
 ## Genome
 
@@ -134,4 +135,4 @@ Again in order to keep robot complexity roughly the same, a new part is added wi
 
 fn1. Joshua Auerbach et al. “RoboGen: Robot Generation through Artificial Evolution”. In: Artificial Life 14: Proceedings of the Fourteenth International Conference on the Synthesis and Simulation of Living Systems. EPFL-CONF-200995. The MIT Press. 2014, pp. 136–137.
 
-fn2. http://robogen.org/docs/robot-body-parts/
+[RoboGen]: http://robogen.org/docs/robot-body-parts/
