@@ -51,7 +51,7 @@ Revolve is using a custom-altered Gazebo 6.5 version and it requires installing 
                          libtar-dev                   \
                          libtbb-dev                   \
                          libgts-dev                   \
-                         ruby                     \
+                         ruby                         \
                          uuid-dev                     \
                          libswscale-dev               \
                          libavformat-dev              \
