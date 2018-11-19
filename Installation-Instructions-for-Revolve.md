@@ -22,7 +22,7 @@ export SIM_HOME=`pwd`
     ```bash
     cd $SIM_HOME/revolve
     mkdir -p build && cd build
-    cmake ../cpp \
+    cmake ../ \
           -DCMAKE_BUILD_TYPE="Release"
     make -j4
     ```
