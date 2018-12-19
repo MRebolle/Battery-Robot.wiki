@@ -1,12 +1,9 @@
-The **Revolve** software kit is designed as a tool for performing artificial evolution experiments for the **Triangle of Life** project. The software suite consists of several components designed to work in a simulation and on a real hardware. The main Revolve project is designed as a wrapper to Gazebo, a 3D robotic simulator. Apart from it, several projects are separated with the idea to be able to use them in a simulation and on a real hardware.
+The **Revolve** software kit is designed as a tool for performing artificial evolution experiments for the **Triangle of Life** project. The software suite consists of several components designed to work in simulation and on real hardware. The main Revolve project is designed as a wrapper to Gazebo, a 3D robotic simulator. Apart from it, several projects are separated with the idea to be able to use them in simulation and on real hardware.
 
 # Get Started
 * [[Introduction]]
 * _[[System Description]]_
 * _[[Technical Description]]_
-* Installation Instructions:
-  * Gazebo ([requirements][gazebo-requirements] • [installation][gazebo-installation])
-  * Revolve ([requirements][revolve-requirements] • [installation][revolve-installation])
 
 
 ## Tutorials
@@ -62,3 +59,7 @@ _* [[Setup of Workspace]]_
 _* [[Serial connection]]_
 _* [[Control of Raspberry Pi old]]_
 _* [[Usage of server machine]]_
+
+* Old Installation Instructions:
+  * Gazebo ([requirements][gazebo-requirements] • [installation][gazebo-installation])
+  * Revolve ([requirements][revolve-requirements] • [installation][revolve-installation])
