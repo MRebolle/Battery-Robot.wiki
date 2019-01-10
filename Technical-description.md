@@ -7,6 +7,8 @@ Revolve contains:
 
 The related library [sdfbuilder](https://github.com/ElteHupkes/sdf-builder).
 
+<img src="http://yuml.me/diagram/class/[Revolve]-.->[Gazebo]" > 
+
 ## Gazebo plugins
 Revolve also comes with a number of Gazebo plugins to power the defined components in simulation. The `RobotController` C++ class is a solid basis for controlling a robot in a simple manner, providing default implementations of motor controllers and sensor readers with an interface over the body parts' inputs and outputs.
 
