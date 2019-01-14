@@ -1,7 +1,7 @@
 **Gazebo** is a general-purpose robotic simulator, capable of simulating populations of robots in outdoor and indoor environments.
 Revolve is using a custom-altered Gazebo 6.5 version and it requires installing or building from the source several dependencies.
 
-[ **[Ubuntu][instructions-ubuntu]** . **[Mac OS X][instructions-mac]** ]
+[ **[Ubuntu][instructions-ubuntu] ([prerequisites][prerequisites-ubuntu])** . **[Mac OS X][instructions-mac] ([prerequisites][prerequisites-mac])** ]
 
 # Install prerequisites on Ubuntu
 
@@ -349,12 +349,13 @@ export SIM_HOME=`pwd`
 *See next: [Installation requirements for Revolve][revolve-linux-requirements]*
 
 ---
-[instructions-ubuntu]: #install-prerequisites-on-ubuntu
-[instructions-mac]: #install-prerequisites-on-mac-os-x
+[instructions-ubuntu]: #install-gazebo-on-ubuntu
+[instructions-mac]: #install-gazebo-on-mac-os-x
+[prerequisites-ubuntu]: #install-prerequisites-on-ubuntu
+[prerequisites-mac]: #install-prerequisites-on-mac-os-x
 
 [revolve-instructions-linux]: ./Installation-Instructions-for-Gazebo#install-gazebo-on-ubuntu
 [revolve-instructions-mac]: ./Installation-Instructions-for-Gazebo#install-gazebo-on-mac-os-x
-
 [instructions-ubuntu2]: #install-gazebo-on-ubuntu
 [instructions-mac2]: #install-gazebo-on-mac-os-x
 
