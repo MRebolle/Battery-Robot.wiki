@@ -86,7 +86,7 @@ Revolve is using a custom-altered Gazebo 6.5 version and it requires installing 
     sudo make install
     ```
 ---
-*See next: [Installation instructions for Gazebo (Linux)][revolve-instructions-linux]*
+*See next: [Installation instructions for newer Gazebo (Linux)][revolve-instructions-linux]*
 
 ---
 
@@ -281,7 +281,7 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
     ```
 
 ---
-*See next: [Installation instructions for Gazebo (Mac OS X)][revolve-instructions-mac]*
+*See next: [Installation instructions for newer Gazebo (Mac OS X)][revolve-instructions-mac]*
 
 ---
 
