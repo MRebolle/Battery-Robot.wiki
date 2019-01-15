@@ -51,7 +51,7 @@ TBA
 ***Note***: After installing Gazebo, you can remove its source code directory to free up disk space.
 
 ---
-*See next: [Installation requirements for Revolve][revolve-linux-requirements]*
+*See next: [Installation instructions for Revolve][revolve-linux-instructions]*
 
 ---
 
@@ -121,11 +121,11 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
 ***Note***: After installing Gazebo, you can remove its source code directory to free up disk space.
 
 ---
-*See next: [Installation requirements for Revolve][revolve-linux-requirements]*
+*See next: [Installation instructions for Revolve][revolve-linux-instructions]*
 
 ---
 
 [instructions-ubuntu]: #install-gazebo-on-ubuntu
 [instructions-mac]: #install-gazebo-on-mac-os-x
 
-[revolve-linux-requirements]: ./Installation-Requirements-for-Revolve
+[revolve-linux-instructions]: ./Installation-Instructions-for-Revolve
