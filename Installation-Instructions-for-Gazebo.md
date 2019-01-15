@@ -46,7 +46,7 @@ TBA
     gazebo
     ```
     The result of this command should be:
-    ![](images/gazebo-start.png?raw=true)
+    ![](images/gazebo9-start.png?raw=true)
 
 ***Note***: After installing Gazebo, you can remove its source code directory to free up disk space.
 
@@ -116,7 +116,7 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
     gazebo
     ```
     The result of this command should be:
-    ![](images/gazebo-start.png?raw=true)
+    ![](images/gazebo9-start.png?raw=true)
 
 ***Note***: After installing Gazebo, you can remove its source code directory to free up disk space.
 
