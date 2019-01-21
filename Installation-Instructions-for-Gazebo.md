@@ -16,14 +16,24 @@ Here we explain the installation instructions for Ubuntu and Mac OS X.
                         '.*ignition-transport.*'
     ```
 
-TBA
+2. Install [OSRF](https://www.openrobotics.org/) simulation dependancies:
+    ```bash
+    sudo apt install ignition-cmake0 \
+                     ignition-common1 \
+                     ignition-math4 \
+                     ignition-msgs1 \
+                     ignition-tools \
+                     ignition-transport4 \
+                     sdformat6 \
+                     simbody
+    ```
 
-4. Install Gazebo on your machine:
+3. Install Gazebo on your machine:
     ```bash
     sudo apt install libgazebo9-dev gazebo9
     ```
 
-5. Test if the installation was successful. You can do this in two ways.
+4. Test if the installation was successful. You can do this in two ways.
   * First, if you run `gzserver` in verbose mode:
     ```bash
     gzserver --verbose
