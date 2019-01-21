@@ -20,7 +20,7 @@ TBA
 
 4. Install Gazebo on your machine:
     ```bash
-    sudo make install
+    sudo apt install libgazebo9-dev gazebo9
     ```
 
 5. Test if the installation was successful. You can do this in two ways.
