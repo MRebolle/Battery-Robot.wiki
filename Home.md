@@ -36,7 +36,7 @@ The **Revolve** software kit is designed as a tool for performing artificial evo
 [gazebo-installation]: ./Installation-Instructions-for-Gazebo
 [vrep-installation]: TBA
 [revolve-installation]: ./Installation-Instructions-for-Revolve
-
+[revolve-instructions-6.5]: ./Install-Instructions-for-Gazebo-6.5
 ---
 
 **WARNING**: Old instructions! New ones are coming.
@@ -62,6 +62,4 @@ _* [[Serial connection]]_
 _* [[Control of Raspberry Pi old]]_
 _* [[Usage of server machine]]_
 
-* Old Installation Instructions:
-  * Gazebo ([requirements][gazebo-requirements] • [installation][gazebo-installation])
-  * Revolve ([requirements][revolve-requirements] • [installation][revolve-installation])
+* Old Installation [Instructions][revolve-instructions-6.5] for Gazebo and Revolve
