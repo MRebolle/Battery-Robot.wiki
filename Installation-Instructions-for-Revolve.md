@@ -56,7 +56,7 @@ export SIM_HOME=`pwd`
 3. Create a Python virtual environment:
     ```bash
     cd $SIM_HOME/revolve
-    virtualenv .venv
+    virtualenv --python python3 .venv
     source .venv/bin/activate
     ```
     **Note**: Keep in mind that your virtual environment should be set for **Python 2**, not Python 3.
