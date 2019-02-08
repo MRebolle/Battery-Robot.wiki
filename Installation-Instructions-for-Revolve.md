@@ -1,5 +1,5 @@
-This page describes how to set up your first Revolve project.
-If you installed all the necessary prerequisites described in [[Installation Requirements for Gazebo]] and [[Installation Requirements for Revolve]], then you can proceed with the setup instructions on this page.
+This page describes how to set and start up Revolve project.
+If you installed all the necessary prerequisites described in [[Installation Instructions for Gazebo]], then you can proceed with the setup instructions on this page.
 
 # Install prerequisites on Ubuntu
 
