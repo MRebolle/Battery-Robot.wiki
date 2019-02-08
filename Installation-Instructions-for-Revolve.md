@@ -5,7 +5,7 @@ If you installed all the necessary prerequisites described in [[Installation Req
 
 1. Install the required dependencies for Revolve:
     ```bash
-    sudo apt-get install cmake           \
+    sudo apt-get install cmake                        \
                          libprotoc-dev                \
                          protobuf-compiler            \
                          libboost-thread-dev          \
