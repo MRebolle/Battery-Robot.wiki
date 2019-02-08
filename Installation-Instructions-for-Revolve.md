@@ -69,7 +69,7 @@ export SIM_HOME=`pwd`
 
 4. Verify the build
     ```bash
-    (.venv) python start.py
+    (.venv) python revolve.py
     ```
 
     The result of this command should be:
