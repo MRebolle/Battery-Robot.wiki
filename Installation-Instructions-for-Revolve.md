@@ -59,7 +59,7 @@ export SIM_HOME=`pwd`
     virtualenv --python python3 .venv
     source .venv/bin/activate
     ```
-    **Note**: Keep in mind that your virtual environment should be set for **Python 2**, not Python 3.
+    **Note**: Keep in mind that your virtual environment should be set for **Python 3**, not Python 2.
 
     After you `source` the Python virtual environment, on the very left side of the active line in your terminal, the `(.venv)` marking will appear. This designates that the virtual environment is active.
     In all future terminal commands that should be run from the virtual environment, this marking will be added at the beginning of the command to acknowledge this, but **`(.venv)` should not be copied** with the command! 
