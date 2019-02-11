@@ -4,19 +4,61 @@ Here, we will learn how to write a script that runs Gazebo.
 Now, let's make our first script!
 
 ## Step 1: Writing the script
-1. Withing the project root create an empty file `start.py`.
-2. Open the file with a text editor.
-3. Add this piece of a code to the script and save it:
+Presuming you are writing within Revolve project
+1. Withing the project root create an empty file `tutorial1.py`.
+2. Make sure it is executable:
+    ```bash
+    sudo chmod +x tutorial1.py
+    ```
+3. Open the file with a text editor, add the following piece of code to the script, and save it:
     ```python
+    #!/usr/bin/env python3
+    import asyncio
     import os
     import sys
+    import time
     
     here = os.path.dirname(os.path.abspath(__file__))
     rvpath = os.path.abspath(os.path.join(here, '..', 'revolve'))
     sys.path.append(os.path.dirname(os.path.abspath(__file__)))
     
+    from pygazebo.pygazebo import DisconnectError
+    
+    from pyrevolve import parser
+    from pyrevolve.gazebo.manage import WorldManager as World
+    
+    
+    async def run():
+        print('Hello World from `{}`'.format(rvpath))
+        settings = parser.parse_args()
+    
+        world = await World.create()
+        if world:
+            print("Connected to the simulator world.")
+    
+        await world.pause(True)
+    
+    
+    def main():
+        def handler(loop, context):
+            exc = context['exception']
+            if isinstance(exc, DisconnectError) \
+                    or isinstance(exc, ConnectionResetError):
+                print("Got disconnect / connection reset - shutting down.")
+                sys.exit(0)
+            raise context['exception']
+    
+        try:
+            loop = asyncio.get_event_loop()
+            loop.set_exception_handler(handler)
+            loop.run_until_complete(run())
+        except KeyboardInterrupt:
+            print("Got Ctrl+C, shutting down.")
+    
+    
     if __name__ == "__main__":
-        print (rvpath)
+        main()
+    
     ```
 4. Create Python virtual environment:
     ```bash
