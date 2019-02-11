@@ -101,6 +101,7 @@ export SIM_HOME=`pwd`
     [simulator-launch] [Msg] Publicized address: 192.168.1.47
     [simulator-launch] World plugin loaded.
     ```
+    You can stop the executin with `Control+C` keyboard shortcut.
 
 5. Verify the build with a visualised simulator
     ```bash
