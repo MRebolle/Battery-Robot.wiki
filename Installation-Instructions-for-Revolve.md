@@ -75,7 +75,7 @@ export SIM_HOME=`pwd`
     The result of this command should be visible in the terminal:
     ```
     Created Supervisor with:
-            - manager command: None None
+            - manager command: None ['--restore-directory', 'output/20190211165349']
             - gazebo command: gzserver ['--verbose']
             - world file: worlds/gait-learning.world
             - gazebo plugin dir: .../projects/revolve-simulator-upgraded/revolve/build/lib
@@ -113,7 +113,7 @@ export SIM_HOME=`pwd`
     ![](images/revolve-start.png?raw=true) 
     ```
     Created Supervisor with:
-            - manager command: None None
+            - manager command: None ['--simulator-cmd=gazebo', '--restore-directory', 'output/20190211165447']
             - gazebo command: gazebo ['--verbose']
             - world file: worlds/gait-learning.world
             - gazebo plugin dir: .../projects/revolve-simulator-upgraded/revolve/build/lib
