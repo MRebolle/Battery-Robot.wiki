@@ -38,6 +38,8 @@ Presuming you are writing within Revolve project
     
         await world.pause(True)
     
+        while True:
+            await asyncio.sleep(10.0)
     
     def main():
         def handler(loop, context):
