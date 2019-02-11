@@ -72,6 +72,41 @@ export SIM_HOME=`pwd`
     (.venv) ./revolve.py
     ```
 
+    The result of this command should be visible in the terminal:
+    ```
+    Created Supervisor with:
+            - manager command: None None
+            - gazebo command: gzserver ['--verbose']
+            - world file: worlds/gait-learning.world
+            - gazebo plugin dir: .../projects/revolve-simulator-upgraded/revolve/build/lib
+            - gazebo models dir: .../projects/revolve-simulator-upgraded/revolve/models
+
+    NOTE: launching only a simulator, not a manager script!
+
+    Launching the simulator...
+    [simulator-launch] Gazebo multi-robot simulator, version 6.5.1
+    [simulator-launch] Copyright (C) 2012-2015 Open Source Robotics Foundation.
+    [simulator-launch] Released under the Apache 2 License.
+    [simulator-launch] http://gazebosim.org
+    [simulator-launch] 
+    [simulator-launch] Gazebo multi-robot simulator, version 6.5.1
+    [simulator-launch] Copyright (C) 2012-2015 Open Source Robotics Foundation.
+    [simulator-launch] Released under the Apache 2 License.
+    [simulator-launch] http://gazebosim.org
+    [simulator-launch] 
+    [simulator-launch] [Msg] transport::init() host:0
+    [simulator-launch] [Msg] transport::init() hostlocalhost:11345
+    [simulator-launch] [Msg] Waiting for master.
+    [simulator-launch] [Msg] Connected to gazebo master @ http://127.0.0.1:11345
+    [simulator-launch] [Msg] Publicized address: 192.168.1.47
+    [simulator-launch] World plugin loaded.
+    ```
+
+5. Verify the build with a visualised simulator
+    ```bash
+    (.venv) ./revolve.py --simulator-cmd=gazebo
+    ```
+
     The result of this command should be:
 
     ![](images/revolve-start.png?raw=true) 
@@ -80,25 +115,28 @@ export SIM_HOME=`pwd`
             - manager command: None None
             - gazebo command: gazebo ['--verbose']
             - world file: worlds/gait-learning.world
-            - gazebo plugin dir: /Users/milanjelisavcic/projects/revolve-simulator-upgraded/revolve/build/lib
-            - gazebo models dir: /Users/milanjelisavcic/projects/revolve-simulator-upgraded/revolve/models
-    Launching Gazebo...
-    Gazebo multi-robot simulator, version 6.5.1
-    Copyright (C) 2012-2015 Open Source Robotics Foundation.
-    Released under the Apache 2 License.
-    http://gazebosim.org
+            - gazebo plugin dir: .../projects/revolve-simulator-upgraded/revolve/build/lib
+            - gazebo models dir: .../projects/revolve-simulator-upgraded/revolve/models
     
-    Gazebo multi-robot simulator, version 6.5.1
-    Copyright (C) 2012-2015 Open Source Robotics Foundation.
-    Released under the Apache 2 License.
-    http://gazebosim.org
+    NOTE: launching only a simulator, not a manager script!
+
+    Launching the simulator...
+    [simulator-launch] Gazebo multi-robot simulator, version 6.5.1
+    [simulator-launch] Copyright (C) 2012-2015 Open Source Robotics Foundation.
+    [simulator-launch] Released under the Apache 2 License.
+    [simulator-launch] http://gazebosim.org
+    [simulator-launch] 
+    [simulator-launch] Gazebo multi-robot simulator, version 6.5.1
+    [simulator-launch] Copyright (C) 2012-2015 Open Source Robotics Foundation.
+    [simulator-launch] Released under the Apache 2 License.
+    [simulator-launch] http://gazebosim.org
     
-    [Msg] transport::init() host:0
-    [Msg] transport::init() hostlocalhost:11345
-    [Msg] Waiting for master.
-    [Msg] Connected to gazebo master @ http://127.0.0.1:11345
-    [Msg] Publicized address: 192.168.1.47
-    World plugin loaded.
+    [simulator-launch] [Msg] transport::init() host:0
+    [simulator-launch] [Msg] transport::init() hostlocalhost:11345
+    [simulator-launch] [Msg] Waiting for master.
+    [simulator-launch] [Msg] Connected to gazebo master @ http://127.0.0.1:11345
+    [simulator-launch] [Msg] Publicized address: 192.168.1.47
+    [simulator-launch] World plugin loaded.
     libpng warning: iCCP: known incorrect sRGB profile
     ```
 
