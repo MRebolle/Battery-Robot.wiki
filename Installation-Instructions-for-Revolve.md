@@ -143,7 +143,7 @@ export SIM_HOME=`pwd`
 
 Congratulations! You Revolve kit is set up and running. Now you can start running existing experiments or start writing your own.
 
-**Note:** We can pass various different parameters to Revolve to change the behaviour of execution. If you want to have a full overview of all possible parameters, type `./revovle.py --help`.
+**Note:** We can pass various different parameters to Revolve to change the behaviour of execution. If you want to have a full overview of all possible parameters, type `./revolve.py --help`.
 
 ---
 *See next: [Tutorials][tutorials]*
