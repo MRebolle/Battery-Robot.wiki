@@ -13,49 +13,20 @@ Presuming you are writing within Revolve project
 3. Open the file with a text editor, add the following piece of code to the script, and save it:
     ```python
     #!/usr/bin/env python3
-    import asyncio
     import os
     import sys
-    import time
     
     here = os.path.dirname(os.path.abspath(__file__))
     rvpath = os.path.abspath(os.path.join(here, '..', 'revolve'))
     sys.path.append(os.path.dirname(os.path.abspath(__file__)))
     
-    from pygazebo.pygazebo import DisconnectError
     
-    from pyrevolve import parser
-    from pyrevolve.gazebo.manage import WorldManager as World
-    
-    
-    async def run():
+    def run():
         print('Hello World from `{}`'.format(rvpath))
-        settings = parser.parse_args()
     
-        world = await World.create()
-        if world:
-            print("Connected to the simulator world.")
-    
-        await world.pause(True)
-    
-        while True:
-            await asyncio.sleep(10.0)
     
     def main():
-        def handler(loop, context):
-            exc = context['exception']
-            if isinstance(exc, DisconnectError) \
-                    or isinstance(exc, ConnectionResetError):
-                print("Got disconnect / connection reset - shutting down.")
-                sys.exit(0)
-            raise context['exception']
-    
-        try:
-            loop = asyncio.get_event_loop()
-            loop.set_exception_handler(handler)
-            loop.run_until_complete(run())
-        except KeyboardInterrupt:
-            print("Got Ctrl+C, shutting down.")
+        run()
     
     
     if __name__ == "__main__":
@@ -76,11 +47,15 @@ For now, we will show examples from the virtual environment.
 
 5. Run the script:
     ```bash
-    (venv) python tutorial1.py
+    (venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial1.py
     ```
 
 You should get an output like this
-> /Users/<user_name>/projects/revolve-simulator/revolve
+> ...
+> 
+> [manager] Hello World from `<your_absolute_path>/revolve`
+>
+> ...
 
 This means that `rvpath` points to the `revolve` absolute directory path with usage of `os.path.abspath(os.path.join(here, '..', 'revolve'))` command.
 Why is this important?
