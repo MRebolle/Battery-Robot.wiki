@@ -78,7 +78,7 @@ The `revolve.py` tahes care of starting the simulator, but you can connect to it
     from pyrevolve.gazebo.manage import WorldManager as World
     
     
-    def run():
+    async def run():
         print('Hello World from `{}`'.format(rvpath))
     
         world = await World.create()
