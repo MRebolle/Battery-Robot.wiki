@@ -159,7 +159,7 @@ What changed!? Well, several things:
     (venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial1.py
     ```
 
-The result of this command should be the same in the terminal as before. However, something changed. If you take a look at your Gazebo simulator, in the lower left corner you can see the button instead of. This means that the world is currently paused. 
+The result of this command should be the same in the terminal as before. However, something changed. If you take a look at your Gazebo simulator, in the lower left corner you can see the button ![](images/play.png?raw=true) instead of ![](images/pause.png?raw=true). This means that the world is currently paused. 
 
 ![](images/gazebo-start.png?raw=true)
 
