@@ -102,7 +102,7 @@ The `revolve.py` tahes care of starting the simulator, but you can connect to it
     ```
 
 The output should be:
-> [manager] Hello World from `/Users/milanjelisavcic/projects/revolve-simulator-upgraded/revolve`
+> [manager] Hello World from `<your_absolute_path>/revolve`
 >
 > [manager] Connected to the simulator world.
 >
@@ -116,20 +116,50 @@ What changed!? Well, several things:
   * Second, you may noticed that we imported `asyncio` library, and that `def run():` now has a special prefix `async`. Also, `run()` is not called directly anymore, but through [Asyncio event loop](https://docs.python.org/3/library/asyncio-eventloop.html). This is because all communication with the simulator is done through asynchronous message passing. For Gazebo, there is no direct communication with Python, so we use [PyGazebo](https://github.com/ci-group/pygazebo) library to communicate. The implementation details are hidden within `WorldManager` class.
   * Third, we managed to connect to the Gazebo world. But that is not enough. We want to send some commands to the world, so this is what we will do in the next step.
 
-## Step 3: Make it work
-1. Add the following code after initialisation of the `Supervisor` class:
+## Step 3: Control the world
+1. Now, we will add the code to pause the simulated world. Insert the following code:
     ```python
+    #!/usr/bin/env python3
+    import asyncio
+    import os
+    import sys
     
-        ret = supervisor.launch_gazebo()
-        sys.exit(ret)
+    here = os.path.dirname(os.path.abspath(__file__))
+    rvpath = os.path.abspath(os.path.join(here, '..', 'revolve'))
+    sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+    
+    from pyrevolve.gazebo.manage import WorldManager as World
+    
+    
+    async def run():
+        print('Hello World from `{}`'.format(rvpath))
+    
+        world = await World.create()
+        if world:
+            print("Connected to the simulator world.")
+    
+        await world.pause(True)
+    
+        while True:
+            await asyncio.sleep(10.0)
+    
+    
+    def main():
+        loop = asyncio.get_event_loop()
+        loop.run_until_complete(run())
+    
+    
+    if __name__ == "__main__":
+        main()
+    
     ```
 
 2. Run the script:
     ```bash
-    (venv) python tutorial1.py
+    (venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial1.py
     ```
 
-The result of this command should be:
+The result of this command should be the same in the terminal as before. However, something changed. If you take a look at your Gazebo simulator, in the lower left corner you can see the button instead of. This means that the world is currently paused. 
 
 ![](images/gazebo-start.png?raw=true)
 
