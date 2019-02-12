@@ -8,19 +8,14 @@ The **Revolve** software kit is designed as a tool for performing artificial evo
 * _[[Technical Description]]_
 * Installation instructions for [Gazebo][gazebo-installation] and [Revolve][revolve-installation]
 
-## Tutorials
+# Tutorials
 * [[Tutorial 1: Making Your First Script]]
 * [[Tutorial 2: Inserting a Model]]
 * [[Tutorial 3: Inserting a Robot]]
 * [[Tutorial 4: Evolve a Robot Population]]
 
-# Working with the Simulation
-* [[Git Commit Message Guidelines]]
-* [[Contributing Code]]
-* [[Viewing Robots]]
-* [[Statistical Tests Selection]]
-
 # Experiments
+* _[[Statistical Tests Selection]]_
 * [[Improving RL Power for On-Line Evolution of Gaits in Modular Robots]]
 * [[Real-World Evolution of Robot Morphologies: A Proof of Concept]]
 * [[Benefits of Lamarckian Evolution for Morphologically Evolving Robots]]
