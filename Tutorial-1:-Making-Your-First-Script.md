@@ -38,16 +38,16 @@ Presuming you are writing within Revolve project
     ```bash
     virtualenv .venv
     source .venv/bin/activate
-    (venv) pip install -r requirements.txt
+    (.venv) pip install -r requirements.txt
     ```
-**NOTE**: When the virtual environment is activated, you will see `(venv)` designation appearing on the active line within your terminal window.
+**NOTE**: When the virtual environment is activated, you will see `(.venv)` designation appearing on the active line within your terminal window.
 Revolve works within this environment in order to keep your installed Python isolated from unexpected changes.
 Otherwise, if you feel proficient enough, you can install Revolve as part of your system.
 For now, we will show examples from the virtual environment.
 
 5. Run the script:
     ```bash
-    (venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial1.py
+    (.venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial1.py
     ```
 
 The output should be:
@@ -63,7 +63,7 @@ Well, in the next step we will import Revolve-specific parts.
 It will search for the Revolve classes within the search paths that we set, so it is important to know where our script is positioned.
 
 ## Step 2: Connecting to the simulator
-The `revolve.py` tahes care of starting the simulator, but you can connect to it, insert and delete models from your script.
+The `revolve.py` takes care of starting the simulator, but you can connect to it, insert and delete models from your script.
 1. Let's introduce a Revolve class and connect our script to the simulator world. Insert the following code:
     ```python
     #!/usr/bin/env python3
@@ -98,7 +98,7 @@ The `revolve.py` tahes care of starting the simulator, but you can connect to it
 
 2. Run the script:
     ```bash
-    (venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial1.py
+    (.venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial1.py
     ```
 
 The output should be:
@@ -112,8 +112,8 @@ The output should be:
 
 What changed!? Well, several things:
 
-  * Frst, we introduced `WorldManager`. It is a Python class that takes care of connecting to the simulator world and making changes during the simulation.
-  * Second, you may noticed that we imported `asyncio` library, and that `def run():` now has a special prefix `async`. Also, `run()` is not called directly anymore, but through [Asyncio event loop](https://docs.python.org/3/library/asyncio-eventloop.html). This is because all communication with the simulator is done through asynchronous message passing. For Gazebo, there is no direct communication with Python, so we use [PyGazebo](https://github.com/ci-group/pygazebo) library to communicate. The implementation details are hidden within `WorldManager` class.
+  * First, we introduced `WorldManager`. It is a Python class that takes care of connecting to the simulator world and making changes during the simulation.
+  * Second, you may notice that we imported `asyncio` library, and that `def run():` now has a special prefix `async`. Also, `run()` is not called directly anymore, but through [Asyncio event loop](https://docs.python.org/3/library/asyncio-eventloop.html). This is because all communication with the simulator is done through asynchronous message passing. For Gazebo, there is no direct communication with Python, so we use [PyGazebo](https://github.com/ci-group/pygazebo) library to communicate. The implementation details are hidden within `WorldManager` class.
   * Third, we managed to connect to the Gazebo world. But that is not enough. We want to send some commands to the world, so this is what we will do in the next step.
 
 ## Step 3: Control the world
@@ -156,42 +156,19 @@ What changed!? Well, several things:
 
 2. Run the script:
     ```bash
-    (venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial1.py
+    (.venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial1.py
     ```
 
 The result of this command should be the same in the terminal as before. However, something changed. If you take a look at your Gazebo simulator, in the lower left corner you can see the button ![](images/play.png?raw=true) instead of ![](images/pause.png?raw=true). This means that the world is currently paused. 
 
-![](images/gazebo-start.png?raw=true)
+What did we change now!?
 
-    ```
-    Created Supervisor with:
-            - manager command: None None
-            - gazebo command: gazebo ['--verbose']
-            - world file: worlds/gait-learning.world
-            - gazebo plugin dir: /Users/milanjelisavcic/projects/revolve-simulator-upgraded/revolve/build/lib
-            - gazebo models dir: /Users/milanjelisavcic/projects/revolve-simulator-upgraded/revolve/models
-    Launching Gazebo...
-    Gazebo multi-robot simulator, version 6.5.1
-    Copyright (C) 2012-2015 Open Source Robotics Foundation.
-    Released under the Apache 2 License.
-    http://gazebosim.org
+  * First, we have sent a command to the simulator from our `WorldManager` with `await world.pause(True)`.
+  * Second, we added an asynchronous sleep so that the script does not exit instantly.
 
-    Gazebo multi-robot simulator, version 6.5.1
-    Copyright (C) 2012-2015 Open Source Robotics Foundation.
-    Released under the Apache 2 License.
-    http://gazebosim.org
-    
-    [Msg] transport::init() host:0
-    [Msg] transport::init() hostlocalhost:11345
-    [Msg] Waiting for master.
-    [Msg] Connected to gazebo master @ http://127.0.0.1:11345
-    [Msg] Publicized address: 192.168.1.47
-    World plugin loaded.
-    libpng warning: iCCP: known incorrect sRGB profile
-    ```
 ## Final script
 
-The final script should look as:
+The final script should look like:
 ```python
 #!/usr/bin/env python3
 import asyncio
@@ -243,4 +220,15 @@ if __name__ == "__main__":
     main()
 
 ```
+In the final script, you can see that we also added some guardian code to execute our program. Also, keyboard handler is added so we can stop the script running from infinite execution.
+
 You can find this example with other tutorial scripts within Revolve `experiments/examples` directory.
+
+This tutorial gives you some basic idea on how it all works. Now, let us insert some model into the world!
+
+---
+*See next: [Tutorial 2: Inserting a Model][tutorial-2]*
+
+---
+
+[tutorial-2]: ./Tutorial-2%3A-Inserting-a-Model
