@@ -50,7 +50,7 @@ For now, we will show examples from the virtual environment.
     (venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial1.py
     ```
 
-You should get an output like this
+The output should be:
 > ...
 > 
 > [manager] Hello World from `<your_absolute_path>/revolve`
@@ -100,6 +100,21 @@ The `revolve.py` tahes care of starting the simulator, but you can connect to it
     ```bash
     (venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial1.py
     ```
+
+The output should be:
+> [manager] Hello World from `/Users/milanjelisavcic/projects/revolve-simulator-upgraded/revolve`
+>
+> [manager] Connected to the simulator world.
+>
+> Program 'manager' exited normally
+>
+> Terminating processes...
+
+What changed!? Well, several things:
+
+  * Frst, we introduced `WorldManager`. It is a Python class that takes care of connecting to the simulator world and making changes during the simulation.
+  * Second, you may noticed that we imported `asyncio` library, and that `def run():` now has a special prefix `async`. Also, `run()` is not called directly anymore, but through [Asyncio event loop](https://docs.python.org/3/library/asyncio-eventloop.html). This is because all communication with the simulator is done through asynchronous message passing. For Gazebo, there is no direct communication with Python, so we use [PyGazebo](https://github.com/ci-group/pygazebo) library to communicate. The implementation details are hidden within `WorldManager` class.
+  * Third, we managed to connect to the Gazebo world. But that is not enough. We want to send some commands to the world, so this is what we will do in the next step.
 
 ## Step 3: Make it work
 1. Add the following code after initialisation of the `Supervisor` class:
