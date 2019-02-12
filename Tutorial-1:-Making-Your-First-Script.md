@@ -62,31 +62,41 @@ Why is this important?
 Well, in the next step we will import Revolve-specific parts.
 It will search for the Revolve classes within the search paths that we set, so it is important to know where our script is positioned.
 
-## Step 2: Introducing the Revolve library
-1. Let's introduce a Revolve class to our project. Replace the following code:
+## Step 2: Connecting to the simulator
+The `revolve.py` tahes care of starting the simulator, but you can connect to it, insert and delete models from your script.
+1. Let's introduce a Revolve class and connect our script to the simulator world. Insert the following code:
     ```python
-    if __name__ == "__main__":
-        print (rvpath)
-    ```
-    with:
-    ```python
-    from revolve.util import Supervisor
+    #!/usr/bin/env python3
+    import asyncio
+    import os
+    import sys
+    
+    here = os.path.dirname(os.path.abspath(__file__))
+    rvpath = os.path.abspath(os.path.join(here, '..', 'revolve'))
+    sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+    
+    from pyrevolve.gazebo.manage import WorldManager as World
+    
+    def run():
+        print('Hello World from `{}`'.format(rvpath))
+    
+        world = await World.create()
+        if world:
+            print("Connected to the simulator world.")
+    
+    def main():
+        loop = asyncio.get_event_loop()
+        loop.run_until_complete(run())
+    
     
     if __name__ == "__main__":
+        main()
     
-        supervisor = Supervisor(
-            manager_cmd=None,
-            world_file="worlds/gait-learning.world",
-            gazebo_cmd="gazebo",
-            gazebo_args=["--verbose"],
-            plugins_dir_path=os.path.join(rvpath, 'build', 'lib'),
-            models_dir_path=os.path.join(rvpath, 'models')
-        )
     ```
 
 2. Run the script:
     ```bash
-    (venv) python tutorial1.py
+    (venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial1.py
     ```
 
 ## Step 3: Make it work
