@@ -77,12 +77,14 @@ The `revolve.py` tahes care of starting the simulator, but you can connect to it
     
     from pyrevolve.gazebo.manage import WorldManager as World
     
+    
     def run():
         print('Hello World from `{}`'.format(rvpath))
     
         world = await World.create()
         if world:
             print("Connected to the simulator world.")
+    
     
     def main():
         loop = asyncio.get_event_loop()
