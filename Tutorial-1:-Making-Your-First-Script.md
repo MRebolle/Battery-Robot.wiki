@@ -222,7 +222,7 @@ if __name__ == "__main__":
 ```
 In the final script, you can see that we also added some guardian code to execute our program. Also, keyboard handler is added so we can stop the script running from infinite execution.
 
-You can find this example with other tutorial scripts within Revolve `experiments/examples` directory.
+You can find this example with other tutorial scripts within Revolve [experiments/examples](https://github.com/ci-group/revolve/blob/master/experiments/examples/) directory.
 
 This tutorial gives you some basic idea on how it all works. Now, let us insert some model into the world!
 
