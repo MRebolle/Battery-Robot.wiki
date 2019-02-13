@@ -93,3 +93,10 @@ sdf::ElementPtr model = sphereSDF.Root()->GetElement("model");
 model->GetAttribute("name")->SetFromString("unique_sphere");
 robot_model->GetWorld()->InsertModelSDF(sphereSDF);
 ```
+
+---
+*See next: [Tutorial 3: Inserting a Robot][tutorial-3]*
+
+---
+
+[tutorial-3]: ./https://github.com/ci-group/revolve/wiki/Tutorial-3%3A-Inserting-a-Robot
