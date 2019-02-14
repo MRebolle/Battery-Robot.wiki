@@ -59,7 +59,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
 
 3. Create a Python virtual environment:
     ```bash
-    cd $SIM_HOME/revolve
+    cd revolve
     virtualenv --python python3 .venv
     source .venv/bin/activate
     ```
