@@ -19,6 +19,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
     ```
 
 # Install prerequisites on Fedora
+1. Install the required dependencies for Revolve:
     ```bash
     sudo dnf install cmake \
                      extra-cmake-modules \
@@ -31,6 +32,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
                      bullet-devel \
                      python3-virtualenv
     ```
+
 # Install prerequisites on Mac OS X
 
 1. Install most of the dependencies using `brew`:
