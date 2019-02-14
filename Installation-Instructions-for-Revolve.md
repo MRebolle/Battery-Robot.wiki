@@ -18,6 +18,19 @@ If you installed all the necessary prerequisites described in [[Installation Ins
                          python          
     ```
 
+# Install prerequisites on Fedora
+    ```bash
+    sudo dnf install cmake \
+                     extra-cmake-modules \
+                     protobuf-devel \
+                     protobuf-c-devel \
+                     boost-devel \
+                     gsl-devel \
+                     yaml-cpp-devel \
+                     gazebo-devel \
+                     bullet-devel \
+                     python3-virtualenv
+    ```
 # Install prerequisites on Mac OS X
 
 1. Install most of the dependencies using `brew`:
@@ -29,27 +42,16 @@ If you installed all the necessary prerequisites described in [[Installation Ins
 
 # Set up Revolve
 
-For the reasons of simplicity of navigating between the projects, we will make a joint directory for the Gazebo and Revolve and refer to it under the variable `$SIM_HOME`.
-Otherwise, it is not necessary to keep the Gazebo source after the successful installation.
-```bash
-mkdir -p ~/projects/revolve-simulator
-cd ~/projects/revolve-simulator
-
-export SIM_HOME=`pwd`
-```
-
 1. Clone the Revolve project locally:
     ```bash
-    cd $SIM_HOME
     git clone https://github.com/ci-group/revolve.git
     ```
 
 2. Build the C++ part of the project:
     ```bash
-    cd $SIM_HOME/revolve
+    cd revolve
     mkdir -p build && cd build
-    cmake ../ \
-          -DCMAKE_BUILD_TYPE="Release"
+    cmake .. -DCMAKE_BUILD_TYPE="Release"
     make -j4
     ```
 
