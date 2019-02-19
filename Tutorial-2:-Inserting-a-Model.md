@@ -113,6 +113,7 @@ The output should be:
 
 ## Step 2: Inserting a model programatically
 
+1. Replace the raw SDF code with:
     ```python
     #!/usr/bin/env python3
     import asyncio
@@ -133,7 +134,7 @@ The output should be:
         world = await World.create()
         if world:
             print("Connected to the simulator world.")
-    
+        
         model = Model(
                 name='sdf_model',
                 static=True,
@@ -146,10 +147,10 @@ The output should be:
         )
         model.add_element(link)
         sdf_model = SDF(elements=[model])
-
+        
         await world.insert_model(sdf_model)
         await world.pause(True)
-    
+        
         while True:
             await asyncio.sleep(10.0)
     
