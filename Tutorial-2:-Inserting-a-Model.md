@@ -1,6 +1,28 @@
 In the previous tutorial, we learned how to make a simple Revolve manager in Python.
 Now we will see how to insert a model into a world.
 
+For example, if we want to insert a simple sphere, this is a simple SDF that we need to inject into the simulation:
+```xml
+<sdf version ='1.5'>
+<model name ='sphere'>
+    <pose>1 0 0 0 0 0</pose>
+    <link name ='link'>
+    <pose>0 0 .5 0 0 0</pose>
+    <collision name ='collision'>
+        <geometry>
+        <sphere><radius>0.5</radius></sphere>
+        </geometry>
+    </collision>
+    <visual name ='visual'>
+        <geometry>
+        <sphere><radius>0.5</radius></sphere>
+        </geometry>
+    </visual>
+    </link>
+</model>
+</sdf>
+```
+
 ## Step 1: Inserting a model
 Presuming you are writing within Revolve project
 1. Withing the project root create an empty file `tutorial2.py`.
@@ -86,31 +108,7 @@ For now, we will show examples from the virtual environment.
     ```
 
 The output should be:
-![](images/gazebo-sphere.png?raw=true) 
-
-## Inserting a simple sphere
-
-For example, if we want to insert a simple sphere, this is a simple SDF that we need to inject into the simulation:
-```xml
-<sdf version ='1.5'>
-<model name ='sphere'>
-    <pose>1 0 0 0 0 0</pose>
-    <link name ='link'>
-    <pose>0 0 .5 0 0 0</pose>
-    <collision name ='collision'>
-        <geometry>
-        <sphere><radius>0.5</radius></sphere>
-        </geometry>
-    </collision>
-    <visual name ='visual'>
-        <geometry>
-        <sphere><radius>0.5</radius></sphere>
-        </geometry>
-    </visual>
-    </link>
-</model>
-</sdf>
-```
+![](images/gazebo-sphere.jpg?raw=true) 
 
 ## Python version (from manager)
 
