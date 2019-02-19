@@ -24,6 +24,7 @@ For example, if we want to insert a simple sphere, this is a simple SDF that we 
 ```
 
 ## Step 1: Inserting a model
+
 Presuming you are writing within Revolve project
 1. Withing the project root create an empty file `tutorial2.py`.
 2. Make sure it is executable:
@@ -110,46 +111,58 @@ For now, we will show examples from the virtual environment.
 The output should be:
 ![](images/gazebo-sphere.jpg?raw=true) 
 
-## Python version (from manager)
+## Step 2: Inserting a model programatically
 
-If you want to insert it from the manager, this is the code that you need.
-A note of caution, this needs to run inside your main coroutine
+    ```python
+    #!/usr/bin/env python3
+    import asyncio
+    import os
+    import sys
+    
+    here = os.path.dirname(os.path.abspath(__file__))
+    rvpath = os.path.abspath(os.path.join(here, '..', 'revolve'))
+    sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+    
+    from pyrevolve.gazebo.manage import WorldManager as World
+    from pyrevolve.sdfbuilder import Model, Link, SDF
+    from pyrevolve.sdfbuilder.math import Vector3
+    
+    
+    async def run():
+    
+        world = await World.create()
+        if world:
+            print("Connected to the simulator world.")
+    
+        model = Model(
+                name='sdf_model',
+                static=True,
+        )
+        model.set_position(position=Vector3(0, 0, 1))
+        link = Link('sdf_link')
+        link.make_sphere(
+                mass=10e10,
+                radius=0.5,
+        )
+        model.add_element(link)
+        sdf_model = SDF(elements=[model])
 
-```python
-conf = parser.parse_args()
-
-conf.output_directory = "output"
-conf.restore_directory = "restore"
-
-sdf_model = """
-<sdf version ='1.5'>
-    <model name ='sphere'>
-        <pose>1 0 0 0 0 0</pose>
-        <link name ='link'>
-            <pose>0 0 .5 0 0 0</pose>
-            <collision name ='collision'>
-                <geometry>
-                    <sphere>
-                        <radius>0.5</radius>
-                    </sphere>
-                </geometry>
-            </collision>
-            <visual name ='visual'>
-                <geometry>
-                    <sphere>
-                        <radius>0.5</radius>
-                    </sphere>
-                </geometry>
-            </visual>
-        </link>
-    </model>
-</sdf>"""
-world = await World.create(conf)
-
-await world.insert_model(
-        sdf=sdf_model,
-)
-```
+        await world.insert_model(sdf_model)
+        await world.pause(True)
+    
+        while True:
+            await asyncio.sleep(10.0)
+    
+    
+    def main():
+        loop = asyncio.get_event_loop()
+        loop.run_until_complete(run())
+    
+    
+    if __name__ == "__main__":
+        main()
+    
+    ```
 
 ## CPP version (from gazebo plugin)
 
