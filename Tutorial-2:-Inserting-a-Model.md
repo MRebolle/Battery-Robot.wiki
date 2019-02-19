@@ -20,6 +20,8 @@ Presuming you are writing within Revolve project
     sys.path.append(os.path.dirname(os.path.abspath(__file__)))
     
     from pyrevolve.gazebo.manage import WorldManager as World
+    from pyrevolve.tol.scenery import Wall
+    from pyrevolve.sdfbuilder.math import Vector3
     
     
     async def run():
@@ -28,6 +30,15 @@ Presuming you are writing within Revolve project
         if world:
             print("Connected to the simulator world.")
     
+        model = Wall(
+            name='wall',
+            start=Vector3(0, 0, 0),
+            end=Vector3(1, 1, 0),
+            thickness=1,
+            height=1
+        )
+
+        await world.insert_model(model)
         await world.pause(True)
     
         while True:
