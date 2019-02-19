@@ -1,4 +1,73 @@
-# Inserting a simple sphere
+In the previous tutorial, we learned how to make a simple Revolve manager in Python.
+Now we will see how to insert a model into a world.
+
+## Step 1: Inserting a model
+Presuming you are writing within Revolve project
+1. Withing the project root create an empty file `tutorial2.py`.
+2. Make sure it is executable:
+    ```bash
+    sudo chmod +x tutorial2.py
+    ```
+3. Open the file with a text editor, add the following piece of code to the script, and save it:
+    ```python
+    #!/usr/bin/env python3
+    import asyncio
+    import os
+    import sys
+    
+    here = os.path.dirname(os.path.abspath(__file__))
+    rvpath = os.path.abspath(os.path.join(here, '..', 'revolve'))
+    sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+    
+    from pyrevolve.gazebo.manage import WorldManager as World
+    
+    
+    async def run():
+    
+        world = await World.create()
+        if world:
+            print("Connected to the simulator world.")
+    
+        await world.pause(True)
+    
+        while True:
+            await asyncio.sleep(10.0)
+    
+    
+    def main():
+        loop = asyncio.get_event_loop()
+        loop.run_until_complete(run())
+    
+    
+    if __name__ == "__main__":
+        main()
+    
+    ```
+
+4. Create Python virtual environment:
+    ```bash
+    virtualenv .venv
+    source .venv/bin/activate
+    (.venv) pip install -r requirements.txt
+    ```
+**NOTE**: When the virtual environment is activated, you will see `(.venv)` designation appearing on the active line within your terminal window.
+Revolve works within this environment in order to keep your installed Python isolated from unexpected changes.
+Otherwise, if you feel proficient enough, you can install Revolve as part of your system.
+For now, we will show examples from the virtual environment.
+
+5. Run the script:
+    ```bash
+    (.venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial2.py
+    ```
+
+The output should be:
+> ...
+> 
+> [manager] Hello World from `<your_absolute_path>/revolve`
+>
+> ...
+
+## Inserting a simple sphere
 
 For example, if we want to insert a simple sphere, this is a simple SDF that we need to inject into the simulation:
 ```xml
