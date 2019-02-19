@@ -20,8 +20,6 @@ Presuming you are writing within Revolve project
     sys.path.append(os.path.dirname(os.path.abspath(__file__)))
     
     from pyrevolve.gazebo.manage import WorldManager as World
-    from pyrevolve.tol.scenery import Wall
-    from pyrevolve.sdfbuilder.math import Vector3
     
     
     async def run():
@@ -30,15 +28,31 @@ Presuming you are writing within Revolve project
         if world:
             print("Connected to the simulator world.")
     
-        model = Wall(
-            name='wall',
-            start=Vector3(0, 0, 0),
-            end=Vector3(1, 1, 0),
-            thickness=1,
-            height=1
-        )
+        sdf_model = """
+        <sdf version ='1.5'>
+            <model name ='sphere'>
+                <pose>1 0 0 0 0 0</pose>
+                <link name ='link'>
+                    <pose>0 0 .5 0 0 0</pose>
+                    <collision name ='collision'>
+                        <geometry>
+                            <sphere>
+                                <radius>0.5</radius>
+                            </sphere>
+                        </geometry>
+                    </collision>
+                    <visual name ='visual'>
+                        <geometry>
+                            <sphere>
+                                <radius>0.5</radius>
+                            </sphere>
+                        </geometry>
+                    </visual>
+                </link>
+            </model>
+        </sdf>"""
 
-        await world.insert_model(model)
+        await world.insert_model(sdf_model)
         await world.pause(True)
     
         while True:
@@ -72,11 +86,7 @@ For now, we will show examples from the virtual environment.
     ```
 
 The output should be:
-> ...
-> 
-> [manager] Hello World from `<your_absolute_path>/revolve`
->
-> ...
+![](images/gazebo-sphere.png?raw=true) 
 
 ## Inserting a simple sphere
 
