@@ -1,6 +1,10 @@
 In the [previous tutorial][prev-tutorial], we learned how to make a simple Revolve manager in Python.
 Now we will see how to insert a model into a world.
+A model can be any object - a sphere, a block, a cylinder, but also any 3D mesh that we define in [STL][stl-wiki] or [Collada][dae-wiki] format.
+Let's start easy and use a simple sphere.
 
+Gazebo uses SDFormat, an XML file format, for defining environments and models.
+The [SDF specification][sdf-spec] defines all the XML elements for describing world and models.
 For example, if we want to insert a simple sphere, this is a simple SDF that we need to inject into the simulation:
 ```xml
 <sdf version ='1.5'>
@@ -203,3 +207,6 @@ robot_model->GetWorld()->InsertModelSDF(sphereSDF);
 
 [prev-tutorial]: ./Tutorial-1%3A-Making-Your-First-Script
 [next-tutorial]: ./Tutorial-3%3A-Inserting-a-Robot
+[sdf-spec]:      http://sdformat.org/spec
+[stl-wiki]:      https://en.wikipedia.org/wiki/STL_%28file_format%29
+[dae-wiki]:      https://en.wikipedia.org/wiki/COLLADA
