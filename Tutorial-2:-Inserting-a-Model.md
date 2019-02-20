@@ -1,4 +1,4 @@
-In the previous tutorial, we learned how to make a simple Revolve manager in Python.
+In the [previous tutorial][prev-tutorial], we learned how to make a simple Revolve manager in Python.
 Now we will see how to insert a model into a world.
 
 For example, if we want to insert a simple sphere, this is a simple SDF that we need to inject into the simulation:
@@ -197,8 +197,9 @@ robot_model->GetWorld()->InsertModelSDF(sphereSDF);
 ```
 
 ---
-*See next: [Tutorial 3: Inserting a Robot][tutorial-3]*
+*See next: [Tutorial 3: Inserting a Robot][next-tutorial]*
 
 ---
 
-[tutorial-3]: ./https://github.com/ci-group/revolve/wiki/Tutorial-3%3A-Inserting-a-Robot
+[prev-tutorial]: ./Tutorial-1%3A-Making-Your-First-Script
+[next-tutorial]: ./Tutorial-3%3A-Inserting-a-Robot
