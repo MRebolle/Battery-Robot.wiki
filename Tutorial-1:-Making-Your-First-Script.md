@@ -227,8 +227,8 @@ You can find this example with other tutorial scripts within Revolve [experiment
 This tutorial gives you some basic idea on how it all works. Now, let us insert some model into the world!
 
 ---
-*See next: [Tutorial 2: Inserting a Model][tutorial-2]*
+*See next: [Tutorial 2: Inserting a Model][next-tutorial]*
 
 ---
 
-[tutorial-2]: ./Tutorial-2%3A-Inserting-a-Model
+[next-tutorial]: ./Tutorial-2%3A-Inserting-a-Model
