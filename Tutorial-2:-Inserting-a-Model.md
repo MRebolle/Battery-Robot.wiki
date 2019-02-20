@@ -113,7 +113,7 @@ For now, we will show examples from the virtual environment.
     ```
 
 The output should be:
-![](images/gazebo-sphere.jpg?raw=true) 
+![](images/gazebo-sphere.png?raw=true) 
 
 ## Step 2: Inserting a model programatically
 
@@ -169,6 +169,8 @@ The output should be:
     
     ```
 
+The output should be:
+![](images/gazebo-sphere-python.png?raw=true)
 ## CPP version (from gazebo plugin)
 
 If you want to insert it from a plugin, robot or world controller or any other, this is the code that you need.
