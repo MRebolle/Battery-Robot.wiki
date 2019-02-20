@@ -149,6 +149,8 @@ The output should be:
                 mass=10e10,
                 radius=0.5,
         )
+        link.make_color(0.7, 0.2, 0.0, 1.0)
+        
         model.add_element(link)
         sdf_model = SDF(elements=[model])
         
