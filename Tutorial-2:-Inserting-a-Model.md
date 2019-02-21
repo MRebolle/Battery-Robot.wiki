@@ -3,17 +3,11 @@ Now we will see how to insert a model into a world.
 A model can be any object - a sphere, a block, a cylinder, but also any 3D mesh that we define in [STL][stl-wiki] or [Collada][dae-wiki] format.
 Let's start easy and use a simple sphere.
 
+## Quickstart with SDF
+
 Gazebo uses *SDFormat*, an XML file format, for defining environments and models.
 The [SDF specification][sdf-spec] defines all the XML elements for describing world and models.
 You can accurately describe all aspects of a model using SDF, whether the model is a simple chassis with wheels or a humanoid robot.
-
-There are a few important elements of SDF that should be noted:
-* `<world>`: The world element encapsulates an entire world description including: models, scene, physics, joints, and plugins;
-* `<model>`: The model element defines a complete robot or any other physical object;
-* `<actor>`: A special kind of model which can have a scripted motion. This includes both global waypoint type animations and skeleton animations;
-* `<light>`: The light element describes a light source.
-
-
 For example, if we want to insert a simple sphere, this is the SDF that we need to inject into the simulation:
 ```xml
 <sdf version="1.5">
@@ -35,6 +29,36 @@ For example, if we want to insert a simple sphere, this is the SDF that we need 
    </model>
 </sdf>
 ```
+It seem very confusing! Dont worry, the following is the explanation. 
+There are top-level elements of SDF that should be noted:
+* `<world>`: The world element encapsulates an entire world description including: models, scene, physics, joints, and plugins;
+* `<model>`: The model element defines a complete robot or any other physical object;
+* `<actor>`: A special kind of model which can have a scripted motion. This includes both global waypoint type animations and skeleton animations;
+* `<light>`: The light element describes a light source.
+
+It is important to note that that every SDF can be considered an array of one or more of elements.
+This mean that in one SDF we can define the `<world>` environment and one or more `<model>` objects.
+
+In order to make a `<model>` object, child elements are used to define it:
+* `<static>`: If set to true, the model is immovable. Otherwise the model is simulated in the dynamics engine;
+* `<model>`: A nested model element;
+* `<pose>`: A `position(x, y, z)` and `orientation(roll, pitch yaw)` with respect to the specified frame;
+* `<link>`: A physical link with inertia, collision, and visual properties. A link must be a child of a model, and any number of links may exist in a model;
+* `<joint>`: A joint connections two links with kinematic and dynamic properties;
+* `<plugin>`: A plugin is a dynamically loaded chunk of code. It can exist as a child of world, model, and sensor.
+
+There are others, but these are the most prominent ones Revolve uses.
+
+Finally, we should mention briefly important part of `<link>` element:
+* `<pose>`: A `position(x, y, z)` and `orientation(roll, pitch yaw)` with respect to the specified frame;
+* `<inertial>`: The inertial properties of the link;
+* `<collision>`: The collision properties of a link. Note that this can be different from the visual properties of a link, for example, simpler collision models are often used to reduce computation time;
+* `<visual>`: The visual properties of the link. This element specifies the shape of the object (`box`, `cylinder`, etc.) for visualization purposes;
+* `<sensor>`: The sensor tag describes the type and properties of a sensor.
+
+Take another look on our SDF example above.
+Now it is starting to make sense!
+OK, let's insert it now in the simulator and see how it looks.
 
 ## Step 1: Inserting a model
 
