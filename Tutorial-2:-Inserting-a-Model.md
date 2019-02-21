@@ -293,7 +293,7 @@ if __name__ == "__main__":
 
 ```
 
-You can find this example with other tutorial scripts within Revolve [experiments/examples](https://github.com/ci-group/revolve/blob/master/experiments/examples/) directory.
+You can find this example with other tutorial scripts within Revolve [experiments/examples](../blob/master/experiments/examples/) directory.
 
 This tutorial gives you some basic idea of how it all works. Now, let us insert some robots into the world!
 
