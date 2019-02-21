@@ -30,9 +30,9 @@ For example, if we want to insert a simple sphere, this is the SDF that we need 
 </sdf>
 ```
 It seem very confusing! Dont worry, the following is the explanation. 
-There are top-level elements of SDF that should be noted:
+There are top-level [elements](../revolve/pyrevolve/sdfbuilder/element.py) of [`<sdf>`](../revolve/pyrevolve/sdfbuilder/sdf.py) that should be noted:
 * `<world>`: The world element encapsulates an entire world description including: models, scene, physics, joints, and plugins;
-* `<model>`: The model element defines a complete robot or any other physical object;
+* [`<model>`](../revolve/pyrevolve/sdfbuilder/model.py): The model element defines a complete robot or any other physical object;
 * `<actor>`: A special kind of model which can have a scripted motion. This includes both global waypoint type animations and skeleton animations;
 * `<light>`: The light element describes a light source.
 
@@ -41,20 +41,20 @@ This mean that in one SDF we can define the `<world>` environment and one or mor
 
 In order to make a `<model>` object, child elements are used to define it:
 * `<static>`: If set to true, the model is immovable. Otherwise the model is simulated in the dynamics engine;
-* `<model>`: A nested model element;
-* `<pose>`: A `position(x, y, z)` and `orientation(roll, pitch yaw)` with respect to the specified frame;
-* `<link>`: A physical link with inertia, collision, and visual properties. A link must be a child of a model, and any number of links may exist in a model;
-* `<joint>`: A joint connections two links with kinematic and dynamic properties;
+* [`<model>`](../revolve/pyrevolve/sdfbuilder/model.py): A nested model element;
+* [`<pose>`](../revolve/pyrevolve/sdfbuilder/posable.py): A `position(x, y, z)` and `orientation(roll, pitch yaw)` with respect to the specified frame;
+* [`<link>`](../revolve/pyrevolve/sdfbuilder/link.py): A physical link with inertia, collision, and visual properties. A link must be a child of a model, and any number of links may exist in a model;
+* [`<joint>`](../revolve/pyrevolve/sdfbuilder/joint): A joint connections two links with kinematic and dynamic properties;
 * `<plugin>`: A plugin is a dynamically loaded chunk of code. It can exist as a child of world, model, and sensor.
 
 There are others, but these are the most prominent ones Revolve uses.
 
 Finally, we should mention briefly important part of `<link>` element:
-* `<pose>`: A `position(x, y, z)` and `orientation(roll, pitch yaw)` with respect to the specified frame;
-* `<inertial>`: The inertial properties of the link;
-* `<collision>`: The collision properties of a link. Note that this can be different from the visual properties of a link, for example, simpler collision models are often used to reduce computation time;
-* `<visual>`: The visual properties of the link. This element specifies the shape of the object (`box`, `cylinder`, etc.) for visualization purposes;
-* `<sensor>`: The sensor tag describes the type and properties of a sensor.
+* [`<pose>`](../revolve/pyrevolve/sdfbuilder/posable.py): A `position(x, y, z)` and `orientation(roll, pitch yaw)` with respect to the specified frame;
+* [`<inertial>`](../revolve/pyrevolve/sdfbuilder/inertial.py): The inertial properties of the link;
+* [`<collision>`](../revolve/pyrevolve/sdfbuilder/collision.py): The collision properties of a link. Note that this can be different from the visual properties of a link, for example, simpler collision models are often used to reduce computation time;
+* [`<visual>`](../revolve/pyrevolve/sdfbuilder/visual.py): The visual properties of the link. This element specifies the shape of the object (`box`, `cylinder`, etc.) for visualization purposes;
+* [`<sensor>`](../revolve/pyrevolve/sdfbuilder/sensor/sensor.py): The sensor tag describes the type and properties of a sensor.
 
 Take another look on our SDF example above.
 Now it is starting to make sense!
