@@ -1,7 +1,5 @@
 The **Revolve** software kit is designed as a tool for performing artificial evolution experiments for the **Triangle of Life** project. The software suite consists of several components designed to work in simulation and on real hardware. The main Revolve project is designed as a wrapper to Gazebo, a 3D robotic simulator. Apart from it, several projects are separated with the idea to be able to use them in simulation and on real hardware.
 
-<img src="http://www.plantuml.com/plantuml/png/SoWkIImgAStDuT9mpizBJYqeoSpFqzIrqt19pSaiIosgrEI2Cq72Rgb59PavcIKWSGHR5oY3f9tB8JKl1MWc0000" > 
-
 # Get Started
 * [[Introduction]]
 * _[[System Description]]_
