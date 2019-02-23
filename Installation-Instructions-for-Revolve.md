@@ -5,7 +5,8 @@ If you installed all the necessary prerequisites described in [[Installation Ins
 
 1. Install the required dependencies for Revolve:
     ```bash
-    sudo apt-get install cmake                        \
+    sudo apt-get install git                          \
+                         cmake                        \
                          libprotoc-dev                \
                          protobuf-compiler            \
                          libboost-thread-dev          \
@@ -15,7 +16,18 @@ If you installed all the necessary prerequisites described in [[Installation Ins
                          libboost-program-options-dev \
                          libboost-regex-dev           \
                          libboost-iostreams-dev       \
-                         python          
+                         libgsl-dev                   \
+                         libignition-cmake-dev        \
+                         libignition-common-dev       \
+                         libignition-math4-dev        \
+                         libignition-msgs-dev         \
+                         libignition-fuel-tools1-dev  \
+                         libignition-transport4-dev   \
+                         libsdformat6-dev             \
+                         libsimbody-dev               \
+                         libyaml-cpp-dev              \
+                         virtualenv                   \
+                         python
     ```
 
 # Install prerequisites on Fedora
