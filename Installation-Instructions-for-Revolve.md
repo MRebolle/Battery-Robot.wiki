@@ -51,7 +51,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
 
 2. Build the C++ part of the project:
     ```bash
-    cd revolve
+    cd revolve/ && export REV_HOME=`pwd`    
     mkdir -p build && cd build
     cmake .. -DCMAKE_BUILD_TYPE="Release"
     make -j4
@@ -59,7 +59,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
 
 3. Create a Python virtual environment:
     ```bash
-    cd revolve
+    cd $REV_HOME
     virtualenv --python python3 .venv
     source .venv/bin/activate
     ```
