@@ -51,7 +51,8 @@ If you installed all the necessary prerequisites described in [[Installation Ins
 
 2. Build the C++ part of the project:
     ```bash
-    cd revolve/ && export REV_HOME=`pwd`    
+    cd revolve/
+    export REV_HOME=`pwd`    
     mkdir -p build && cd build
     cmake .. -DCMAKE_BUILD_TYPE="Release"
     make -j4
