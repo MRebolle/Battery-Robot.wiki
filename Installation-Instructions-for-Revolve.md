@@ -51,7 +51,17 @@ If you installed all the necessary prerequisites described in [[Installation Ins
     ```bash
     brew install boost \
                  cmake \
-                 protobuf protobuf-c
+                 git \
+                 gsl \
+                 ignition-cmake0 \
+                 ignition-common1 \
+                 ignition-fuel-tools1 \
+                 ignition-math4 \
+                 ignition-tools \
+                 ignition-transport4 \
+                 protobuf protobuf-c \
+                 sdformat6 \
+                 yaml-cpp
     ```
 
 # Set up Revolve
