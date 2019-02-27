@@ -106,6 +106,13 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
     ```bash
     gazebo --version
     ```
+    The result of this command should be:
+    ```bash
+    Gazebo multi-robot simulator, version 9.5.0
+    Copyright (C) 2012 Open Source Robotics Foundation.
+    Released under the Apache 2 License.
+    http://gazebosim.org
+    ```
 
 5. Test if the installation was successful. You can do this in two ways.
   * First, if you run `gzserver` in verbose mode:
