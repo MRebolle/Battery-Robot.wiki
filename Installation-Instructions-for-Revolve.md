@@ -1,6 +1,8 @@
 This page describes how to set and start up Revolve project.
 If you installed all the necessary prerequisites described in [[Installation Instructions for Gazebo]], then you can proceed with the setup instructions on this page.
 
+[ **[Ubuntu][instructions-ubuntu]** .  **[Fedora][instructions-fedora]** . **[Mac OS X][instructions-mac]** ]
+
 # Install prerequisites on Ubuntu
 
 1. Install the required dependencies for Revolve:
@@ -176,5 +178,9 @@ Congratulations! You Revolve kit is set up and running. Now you can start runnin
 *See next: [Tutorials][tutorials]*
 
 ---
+
+[instructions-ubuntu]: #install-prerequisites-on-ubuntu
+[instructions-fedora]: #install-prerequisites-on-fedora
+[instructions-mac]: #install-prerequisites-on-mac-os-x
 
 [tutorials]: ./Home#tutorials
