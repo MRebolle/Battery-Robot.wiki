@@ -123,9 +123,7 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
     Copyright (C) 2012-2015 Open Source Robotics Foundation.
     Released under the Apache 2 License.
     http://gazebosim.org
-    
-    [Msg] transport::init() host:0
-    [Msg] transport::init() hostlocalhost:11345
+
     [Msg] Waiting for master.
     [Msg] Connected to gazebo master @ http://127.0.0.1:11345
     [Msg] Publicized address: 192.168.1.72
