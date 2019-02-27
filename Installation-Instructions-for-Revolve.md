@@ -137,7 +137,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
     [simulator-launch] [Msg] Publicized address: 192.168.1.47
     [simulator-launch] World plugin loaded.
     ```
-    You can stop the executin with `Control+C` keyboard shortcut.
+    You can stop the execution with `Control+C` keyboard shortcut.
 
 5. Verify the build with a visualised simulator
     ```bash
