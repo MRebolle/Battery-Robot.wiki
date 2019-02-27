@@ -1,4 +1,4 @@
-This page describes how to set and start up Revolve project.
+This page describes how to set and start up the Revolve framework.
 If you installed all the necessary prerequisites described in [[Installation Instructions for Gazebo]], then you can proceed with the setup instructions on this page.
 
 [ **[Ubuntu][instructions-ubuntu]** .  **[Fedora][instructions-fedora]** . **[Mac OS X][instructions-mac]** ]
@@ -31,6 +31,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
                          virtualenv                   \
                          python
     ```
+1. Go to the next step to install [Revolve][install-revolve]
 
 # Install prerequisites on Fedora
 1. Install the required dependencies for Revolve:
@@ -55,12 +56,6 @@ If you installed all the necessary prerequisites described in [[Installation Ins
                  cmake \
                  git \
                  gsl \
-                 ignition-cmake0 \
-                 ignition-common1 \
-                 ignition-fuel-tools1 \
-                 ignition-math4 \
-                 ignition-tools \
-                 ignition-transport4 \
                  protobuf protobuf-c \
                  sdformat6 \
                  yaml-cpp
@@ -182,5 +177,6 @@ Congratulations! You Revolve kit is set up and running. Now you can start runnin
 [instructions-ubuntu]: #install-prerequisites-on-ubuntu
 [instructions-fedora]: #install-prerequisites-on-fedora
 [instructions-mac]: #install-prerequisites-on-mac-os-x
+[install-revolve]: #set-up-revolve
 
 [tutorials]: ./Home#tutorials
