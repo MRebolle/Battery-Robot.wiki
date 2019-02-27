@@ -40,7 +40,7 @@ Here we explain the installation instructions for Ubuntu and Mac OS X.
     ```
     The result of this command should be:
     ```bash
-    Gazebo multi-robot simulator, version 6.5.1
+    Gazebo multi-robot simulator, version 9.6.0
     Copyright (C) 2012-2015 Open Source Robotics Foundation.
     Released under the Apache 2 License.
     http://gazebosim.org
@@ -108,7 +108,7 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
     ```
     The result of this command should be:
     ```bash
-    Gazebo multi-robot simulator, version 9.5.0
+    Gazebo multi-robot simulator, version 9.6.0
     Copyright (C) 2012 Open Source Robotics Foundation.
     Released under the Apache 2 License.
     http://gazebosim.org
@@ -121,7 +121,7 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
     ```
     The result of this command should be:
     ```bash
-    Gazebo multi-robot simulator, version 6.5.1
+    Gazebo multi-robot simulator, version 9.6.0
     Copyright (C) 2012-2015 Open Source Robotics Foundation.
     Released under the Apache 2 License.
     http://gazebosim.org
