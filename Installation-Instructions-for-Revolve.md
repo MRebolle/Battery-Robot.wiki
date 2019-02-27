@@ -63,7 +63,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
                  sdformat6 \
                  yaml-cpp
     ```
-
+1. Go to the next step to install [Revolve][install-revolve]
 
 # Set up Revolve
 
