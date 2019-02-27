@@ -31,6 +31,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
                          virtualenv                   \
                          python
     ```
+
 1. Go to the next step to install [Revolve][install-revolve]
 
 # Install prerequisites on Fedora
@@ -48,6 +49,8 @@ If you installed all the necessary prerequisites described in [[Installation Ins
                      python3-virtualenv
     ```
 
+1. Go to the next step to install [Revolve][install-revolve]
+
 # Install prerequisites on Mac OS X
 
 1. Install most of the dependencies using `brew`:
@@ -60,6 +63,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
                  sdformat6 \
                  yaml-cpp
     ```
+
 
 # Set up Revolve
 
