@@ -56,8 +56,6 @@ Here we explain the installation instructions for Ubuntu and Mac OS X.
     The result of this command should be:
     ![](images/gazebo9-start.png?raw=true)
 
-***Note***: After installing Gazebo, you can remove its source code directory to free up disk space.
-
 ---
 *See next: [Installation instructions for Revolve][revolve-linux-instructions]*
 
@@ -134,8 +132,6 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
     ```
     The result of this command should be:
     ![](images/gazebo9-start.png?raw=true)
-
-***Note***: After installing Gazebo, you can remove its source code directory to free up disk space.
 
 ---
 *See next: [Installation instructions for Revolve][revolve-linux-instructions]*
