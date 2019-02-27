@@ -80,7 +80,7 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
 
 2. Install [XQuartz](https://www.xquartz.org/), which provides X11 support and is required by Gazebo and OGRE.
 
-3. For **10.8** and earlier, install [Xcode command-line tools](https://stackoverflow.com/questions/9329243/xcode-install-command-line-tools) by downloading them from Apple. For **10.9** and later, they should prompt you to install them when you install Homebrew in step 1, otherwise install it with:
+3. For **10.8** and earlier, install [Xcode command-line tools](https://stackoverflow.com/questions/9329243/xcode-install-command-line-tools) by downloading them from Apple. For **10.9** and later, the system should prompt you to install them when you install Homebrew in step 1, otherwise install it with:
     ```bash
     xcode-select --install
     ```
