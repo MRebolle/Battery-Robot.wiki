@@ -65,6 +65,10 @@ Here we explain the installation instructions for Ubuntu and Mac OS X.
 
 ---
 
+# Install Gazebo on Fedora
+
+TODO
+
 # Install Gazebo on Mac OS X
 
 In a clean Mac OS X installation you can install pre-compiled versions of all dependencies:
@@ -136,6 +140,7 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
 ---
 
 [instructions-ubuntu]: #install-gazebo-on-ubuntu
+[instructions-fedora]: #install-gazebo-on-fedora
 [instructions-mac]: #install-gazebo-on-mac-os-x
 
 [revolve-linux-instructions]: ./Installation-Instructions-for-Revolve
