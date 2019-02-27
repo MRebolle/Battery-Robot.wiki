@@ -2,7 +2,7 @@ Gazebo is the backbone of Revolve kit.
 The current version of Gazebo that we support is Gazebo 9.
 Here we explain the installation instructions for Ubuntu and Mac OS X.
 
-[ **[Ubuntu][instructions-ubuntu]** . **[Mac OS X][instructions-mac]** ]
+[ **[Ubuntu][instructions-ubuntu]** .  **[Fedora][instructions-fedora]** . **[Mac OS X][instructions-mac]** ]
 
 # Install Gazebo on Ubuntu
 
@@ -76,7 +76,7 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
 
 2. Install [XQuartz](https://www.xquartz.org/), which provides X11 support and is required by Gazebo and OGRE.
 
-3. For 10.8 and earlier, install [Xcode command-line tools](https://stackoverflow.com/questions/9329243/xcode-install-command-line-tools) by downloading them from Apple. For 10.9 and later, they should prompt you to install them when you install Homebrew in step 1.
+3. For 10.14 and earlier, install [Xcode command-line tools](https://stackoverflow.com/questions/9329243/xcode-install-command-line-tools) by downloading them from Apple. For 10.9 and later, they should prompt you to install them when you install Homebrew in step 1.
     ```bash
     xcode-select --install
     ```
