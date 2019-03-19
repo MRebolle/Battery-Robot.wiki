@@ -29,7 +29,8 @@ If you installed all the necessary prerequisites described in [[Installation Ins
                          libsimbody-dev               \
                          libyaml-cpp-dev              \
                          virtualenv                   \
-                         python
+                         python                       \
+                         libcairo2-dev
     ```
 
 1. Go to the next step to install [Revolve][install-revolve]
@@ -39,14 +40,15 @@ If you installed all the necessary prerequisites described in [[Installation Ins
     ```bash
     sudo dnf install cmake \
                      extra-cmake-modules \
-                     protobuf-devel \
-                     protobuf-c-devel \
-                     boost-devel \
-                     gsl-devel \
-                     yaml-cpp-devel \
-                     gazebo-devel \
-                     bullet-devel \
-                     python3-virtualenv
+                     protobuf-devel      \
+                     protobuf-c-devel    \
+                     boost-devel         \
+                     gsl-devel           \
+                     yaml-cpp-devel      \
+                     gazebo-devel        \
+                     bullet-devel        \
+                     python3-virtualenv  \
+                     cairo-devel
     ```
 
 1. Go to the next step to install [Revolve][install-revolve]
@@ -55,12 +57,12 @@ If you installed all the necessary prerequisites described in [[Installation Ins
 
 1. Install most of the dependencies using `brew`:
     ```bash
-    brew install boost \
-                 cmake \
-                 git \
-                 gsl \
+    brew install boost               \
+                 cmake               \
+                 git                 \
+                 gsl                 \
                  protobuf protobuf-c \
-                 sdformat6 \
+                 sdformat6           \
                  yaml-cpp
     ```
 
