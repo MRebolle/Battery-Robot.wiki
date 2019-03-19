@@ -38,7 +38,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
 # Install prerequisites on Fedora
 1. Install the required dependencies for Revolve:
     ```bash
-    sudo dnf install cmake \
+    sudo dnf install cmake               \
                      extra-cmake-modules \
                      protobuf-devel      \
                      protobuf-c-devel    \
