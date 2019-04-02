@@ -71,6 +71,18 @@ If you installed all the necessary prerequisites described in [[Installation Ins
     pip install virtualenv
     ```
 
+If you get troubles installing pycairo, this could be the issue:
+```
+libffi is keg-only, which means it was not symlinked into /usr/local,
+because some formulae require a newer version of libffi.
+
+For compilers to find libffi you may need to set:
+  export LDFLAGS="-L/usr/local/opt/libffi/lib"
+
+For pkg-config to find libffi you may need to set:
+  export PKG_CONFIG_PATH="/usr/local/opt/libffi/lib/pkgconfig"
+```
+
 1. Go to the next step to install [Revolve][install-revolve]
 
 # Set up Revolve
