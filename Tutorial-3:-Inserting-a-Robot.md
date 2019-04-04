@@ -82,7 +82,7 @@ Revolve works within this environment in order to keep your installed Python iso
 Otherwise, if you feel proficient enough, you can install Revolve as part of your system.
 For now, we will show examples from the virtual environment.
 
-5. Run the script:
+4. Run the script:
     ```bash
     (.venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial3.py
     ```
