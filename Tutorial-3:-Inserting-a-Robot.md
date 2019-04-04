@@ -89,32 +89,48 @@ For now, we will show examples from the virtual environment.
 
 You should get an output like this:
 
-![](images/revolve-robot.png?raw=true)
+![Gazebo screen capture](images/revolve-robot.png?raw=true)
 
     ```
     Created Supervisor with:
-            - manager command: None None
-            - gazebo command: gazebo ['--verbose']
-            - world file: worlds/gait-learning.world
-            - gazebo plugin dir: /Users/milanjelisavcic/projects/revolve-simulator-upgraded/revolve/build/lib
-            - gazebo models dir: /Users/milanjelisavcic/projects/revolve-simulator-upgraded/revolve/models
-    Launching Gazebo...
-    Gazebo multi-robot simulator, version 6.5.1
-    Copyright (C) 2012-2015 Open Source Robotics Foundation.
-    Released under the Apache 2 License.
-    http://gazebosim.org
-
-    Gazebo multi-robot simulator, version 6.5.1
-    Copyright (C) 2012-2015 Open Source Robotics Foundation.
-    Released under the Apache 2 License.
-    http://gazebosim.org
-    
-    [Msg] transport::init() host:0
-    [Msg] transport::init() hostlocalhost:11345
-    [Msg] Waiting for master.
-    [Msg] Connected to gazebo master @ http://127.0.0.1:11345
-    [Msg] Publicized address: 192.168.1.47
-    World plugin loaded.
-    libpng warning: iCCP: known incorrect sRGB profile
-    [gazebo] Model `gen__1` inserted, world now contains 2 models.
+        - manager command: /home/matteo/projects/revolve/experiments/examples/manager.py ['--simulator', 'gazebo', '--manager', '/home/matteo/projects/revolve/experiments/examples/manager.py', '--restore-directory', 'output/20190404182437']
+        - simulator command: gazebo ['--verbose']
+        - world file: worlds/gait-learning.world
+        - simulator plugin dir: /home/matteo/projects/revolve/build/lib
+        - simulator models dir: /home/matteo/projects/revolve/models
+    Launching all processes...
+    Launching the simulator...
+    [simulator-launch] Gazebo multi-robot simulator, version 9.0.0
+    [simulator-launch] Copyright (C) 2012 Open Source Robotics Foundation.
+    [simulator-launch] Released under the Apache 2 License.
+    [simulator-launch] http://gazebosim.org
+    [simulator-launch] 
+    [simulator-launch] Gazebo multi-robot simulator, version 9.0.0
+    [simulator-launch] Copyright (C) 2012 Open Source Robotics Foundation.
+    [simulator-launch] Released under the Apache 2 License.
+    [simulator-launch] http://gazebosim.org
+    [simulator-launch] 
+    [simulator-launch] [simulator-launch] [Wrn] [Publisher.cc:141] [Msg] Waiting for master.Queue limit reached for topic 
+    /gazebo/default/physics/contacts, deleting message. This warning is printed only once.
+    [simulator-launch] [simulator-launch] [Msg] Connected to gazebo master @ http://127.0.0.1:11345
+    [simulator-launch] [Msg] Publicized address: 145.108.172.94
+    [simulator-launch] World plugin loaded.
+    Launching experiment manager...
+    [manager] STARTING
+    [simulator] Processing insert model request ID `154482062`.
+    [simulator] Warning [parser.cc:759] XML Attribute[id] in element[joint] not defined in SDF, ignoring.
+    [simulator] Warning [parser.cc:759] XML Attribute[id] in element[joint] not defined in SDF, ignoring.
+    [simulator] Warning [parser.cc:759] XML Attribute[id] in element[joint] not defined in SDF, ignoring.
+    [simulator] Warning [parser.cc:759] XML Attribute[id] in element[joint] not defined in SDF, ignoring.
+    [simulator] Warning [parser.cc:759] XML Attribute[id] in element[joint] not defined in SDF, ignoring.
+    [simulator] Warning [parser.cc:759] XML Attribute[id] in element[joint] not defined in SDF, ignoring.
+    [simulator] Warning [parser.cc:759] XML Attribute[id] in element[joint] not defined in SDF, ignoring.
+    [simulator] Warning [parser.cc:759] XML Attribute[id] in element[joint] not defined in SDF, ignoring.
+    [simulator] Warning [parser.cc:759] XML Attribute[xmlns:rv] in element[plugin] not defined in SDF, ignoring.
+    [simulator] Model `example_spider` inserted, world now contains 2 models.
+    [manager] calculating robot size: 17
+    [manager] Robot fitness is 0.0
+    [manager] Robot fitness is 0.0
+    [manager] Robot fitness is 0.0
+    [manager] Robot fitness is 0.0
     ```
