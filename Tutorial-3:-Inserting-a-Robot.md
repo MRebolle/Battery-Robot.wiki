@@ -87,7 +87,7 @@ For now, we will show examples from the virtual environment.
     (.venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial3.py
     ```
 
-You should get an output like this:
+You should get an output like this (the robot in the picture should be different):
 
 ![Gazebo screen capture](images/revolve-robot.png?raw=true)
 
