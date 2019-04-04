@@ -18,14 +18,14 @@ Here we explain the installation instructions for Ubuntu and Mac OS X.
 
 2. Install [OSRF](https://www.openrobotics.org/) simulation dependancies:
     ```bash
-    sudo apt-get install ignition-cmake0 \
-                         ignition-common1 \
-                         ignition-math4 \
-                         ignition-msgs1 \
-                         ignition-tools \
-                         ignition-transport4 \
-                         sdformat6 \
-                         simbody
+    sudo apt-get install libignition-cmake-dev \
+                         libignition-common-dev \
+                         libignition-math4-dev \
+                         libignition-msgs-dev \
+                         libignition-tools1-dev \
+                         libignition-transport4-dev \
+                         libsdformat6-dev \
+                         libsimbody-dev
     ```
 
 3. Install Gazebo on your machine:
