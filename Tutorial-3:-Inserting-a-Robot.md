@@ -1,118 +1,60 @@
 Here we will learn how the process of adding a robot into a Gazebo world works.
 
-## Step 1: Writing the script
-1. Withing the project root create an empty file `start.py`.
-2. Open the file with a text editor.
-3. Add this piece of a code to the script and save it:
-    ```python
-    import os
-    import sys
-
-    here = os.path.dirname(os.path.abspath(__file__))
-    rvpath = os.path.abspath(os.path.join(here, '..', 'revolve'))
-    sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-
-    from revolve.util import Supervisor
-
-    if __name__ == "__main__":
-        supervisor = Supervisor(
-                manager_cmd=os.path.join(here, "tutorial3.py"),
-                world_file="worlds/gait-learning.world",
-                gazebo_cmd="gazebo",
-                gazebo_args=["--verbose"],
-                plugins_dir_path=os.path.join(rvpath, 'build', 'lib'),
-                models_dir_path=os.path.join(rvpath, 'models')
-        )
-
-        ret = supervisor.launch()
-        sys.exit(ret)
-    ```
-    You noticed it is the same script as before except for one line!?
-    We changed the name of Manager script to make it clear.
-    All of the future experiments can be done with a separate Manager script where you define a behaviour of the experimental process.
-    OK, let's make the Manager script now!
-
-4. Withing the project root create an empty file `tutorial3.py`.
-5. Make sure it is executable:
+## Step 1: Loading a Robot
+1. Withing the project root create an empty file `tutorial3.py`.
+2. Make sure it is executable:
     ```bash
     sudo chmod +x tutorial3.py
     ```
-6. Open the file with a text editor, add this piece of a code to the script and save it
+3. Open the file with a text editor, add this piece of code to the script and save it
     ```python
-    #!/usr/bin/env python2
-    
+    #!/usr/bin/env python3
     import os
     import sys
+    import asyncio
 
-    sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-
+    # Add `..` folder in search path
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+    newpath = os.path.join(current_dir, '..', '..')
+    sys.path.append(newpath)
+    
     from pygazebo.pygazebo import DisconnectError
-    from trollius.py33_exceptions import ConnectionResetError
 
-    import trollius
-    from trollius import From
-
-    from revolve.tol.manage import World
-    from revolve.tol.config import parser
-
-    from sdfbuilder import Pose
-    from sdfbuilder.math import Vector3
-
-    from revolve.convert.yaml import yaml_to_robot
-    from revolve.angle import Tree
-    from revolve.util import wait_for
-
-    from revolve.logging import logger
+    from pyrevolve import revolve_bot
+    from pyrevolve import parser
+    from pyrevolve.SDF.math import Vector3
+    from pyrevolve.tol.manage import World
 
 
-    @trollius.coroutine
-    def run():
+    async def run():
+        """
+        The main coroutine, which is started below.
+        """
         # Parse command line / file input arguments
-        conf = parser.parse_args()
+        settings = parser.parse_args()
 
-        conf.output_directory = "output"
-        conf.restore_directory = "restore"
-        with open("models/robot_26.yaml", 'r') as yamlfile:
-            bot_yaml = yamlfile.read()
+        # Load a robot from yaml
+        robot = revolve_bot.RevolveBot()
+        robot.load_file("experiments/examples/yaml/spider.yaml")
 
-        # Create the world, this connects to the Gazebo world
-        world = yield From(World.create(conf))
+        # Connect to the simulator and pause
+        world = await World.create(settings)
+        await world.pause(True)
 
-        # These are useful when working with YAML
-        body_spec = world.builder.body_builder.spec
-        brain_spec = world.builder.brain_builder.spec
+        # Insert the robot in the simulator
+        insert_future = await world.insert_robot(robot, Vector3(0, 0, 0.05))
+        robot_manager = await insert_future
 
-        # Create a robot from YAML
-        protobot = yaml_to_robot(
-                body_spec=body_spec,
-                nn_spec=brain_spec,
-                yaml=bot_yaml)
-
-        # Create a revolve.angle `Tree` representation from the robot, which
-        # is what is used in the world manager.
-        robot_tree = Tree.from_body_brain(
-                body=protobot.body,
-                brain=protobot.brain,
-                body_spec=body_spec)
-
-        # Insert the robot into the world. `insert_robot` resolves when the insert
-        # request is sent, the future it returns resolves when the robot insert
-        # is actually confirmed and a robot manager object has been created
-        pose = Pose(position=Vector3(0, 0, 0.05))
-        future = yield From(world.insert_robot(
-                tree=robot_tree,
-                pose=pose,
-        ))
-        robot_manager = yield From(future)
-        yield From(wait_for(world.pause(True)))
+        # Resume simulation
+        await world.pause(False)
 
         # Start a run loop to do some stuff
         while True:
             # Print robot fitness every second
-            print ("Robot fitness is {fitness}".format(
-                    fitness=robot_manager.fitness()))
-            yield From(trollius.sleep(1.0))
-    
+            print("Robot fitness is {fitness}".format(
+                fitness=robot_manager.fitness()))
+            await asyncio.sleep(1.0)
+
 
     def main():
         def handler(loop, context):
@@ -124,7 +66,7 @@ Here we will learn how the process of adding a robot into a Gazebo world works.
             raise context['exception']
 
         try:
-            loop = trollius.get_event_loop()
+            loop = asyncio.get_event_loop()
             loop.set_exception_handler(handler)
             loop.run_until_complete(run())
         except KeyboardInterrupt:
@@ -134,14 +76,15 @@ Here we will learn how the process of adding a robot into a Gazebo world works.
     if __name__ == '__main__':
         main()
     ```
-**NOTE**: When the virtual environment is activated, you will see `(venv)` designation appearing on the active line within your terminal window.
+
+**NOTE**: When the virtual environment is activated, you will see `(.venv)` designation appearing on the active line within your terminal window.
 Revolve works within this environment in order to keep your installed Python isolated from unexpected changes.
 Otherwise, if you feel proficient enough, you can install Revolve as part of your system.
 For now, we will show examples from the virtual environment.
 
 5. Run the script:
     ```bash
-    (venv) python tutorial1.py
+    (.venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial3.py
     ```
 
 You should get an output like this:
