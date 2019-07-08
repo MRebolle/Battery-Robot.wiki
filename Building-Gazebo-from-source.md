@@ -153,7 +153,8 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
   * First, if you run `gzserver` in verbose mode:
     ```bash
     export PATH=~/installed/gazebo_debug/bin:$PATH
-    export DYLIB_LIBRARY_PATH=~/installed/gazebo_debug/lib64
+    export DYLD_LIBRARY_PATH=~/installed/gazebo_debug/lib/
+
     gzserver --verbose
     ```
     The result of this command should be:
@@ -169,6 +170,9 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
     ```
   * Second, if `gzserver` works as expected you can run `gazebo`:
     ```bash
+    export PATH=~/installed/gazebo_debug/bin:$PATH
+    export DYLD_LIBRARY_PATH=~/installed/gazebo_debug/lib/
+
     gazebo
     ```
     The result of this command should be:
