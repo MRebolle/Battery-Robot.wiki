@@ -103,12 +103,21 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
     TODO maybe some dependencies are missing
     ```
 
-5. Download Gazebo
+5. Link `gettext` library to `/usr/include` since some of the dependencies may not link properly:
+    ```bash
+    brew link --force gettext
+    ```
+    **NOTE:** If not linked, this type of error occurs during a build-time:
+
+    > ld: library not found for -lintl
+    > clang: error: linker command failed with exit code 1 (use -v to see invocation)
+
+6. Download Gazebo
    ```bash
    git clone https://github.com/ci-group/gazebo.git -b gazebo10-revolve
    ```
 
-5. Install Gazebo on your machine:
+7. Install Gazebo on your machine:
     ```bash
     cd gazebo
     mkdir build && cd build
@@ -132,7 +141,7 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
     http://gazebosim.org
     ```
 
-5. Test if the installation was successful. You can do this in two ways.
+8. Test if the installation was successful. You can do this in two ways.
   * First, if you run `gzserver` in verbose mode:
     ```bash
     export PATH=~/installed/gazebo_debug/bin:$PATH
