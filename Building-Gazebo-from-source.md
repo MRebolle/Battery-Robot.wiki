@@ -4,7 +4,7 @@ Here we explain the build instructions for Ubuntu and Mac OS X.
 
 [ **[Ubuntu][instructions-ubuntu]** .  **[Fedora][instructions-fedora]** . **[Mac OS X][instructions-mac]** ]
 
-# Install Gazebo on Ubuntu
+# Build Gazebo on Ubuntu
 
 1. Make sure you have removed the Ubuntu pre-compiled binaries before installing from source:
 
@@ -70,11 +70,11 @@ Here we explain the build instructions for Ubuntu and Mac OS X.
 
 ---
 
-# Install Gazebo on Fedora
+# Build Gazebo on Fedora
 
 TODO
 
-# Install Gazebo on Mac OS X
+# Build Gazebo on Mac OS X
 
 In a clean Mac OS X installation you can install pre-compiled versions of all dependencies:
 
