@@ -1,0 +1,169 @@
+Gazebo is the backbone of Revolve kit.
+The current version of Gazebo that we support is Gazebo 10.
+Here we explain the build instructions for Ubuntu and Mac OS X.
+
+[ **[Ubuntu][instructions-ubuntu]** .  **[Fedora][instructions-fedora]** . **[Mac OS X][instructions-mac]** ]
+
+# Install Gazebo on Ubuntu
+
+1. Make sure you have removed the Ubuntu pre-compiled binaries before installing from source:
+
+    ```bash
+    sudo apt-get remove '.*gazebo.*' \
+                        '.*sdformat.*' \
+                        '.*ignition-math.*' \
+                        '.*ignition-msgs.*' \
+                        '.*ignition-transport.*'
+    ```
+
+2. Install [OSRF](https://www.openrobotics.org/) simulation dependancies:
+    ```bash
+    sudo apt-get install libignition-cmake-dev \
+                         libignition-common-dev \
+                         libignition-math4-dev \
+                         libignition-msgs-dev \
+                         libignition-tools1-dev \
+                         libignition-transport4-dev \
+                         libsdformat6-dev \
+                         libsimbody-dev
+    ```
+
+3. Install Gazebo on your machine:
+    ```bash
+    cd gazebo
+    mkdir build && cd build
+    cmake .. -DENABLE_SSE4=1 \
+             -DCMAKE_INSTALL_PREFIX=~/installed/gazebo_debug
+    make -j4
+    make install
+    ```
+
+4. Test if the installation was successful. You can do this in two ways.
+  * First, if you run `gzserver` in verbose mode:
+    ```bash
+    export PATH=~/installed/gazebo_debug/bin:$PATH
+    export LD_LIBRARY_PATH=~/installed/gazebo_debug/lib64
+    gzserver --verbose
+    ```
+    The result of this command should be:
+    ```bash
+    Gazebo multi-robot simulator, version 9.6.0
+    Copyright (C) 2012-2015 Open Source Robotics Foundation.
+    Released under the Apache 2 License.
+    http://gazebosim.org
+    
+    [Msg] Waiting for master.
+    [Msg] Connected to gazebo master @ http://127.0.0.1:11345
+    [Msg] Publicized address: 192.168.1.72
+    ```
+  * Second, if `gzserver` works as expected you can run `gazebo`:
+    ```bash
+    export PATH=~/installed/gazebo_debug/bin:$PATH
+    export LD_LIBRARY_PATH=~/installed/gazebo_debug/lib64
+    gazebo
+    ```
+    The result of this command should be:
+    ![](images/gazebo9-start.png?raw=true)
+
+---
+*See next: [Installation instructions for Revolve][revolve-linux-instructions]*
+
+---
+
+# Install Gazebo on Fedora
+
+TODO
+
+# Install Gazebo on Mac OS X
+
+In a clean Mac OS X installation you can install pre-compiled versions of all dependencies:
+
+1. If not already available, install [Homebrew](https://brew.sh/):
+    ```bash
+    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    ```
+
+2. Install [XQuartz](https://www.xquartz.org/), which provides X11 support and is required by Gazebo and OGRE.
+
+3. For **10.8** and earlier, install [Xcode command-line tools](https://stackoverflow.com/questions/9329243/xcode-install-command-line-tools) by downloading them from Apple. For **10.9** and later, the system should prompt you to install them when you install Homebrew in step 1, otherwise install it with:
+    ```bash
+    xcode-select --install
+    ```
+4. Install [OSRF](https://www.openrobotics.org/) simulation dependancies:
+    ```bash
+    brew tap osrf/simulation
+    brew install ignition-cmake0 \
+                 ignition-common1 \
+                 ignition-math4 \
+                 ignition-msgs1 \
+                 ignition-tools \
+                 ignition-transport4 \
+                 sdformat6 \
+                 simbody
+    TODO maybe some dependencies are missing
+    ```
+
+5. Download Gazebo
+   ```bash
+   git clone https://github.com/ci-group/gazebo.git -b gazebo10-revolve
+   ```
+
+5. Install Gazebo on your machine:
+    ```bash
+    cd gazebo
+    mkdir build && cd build
+    cmake .. -DENABLE_SSE4=1 \
+             -DCMAKE_INSTALL_PREFIX=~/installed/gazebo_debug \
+             -DQWT_WIN_INCLUDE_DIR=/usr/local/lib/qwt.framework/Headers \
+             -DQWT_WIN_LIBRARY_DIR=/usr/local/lib/qwt.framework \
+             -DQt5_DIR=/usr/local/Cellar/qt/5.12.3/lib/cmake/Qt5/
+    make -j4
+    make install
+    ```
+   and check if the right version is installed
+    ```bash
+    gazebo --version
+    ```
+    The result of this command should be:
+    ```bash
+    Gazebo multi-robot simulator, version 9.6.0
+    Copyright (C) 2012 Open Source Robotics Foundation.
+    Released under the Apache 2 License.
+    http://gazebosim.org
+    ```
+
+5. Test if the installation was successful. You can do this in two ways.
+  * First, if you run `gzserver` in verbose mode:
+    ```bash
+    export PATH=~/installed/gazebo_debug/bin:$PATH
+    export DYLIB_LIBRARY_PATH=~/installed/gazebo_debug/lib64
+    gzserver --verbose
+    ```
+    The result of this command should be:
+    ```bash
+    Gazebo multi-robot simulator, version 9.6.0
+    Copyright (C) 2012-2015 Open Source Robotics Foundation.
+    Released under the Apache 2 License.
+    http://gazebosim.org
+
+    [Msg] Waiting for master.
+    [Msg] Connected to gazebo master @ http://127.0.0.1:11345
+    [Msg] Publicized address: 192.168.1.72
+    ```
+  * Second, if `gzserver` works as expected you can run `gazebo`:
+    ```bash
+    gazebo
+    ```
+    The result of this command should be:
+    ![](images/gazebo9-start.png?raw=true)
+
+---
+*See next: [Installation instructions for Revolve][revolve-linux-instructions]*
+
+---
+
+[instructions-ubuntu]: #install-gazebo-on-ubuntu
+[instructions-fedora]: #install-gazebo-on-fedora
+[instructions-mac]: #install-gazebo-on-mac-os-x
+
+[revolve-linux-instructions]: ./Installation-Instructions-for-Revolve
