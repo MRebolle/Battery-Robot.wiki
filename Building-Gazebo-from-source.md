@@ -117,6 +117,14 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
    git clone https://github.com/ci-group/gazebo.git -b gazebo10-revolve
    ```
 
+6. Patch Gazebo
+   If you installed dartsim, the compilation will give some errors in the Eigen library. To fix
+   it you need to apply these two patches:
+   ```bash
+   patch -p1 < curl 'https://bitbucket.org/osrf/gazebo/commits/5ba948b87faf98eb038fc3488e88a07bc4bd9df9/raw'
+   patch -p1 < curl 'https://bitbucket.org/osrf/gazebo/commits/c7b7f62f76722d57e768b1d2b4c8371841bf856c/raw'
+   ```
+
 7. Install Gazebo on your machine:
     ```bash
     cd gazebo
