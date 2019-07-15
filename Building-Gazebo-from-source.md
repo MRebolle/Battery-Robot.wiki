@@ -139,6 +139,9 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
     ```
    and check if the right version is installed
     ```bash
+    export PATH=~/installed/gazebo_debug/bin:$PATH
+    export DYLD_LIBRARY_PATH=~/installed/gazebo_debug/lib/
+
     gazebo --version
     ```
     The result of this command should be:
