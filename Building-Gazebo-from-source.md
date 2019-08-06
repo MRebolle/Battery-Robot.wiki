@@ -100,8 +100,18 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
                  ignition-transport4 \
                  sdformat6 \
                  simbody \
-                 qt5
-    TODO maybe some dependencies are missing
+                 qt5 \
+                 qwt \
+                 ogre1.9 \
+                 tinyxml2 \
+                 bullet
+    ```
+
+    For optional dependencies:
+    ```bash
+    # Model editor's schematic view
+    brew install graphviz
+    # TODO others?
     ```
 
 5. Link `gettext` library to `/usr/include` since some of the dependencies may not link properly:
@@ -130,11 +140,12 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
     ```bash
     cd gazebo
     mkdir build && cd build
-    cmake .. -DENABLE_SSE4=1 \
-             -DCMAKE_INSTALL_PREFIX=~/installed/gazebo_debug \
-             -DQWT_WIN_INCLUDE_DIR=/usr/local/lib/qwt.framework/Headers \
-             -DQWT_WIN_LIBRARY_DIR=/usr/local/lib/qwt.framework \
-             -DQt5_DIR=/usr/local/Cellar/qt/5.12.3/lib/cmake/Qt5/
+    cmake .. -DENABLE_SSE4=1 \    ~/projects/gazebo/build
+         -DCMAKE_INSTALL_PREFIX=~/installed/gazebo_debug \
+         -DQWT_WIN_INCLUDE_DIR=/usr/local/lib/qwt.framework/Headers \
+         -DQWT_WIN_LIBRARY_DIR=/usr/local/lib/qwt.framework \
+         -DQt5_DIR=/usr/local/Cellar/qt/5.13.0/lib/cmake/Qt5/ \
+         -DPKG_CONFIG_PATH=/usr/local/opt/tinyxml2/lib/pkgconfig:/usr/local/opt/ogre1.9/lib/pkgconfig:/usr/local/opt/zmq/lib/pkgconfig:/usr/local/lib/pkgconfig/
     make -j4
     make install
     ```
