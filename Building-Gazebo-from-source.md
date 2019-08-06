@@ -99,7 +99,8 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
                  ignition-tools \
                  ignition-transport4 \
                  sdformat6 \
-                 simbody
+                 simbody \
+                 qt5
     TODO maybe some dependencies are missing
     ```
 
@@ -121,8 +122,8 @@ In a clean Mac OS X installation you can install pre-compiled versions of all de
    If you installed dartsim, the compilation will give some errors in the Eigen library. To fix
    it you need to apply these two patches:
    ```bash
-   patch -p1 < curl 'https://bitbucket.org/osrf/gazebo/commits/5ba948b87faf98eb038fc3488e88a07bc4bd9df9/raw'
-   patch -p1 < curl 'https://bitbucket.org/osrf/gazebo/commits/c7b7f62f76722d57e768b1d2b4c8371841bf856c/raw'
+   curl 'https://bitbucket.org/osrf/gazebo/commits/5ba948b87faf98eb038fc3488e88a07bc4bd9df9/raw' | patch -p1
+   curl 'https://bitbucket.org/osrf/gazebo/commits/c7b7f62f76722d57e768b1d2b4c8371841bf856c/raw' | patch -p1
    ```
 
 7. Install Gazebo on your machine:
