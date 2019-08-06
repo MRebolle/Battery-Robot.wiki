@@ -63,6 +63,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
                  gsl                 \
                  protobuf protobuf-c \
                  sdformat6           \
+                 eigen               \
                  yaml-cpp
     ```
 
