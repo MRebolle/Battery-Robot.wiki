@@ -48,6 +48,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
                      gazebo-devel        \
                      bullet-devel        \
                      python3-virtualenv  \
+                     boost-python3-devel \
                      cairo-devel
     ```
 
