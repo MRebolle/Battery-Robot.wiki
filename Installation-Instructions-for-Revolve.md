@@ -72,7 +72,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
 
 1. Install `virtualenv`:
    ```bash
-    pip install virtualenv
+    MN_BUILD=boost pip install virtualenv
     ```
 
 If you get troubles installing pycairo, this could be the issue:
@@ -118,7 +118,7 @@ For pkg-config to find libffi you may need to set:
 
     **Warning**: **`(.venv)` should not be copied** with the command! 
     ```bash
-    (.venv) pip install -r requirements.txt
+    (.venv) MN_BUILD=boost pip install -r requirements.txt
     ```
 
 4. Verify the build
