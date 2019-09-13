@@ -2,6 +2,33 @@ Gazebo is the backbone of Revolve kit.
 The current version of Gazebo that we support is Gazebo 10.
 Here we explain the build instructions for Ubuntu and Mac OS X.
 
+# Common
+1. Install the dependencies. See the specifics of your OS below:
+**[Ubuntu][instructions-ubuntu]**,  **[Fedora][instructions-fedora]** or **[Mac OS X][instructions-mac]**
+
+2. Download the project
+    ```bash
+    git clone https://github.com/ci-group/gazebo.git -b gazebo10-revolve
+    ```
+
+3. Install Gazebo on your machine:
+    ```bash
+    cd gazebo
+    mkdir build && cd build
+    cmake .. -DENABLE_SSE4=1 \
+             -DCMAKE_INSTALL_PREFIX=~/installed/gazebo_debug
+    make -j4
+    make install
+    ```
+    If you don't want to use the debug symbols, run cmake like this:
+    ```bash
+    cmake .. -DENABLE_SSE4=1 \
+             -DCMAKE_BUILD_TYPE=Release \
+             -DCMAKE_INSTALL_PREFIX=~/installed/gazebo
+    ```
+
+4. To test if the simulator is working correctly, follow the OS specific instructions.
+
 [ **[Ubuntu][instructions-ubuntu]** .  **[Fedora][instructions-fedora]** . **[Mac OS X][instructions-mac]** ]
 
 # Build Gazebo on Ubuntu
@@ -26,16 +53,6 @@ Here we explain the build instructions for Ubuntu and Mac OS X.
                          libignition-transport4-dev \
                          libsdformat6-dev \
                          libsimbody-dev
-    ```
-
-3. Install Gazebo on your machine:
-    ```bash
-    cd gazebo
-    mkdir build && cd build
-    cmake .. -DENABLE_SSE4=1 \
-             -DCMAKE_INSTALL_PREFIX=~/installed/gazebo_debug
-    make -j4
-    make install
     ```
 
 4. Test if the installation was successful. You can do this in two ways.
