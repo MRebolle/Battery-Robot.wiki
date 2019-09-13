@@ -27,6 +27,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
                          libignition-transport4-dev   \
                          libsdformat6-dev             \
                          libsimbody-dev               \
+                         libnlopt-cxx-dev             \
                          libyaml-cpp-dev              \
                          virtualenv                   \
                          python                       \
