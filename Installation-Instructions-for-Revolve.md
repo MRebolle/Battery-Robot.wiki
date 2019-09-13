@@ -93,7 +93,7 @@ For pkg-config to find libffi you may need to set:
 
 1. Clone the Revolve project locally:
     ```bash
-    git clone https://github.com/ci-group/revolve.git
+    git clone https://github.com/ci-group/revolve.git --recursive
     ```
 
 2. Build the C++ part of the project:
