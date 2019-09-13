@@ -31,6 +31,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
                          libyaml-cpp-dev              \
                          virtualenv                   \
                          python                       \
+                         graphviz                     \
                          libcairo2-dev
     #TODO boost-python3-devel
     ```
