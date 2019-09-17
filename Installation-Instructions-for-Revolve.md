@@ -74,7 +74,7 @@ If you installed all the necessary prerequisites described in [[Installation Ins
 
 1. Install `virtualenv`:
    ```bash
-    MN_BUILD=boost pip install virtualenv
+    MN_BUILD=boost pip3 install virtualenv
     ```
 
 If you get troubles installing pycairo, this could be the issue:
