@@ -84,7 +84,22 @@ The `revolve.py` takes care of starting the simulator, but you can connect to it
     (.venv) ./revolve.py --simulator-cmd=gazebo --manager tutorial1.py
     ```
 
-The output should be:
+The output should look like this:
+> ...
+>
+> [2019-09-19 15:37:43,278    revolve] INFO     Hello World!
+>
+> [2019-09-19 15:37:43,279     gazebo] INFO     Created Supervisor with:
+>
+> ...
+>
+> [2019-09-19 15:41:38,451     gazebo] INFO     Launching the simulator...
+>
+> [2019-09-19 15:41:39,747    revolve] INFO     Connected to the simulator world.
+>
+> [2019-09-19 15:41:39,748     gazebo] INFO     Terminating processes...
+>
+> ...
 
 
 What changed!? Well, several things:
