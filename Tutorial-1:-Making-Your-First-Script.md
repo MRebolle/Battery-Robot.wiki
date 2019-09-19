@@ -15,23 +15,10 @@ Presuming you are writing within Revolve project
     #!/usr/bin/env python3
     import os
     import sys
+    from pyrevolve.custom_logging.logger import logger
     
-    here = os.path.dirname(os.path.abspath(__file__))
-    rvpath = os.path.abspath(os.path.join(here, '..', 'revolve'))
-    sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-    
-    
-    def run():
-        print('Hello World from `{}`'.format(rvpath))
-    
-    
-    def main():
-        run()
-    
-    
-    if __name__ == "__main__":
-        main()
-    
+    async def run():
+        logger.info('Hello World!')
     ```
 
 4. Create Python virtual environment:
@@ -53,7 +40,7 @@ For now, we will show examples from the virtual environment.
 The output should be:
 > ...
 > 
-> [manager] Hello World from `<your_absolute_path>/revolve`
+> [2019-09-19 13:19:45,266    revolve] INFO     Hello World!
 >
 > ...
 
@@ -69,31 +56,29 @@ The `revolve.py` takes care of starting the simulator, but you can connect to it
     #!/usr/bin/env python3
     import asyncio
     import os
-    import sys
-    
-    here = os.path.dirname(os.path.abspath(__file__))
-    rvpath = os.path.abspath(os.path.join(here, '..', 'revolve'))
-    sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-    
+    from pyrevolve.custom_logging.logger import logger
     from pyrevolve.gazebo.manage import WorldManager as World
+    from pyrevolve.util.supervisor.supervisor_multi import DynamicSimSupervisor
     
     
     async def run():
-        print('Hello World from `{}`'.format(rvpath))
+        logger.info('Hello World!')
     
-        world = await World.create()
-        if world:
-            print("Connected to the simulator world.")
+        # Start Simulator
+        simulator_supervisor = DynamicSimSupervisor(
+            world_file='worlds/plane.world',
+            simulator_cmd='gazebo',
+            simulator_args=["--verbose"],
+            plugins_dir_path=os.path.join('.', 'build', 'lib'),
+            models_dir_path=os.path.join('.', 'models'),
+            simulator_name='gazebo'
+        )
+        await simulator_supervisor.launch_simulator()
+        await asyncio.sleep(0.1)
     
-    
-    def main():
-        loop = asyncio.get_event_loop()
-        loop.run_until_complete(run())
-    
-    
-    if __name__ == "__main__":
-        main()
-    
+        connection = await World.create()
+        if connection:
+            logger.info("Connected to the simulator world.")
     ```
 
 2. Run the script:
@@ -102,7 +87,7 @@ The `revolve.py` takes care of starting the simulator, but you can connect to it
     ```
 
 The output should be:
-> [manager] Hello World from `<your_absolute_path>/revolve`
+> [manager] Hello World!`
 >
 > [manager] Connected to the simulator world.
 >
@@ -123,35 +108,34 @@ What changed!? Well, several things:
     import asyncio
     import os
     import sys
-    
-    here = os.path.dirname(os.path.abspath(__file__))
-    rvpath = os.path.abspath(os.path.join(here, '..', 'revolve'))
-    sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-    
+    from pyrevolve.custom_logging.logger import logger
     from pyrevolve.gazebo.manage import WorldManager as World
+    from pyrevolve.util.supervisor.supervisor_multi import DynamicSimSupervisor
     
     
     async def run():
-        print('Hello World from `{}`'.format(rvpath))
+        logger.info('Hello World!')
     
-        world = await World.create()
-        if world:
-            print("Connected to the simulator world.")
+        # Start Simulator
+        simulator_supervisor = DynamicSimSupervisor(
+            world_file='worlds/plane.world',
+            simulator_cmd='gazebo',
+            simulator_args=["--verbose"],
+            plugins_dir_path=os.path.join('.', 'build', 'lib'),
+            models_dir_path=os.path.join('.', 'models'),
+            simulator_name='gazebo'
+        )
+        await simulator_supervisor.launch_simulator()
+        await asyncio.sleep(0.1)
     
-        await world.pause(True)
+        connection = await World.create()
+        if connection:
+            logger.info("Connected to the simulator world.")
+    
+        await connection.pause(True)
     
         while True:
             await asyncio.sleep(10.0)
-    
-    
-    def main():
-        loop = asyncio.get_event_loop()
-        loop.run_until_complete(run())
-    
-    
-    if __name__ == "__main__":
-        main()
-    
     ```
 
 2. Run the script:
@@ -175,50 +159,37 @@ import asyncio
 import os
 import sys
 import time
-
-here = os.path.dirname(os.path.abspath(__file__))
-rvpath = os.path.abspath(os.path.join(here, '..', 'revolve'))
-sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-
-from pygazebo.pygazebo import DisconnectError
-
 from pyrevolve import parser
+from pyrevolve.custom_logging.logger import logger
 from pyrevolve.gazebo.manage import WorldManager as World
+from util.supervisor.supervisor_multi import DynamicSimSupervisor
 
 
 async def run():
-    print('Hello World from `{}`'.format(rvpath))
+    logger.info('Hello World!')
     settings = parser.parse_args()
 
-    world = await World.create()
-    if world:
-        print("Connected to the simulator world.")
+    # Start Simulator
+    if settings.simulator_cmd != 'debug':
+        simulator_supervisor = DynamicSimSupervisor(
+            world_file=settings.world,
+            simulator_cmd=settings.simulator_cmd,
+            simulator_args=["--verbose"],
+            plugins_dir_path=os.path.join('.', 'build', 'lib'),
+            models_dir_path=os.path.join('.', 'models'),
+            simulator_name='gazebo'
+        )
+        await simulator_supervisor.launch_simulator(port=settings.port_start)
+        await asyncio.sleep(0.1)
+    
+    connection = await World.create()
+    if connection:
+        logger.info("Connected to the simulator world.")
 
-    await world.pause(True)
+    await connection.pause(True)
 
     while True:
         await asyncio.sleep(10.0)
-
-def main():
-    def handler(loop, context):
-        exc = context['exception']
-        if isinstance(exc, DisconnectError) \
-                or isinstance(exc, ConnectionResetError):
-            print("Got disconnect / connection reset - shutting down.")
-            sys.exit(0)
-        raise context['exception']
-
-    try:
-        loop = asyncio.get_event_loop()
-        loop.set_exception_handler(handler)
-        loop.run_until_complete(run())
-    except KeyboardInterrupt:
-        print("Got Ctrl+C, shutting down.")
-
-
-if __name__ == "__main__":
-    main()
-
 ```
 In the final script, you can see that we also added some guardian code to execute our program. Also, keyboard handler is added so we can stop the script running from infinite execution.
 
@@ -230,5 +201,6 @@ This tutorial gives you some basic idea on how it all works. Now, let us insert 
 *See next: [Tutorial 2: Inserting a Model][next-tutorial]*
 
 ---
+
 
 [next-tutorial]: ./Tutorial-2%3A-Inserting-a-Model
