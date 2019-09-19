@@ -104,9 +104,10 @@ The output should look like this:
 
 What changed!? Well, several things:
 
-  * First, we introduced `WorldManager`. It is a Python class that takes care of connecting to the simulator world and making changes during the simulation.
-  * Second, you may notice that we imported `asyncio` library, and that `def run():` now has a special prefix `async`. Also, `run()` is not called directly anymore, but through [Asyncio event loop](https://docs.python.org/3/library/asyncio-eventloop.html). This is because all communication with the simulator is done through asynchronous message passing. For Gazebo, there is no direct communication with Python, so we use [PyGazebo](https://github.com/ci-group/pygazebo) library to communicate. The implementation details are hidden within `WorldManager` class.
-  * Third, we managed to connect to the Gazebo world. But that is not enough. We want to send some commands to the world, so this is what we will do in the next step.
+  * First, we introduced `DynamicSimSupervisor`. This Python class is the supervisor in charge of launching the world and the manager needed to run the experiment. 
+  * Second, `WorldManager`. It is a Python class that takes care of connecting to the simulator world and making changes during the simulation.
+  * Third, you may notice that we imported `asyncio` library, and that `def run():` now has a special prefix `async`. Also, `run()` is not called directly anymore, but through [Asyncio event loop](https://docs.python.org/3/library/asyncio-eventloop.html). This is because all communication with the simulator is done through asynchronous message passing. For Gazebo, there is no direct communication with Python, so we use [PyGazebo](https://github.com/ci-group/pygazebo) library to communicate. The implementation details are hidden within `WorldManager` class.
+  * Lasty, we managed to connect to the Gazebo world. But that is not enough. We want to send some commands to the world, so this is what we will do in the next step.
 
 ## Step 3: Control the world
 1. Now, we will add the code to pause the simulated world. Insert the following code:
@@ -157,6 +158,7 @@ What did we change now!?
   * First, we have sent a command to the simulator from our `WorldManager` with `await world.pause(True)`.
   * Second, we added an asynchronous sleep so that the script does not exit instantly.
 
+To end the execution of the code just press _ctrl+c_
 ## Final script
 
 The final script should look like:
