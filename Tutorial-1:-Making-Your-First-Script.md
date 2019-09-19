@@ -34,7 +34,7 @@ For now, we will show examples from the virtual environment.
 
 5. Run the script:
     ```bash
-    (.venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial1.py
+    (.venv) ./revolve.py --simulator-cmd=gazebo --manager tutorial1.py
     ```
 
 The output should be:
@@ -44,10 +44,8 @@ The output should be:
 >
 > ...
 
-This means that `rvpath` points to the `revolve` absolute directory path with usage of `os.path.abspath(os.path.join(here, '..', 'revolve'))` command.
-Why is this important?
-Well, in the next step we will import Revolve-specific parts.
-It will search for the Revolve classes within the search paths that we set, so it is important to know where our script is positioned.
+This means the file points to the absolute directory of `revolve`.  This is important because now we can import Revolve-specific parts into our manager.
+
 
 ## Step 2: Connecting to the simulator
 The `revolve.py` takes care of starting the simulator, but you can connect to it, insert and delete models from your script.
@@ -83,17 +81,11 @@ The `revolve.py` takes care of starting the simulator, but you can connect to it
 
 2. Run the script:
     ```bash
-    (.venv) ./revolve.py --simulator-cmd=gazebo --manager ./tutorial1.py
+    (.venv) ./revolve.py --simulator-cmd=gazebo --manager tutorial1.py
     ```
 
 The output should be:
-> [manager] Hello World!`
->
-> [manager] Connected to the simulator world.
->
-> Program 'manager' exited normally
->
-> Terminating processes...
+
 
 What changed!? Well, several things:
 
